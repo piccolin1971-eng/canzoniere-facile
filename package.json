@@ -13,7 +13,8 @@
     "plan-cleanup": "tsx scripts/plan-duplicate-cleanup.ts",
     "apply-cleanup": "tsx scripts/apply-duplicate-cleanup.ts",
     "enrich-authors": "tsx scripts/enrich-authors.ts",
-    "export-catalog-xlsx": "tsx scripts/export-catalog-xlsx.ts"
+    "export-catalog-xlsx": "tsx scripts/export-catalog-xlsx.ts",
+    "export-duplicate-review-xlsx": "tsx scripts/export-duplicate-review-xlsx.ts"
   },
   "dependencies": {
     "@expo-google-fonts/atkinson-hyperlegible": "^0.4.1",

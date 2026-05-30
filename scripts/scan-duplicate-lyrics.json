@@ -1,0 +1,449 @@
+{
+  "generatedAt": "2026-05-30T16:33:19.043Z",
+  "totalSongs": 888,
+  "nonLiturgical": 756,
+  "duplicateGroups": 23,
+  "songsInGroups": 41,
+  "groups": [
+    {
+      "kind": "same_title",
+      "similarity": 1,
+      "songs": [
+        {
+          "code": "A7",
+          "id": "a7",
+          "title": "Scusa Signore",
+          "subtitle": "biagioli (in Re)",
+          "chars": 307
+        },
+        {
+          "code": "SP086",
+          "id": "scusa-signore-biagioli-in-re",
+          "title": "Scusa Signore",
+          "subtitle": "biagioli (in Re)",
+          "chars": 530
+        }
+      ]
+    },
+    {
+      "kind": "same_title",
+      "similarity": 1,
+      "songs": [
+        {
+          "code": "LA1",
+          "id": "abba-padre",
+          "title": "ABBA’ PADRE",
+          "subtitle": "S. Martinez",
+          "chars": 268
+        },
+        {
+          "code": "FJ030",
+          "id": "frate-jacopa-2007-abba-padre",
+          "title": "ABBA' PADRE",
+          "subtitle": "S. Martinez",
+          "chars": 774
+        }
+      ]
+    },
+    {
+      "kind": "same_title",
+      "similarity": 1,
+      "songs": [
+        {
+          "code": "LA111",
+          "id": "grande-e-il-signore",
+          "title": "GRANDE E’ IL SIGNORE",
+          "chars": 396
+        },
+        {
+          "code": "FJ076",
+          "id": "frate-jacopa-2007-grande-e-il-signore",
+          "title": "GRANDE E' IL SIGNORE",
+          "chars": 789
+        }
+      ]
+    },
+    {
+      "kind": "same_title",
+      "similarity": 1,
+      "songs": [
+        {
+          "code": "LA199",
+          "id": "perche-tu-sei-con-me",
+          "title": "PERCHE’ TU SEI CON ME",
+          "chars": 590
+        },
+        {
+          "code": "FJ001",
+          "id": "frate-jacopa-2007-perche-tu-sei-con-me",
+          "title": "PERCHE' TU SEI CON ME",
+          "chars": 590
+        }
+      ]
+    },
+    {
+      "kind": "same_title",
+      "similarity": 1,
+      "songs": [
+        {
+          "code": "LA225",
+          "id": "questa-e-la-mia-fede",
+          "title": "QUESTA E’ LA MIA FEDE",
+          "chars": 752
+        },
+        {
+          "code": "FJ006",
+          "id": "frate-jacopa-2007-questa-e-la-mia-fede",
+          "title": "QUESTA E' LA MIA FEDE",
+          "chars": 471
+        }
+      ]
+    },
+    {
+      "kind": "same_title",
+      "similarity": 1,
+      "songs": [
+        {
+          "code": "LA291",
+          "id": "fa-che-io-creda",
+          "title": "FA CHE IO CREDA",
+          "chars": 1160
+        },
+        {
+          "code": "FJ067",
+          "id": "frate-jacopa-2007-fa-che-io-creda",
+          "title": "FA' CHE IO CREDA",
+          "chars": 747
+        }
+      ]
+    },
+    {
+      "kind": "same_title",
+      "similarity": 1,
+      "songs": [
+        {
+          "code": "LA299",
+          "id": "grande-e-la-tua-bonta",
+          "title": "GRANDE E’ LA TUA BONTA’",
+          "chars": 495
+        },
+        {
+          "code": "FJ065",
+          "id": "frate-jacopa-2007-grande-e-la-tua-bonta",
+          "title": "GRANDE  E' LA TUA BONTA'",
+          "chars": 468
+        }
+      ]
+    },
+    {
+      "kind": "same_title",
+      "similarity": 1,
+      "songs": [
+        {
+          "code": "LA330",
+          "id": "lui-verra-e-ti-salvera",
+          "title": "LUI VERRÀ E TI SALVERÀ",
+          "chars": 487
+        },
+        {
+          "code": "FJ004",
+          "id": "frate-jacopa-2007-lui-verra-e-ti-salvera",
+          "title": "LUI VERRA' E TI SALVERA'",
+          "chars": 125
+        }
+      ]
+    },
+    {
+      "kind": "same_title",
+      "similarity": 1,
+      "songs": [
+        {
+          "code": "SP090",
+          "id": "abba-misericordia-rns",
+          "title": "Abbà misericordia",
+          "subtitle": "rns",
+          "chars": 865
+        },
+        {
+          "code": "FJ068",
+          "id": "frate-jacopa-2007-abba-misericordia",
+          "title": "ABBA'  MISERICORDIA",
+          "subtitle": "rns",
+          "chars": 607
+        }
+      ]
+    },
+    {
+      "kind": "same_title",
+      "similarity": 1,
+      "songs": [
+        {
+          "code": "SP127",
+          "id": "symbolum-77-pa-sequeri",
+          "title": "Symbolum ‘77",
+          "subtitle": "pa. sequeri",
+          "chars": 2250
+        },
+        {
+          "code": "LG024",
+          "id": "longarone-symbolum-77",
+          "title": "SYMBOLUM '77",
+          "subtitle": "pa. sequeri",
+          "chars": 744
+        }
+      ]
+    },
+    {
+      "kind": "same_title",
+      "similarity": 1,
+      "songs": [
+        {
+          "code": "SP171",
+          "id": "dall-aurora-al-tramonto-in-si",
+          "title": "Dall’aurora al tramonto",
+          "subtitle": "in Si-",
+          "chars": 381
+        },
+        {
+          "code": "FJ022",
+          "id": "frate-jacopa-2007-dall-aurora-al-tramonto",
+          "title": "DALL'AURORA AL TRAMONTO",
+          "subtitle": "in Si-",
+          "chars": 308
+        }
+      ]
+    },
+    {
+      "kind": "same_title",
+      "similarity": 1,
+      "songs": [
+        {
+          "code": "SP183",
+          "id": "io-saro-con-te-p-cori",
+          "title": "Io sarò con te",
+          "subtitle": "p. cori",
+          "chars": 809
+        },
+        {
+          "code": "FJ021",
+          "id": "frate-jacopa-2007-io-saro-con-te",
+          "title": "IO SARO' CON TE",
+          "subtitle": "p. cori",
+          "chars": 591
+        }
+      ]
+    },
+    {
+      "kind": "same_title",
+      "similarity": 1,
+      "songs": [
+        {
+          "code": "SP191",
+          "id": "come-l-aurora-verrai-gen-verde",
+          "title": "Come l’aurora verrai",
+          "subtitle": "gen verde",
+          "chars": 6585
+        },
+        {
+          "code": "FJ026",
+          "id": "frate-jacopa-2007-come-l-aurora-verrai",
+          "title": "COME L'AURORA VERRAI",
+          "subtitle": "gen verde",
+          "chars": 459
+        }
+      ]
+    },
+    {
+      "kind": "same_title",
+      "similarity": 1,
+      "songs": [
+        {
+          "code": "SP213",
+          "id": "e-risorto-il-signore-in-sol-e-fa",
+          "title": "È risorto il Signore",
+          "subtitle": "in Sol e Fa",
+          "chars": 2315
+        },
+        {
+          "code": "FJ063",
+          "id": "frate-jacopa-2007-e-risorto-il-signore",
+          "title": "E' RISORTO IL SIGNORE",
+          "subtitle": "in Sol e Fa",
+          "chars": 556
+        }
+      ]
+    },
+    {
+      "kind": "same_title",
+      "similarity": 1,
+      "songs": [
+        {
+          "code": "SP214",
+          "id": "cristo-e-risorto-rns-in-do",
+          "title": "Cristo è risorto",
+          "subtitle": "rns (in Do)",
+          "chars": 551
+        },
+        {
+          "code": "FJ054",
+          "id": "frate-jacopa-2007-cristo-e-risorto",
+          "title": "CRISTO E' RISORTO",
+          "subtitle": "rns (in Do)",
+          "chars": 378
+        }
+      ]
+    },
+    {
+      "kind": "same_title",
+      "similarity": 1,
+      "songs": [
+        {
+          "code": "SP270",
+          "id": "su-ali-d-aquila-m-joncas-in-re7",
+          "title": "Su ali d’aquila",
+          "subtitle": "m. joncas)(in Re7+",
+          "chars": 864
+        },
+        {
+          "code": "LG023",
+          "id": "longarone-su-ali-d-aquila",
+          "title": "SU ALI D'AQUILA",
+          "subtitle": "m. joncas)(in Re7+",
+          "chars": 824
+        }
+      ]
+    },
+    {
+      "kind": "same_title",
+      "similarity": 1,
+      "songs": [
+        {
+          "code": "SP272",
+          "id": "chi-ci-separera-rm-8-31-39-m-frisina-chi-ci-sepa",
+          "title": "Chi ci separerà",
+          "subtitle": "rm 8,31-39 - m. frisina chi ci separerà dall’amore di cristo? (in Re)",
+          "chars": 2556
+        },
+        {
+          "code": "FJ036",
+          "id": "frate-jacopa-2007-chi-ci-separera",
+          "title": "CHI CI SEPARERA'",
+          "subtitle": "rm 8,31-39 - m. frisina chi ci separerà dall’amore di cristo? (in Re)",
+          "chars": 363
+        }
+      ]
+    },
+    {
+      "kind": "near",
+      "similarity": 0.993,
+      "songs": [
+        {
+          "code": "LA199",
+          "id": "perche-tu-sei-con-me",
+          "title": "PERCHE’ TU SEI CON ME",
+          "chars": 590
+        },
+        {
+          "code": "FJ001",
+          "id": "frate-jacopa-2007-perche-tu-sei-con-me",
+          "title": "PERCHE' TU SEI CON ME",
+          "chars": 590
+        }
+      ]
+    },
+    {
+      "kind": "near",
+      "similarity": 0.976,
+      "songs": [
+        {
+          "code": "LA163",
+          "id": "madre-io-vorrei",
+          "title": "MADRE IO VORREI",
+          "chars": 652
+        },
+        {
+          "code": "192",
+          "id": "madre-io-vorrei-pierangelo-sequeri",
+          "title": "Madre io vorrei [Pierangelo Sequeri]",
+          "subtitle": "Sequeri",
+          "chars": 659
+        }
+      ]
+    },
+    {
+      "kind": "subset",
+      "similarity": 0.97,
+      "songs": [
+        {
+          "code": "418",
+          "id": "servire-e-regnare-gen-verde",
+          "title": "Servire è regnare (Gen Verde) ♫",
+          "subtitle": "Gen Verde",
+          "chars": 459
+        },
+        {
+          "code": "DG087",
+          "id": "servire-e-regnare",
+          "title": "Servire e’ regnare",
+          "chars": 462
+        }
+      ]
+    },
+    {
+      "kind": "subset",
+      "similarity": 0.941,
+      "songs": [
+        {
+          "code": "FJ065",
+          "id": "frate-jacopa-2007-grande-e-la-tua-bonta",
+          "title": "GRANDE  E' LA TUA BONTA'",
+          "chars": 468
+        },
+        {
+          "code": "LA299",
+          "id": "grande-e-la-tua-bonta",
+          "title": "GRANDE E’ LA TUA BONTA’",
+          "chars": 495
+        }
+      ]
+    },
+    {
+      "kind": "near",
+      "similarity": 0.908,
+      "songs": [
+        {
+          "code": "364",
+          "id": "rimani-con-me",
+          "title": "Rimani con me",
+          "chars": 465
+        },
+        {
+          "code": "SP258",
+          "id": "maria-tu-sei-gen-rosso",
+          "title": "Maria tu sei",
+          "subtitle": "gen rosso",
+          "chars": 460
+        }
+      ]
+    },
+    {
+      "kind": "near",
+      "similarity": 0.895,
+      "songs": [
+        {
+          "code": "323",
+          "id": "non-cercate-tra-i-morti",
+          "title": "Non cercate tra i morti",
+          "chars": 611
+        },
+        {
+          "code": "FJ063",
+          "id": "frate-jacopa-2007-e-risorto-il-signore",
+          "title": "E' RISORTO IL SIGNORE",
+          "subtitle": "in Sol e Fa",
+          "chars": 556
+        }
+      ]
+    }
+  ]
+}
