@@ -1,0 +1,27 @@
+﻿{
+  "totalRefs": 33,
+  "present": 31,
+  "maybe": [
+    {
+      "num": "?",
+      "title": "204 . Magnificat",
+      "source": "libretto (indice)",
+      "tag": "Gen Verde",
+      "status": "forse",
+      "match": {
+        "code": "SP260",
+        "title": "Magnificat",
+        "score": 0.5
+      }
+    }
+  ],
+  "missing": [
+    {
+      "num": "ÔÇö",
+      "title": "Gen Verde",
+      "source": "libretto (nota)",
+      "tag": "Gen Verde",
+      "status": "mancante"
+    }
+  ]
+}

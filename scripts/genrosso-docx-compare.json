@@ -1,0 +1,8124 @@
+{
+  "lines": 3655,
+  "titles": 469,
+  "ok": 39,
+  "solo": 89,
+  "missing": 341,
+  "okList": [
+    {
+      "title": "(Costellazioni)",
+      "stato": "ok_gen",
+      "gen": [
+        {
+          "code": "DG026",
+          "title": "Costellazioni",
+          "genRosso": true
+        }
+      ],
+      "other": []
+    },
+    {
+      "title": "Tutto è ok",
+      "stato": "ok_gen",
+      "gen": [
+        {
+          "code": "SP068",
+          "title": "Tutto sei per me",
+          "subtitle": "p. fanelli",
+          "genRosso": true
+        }
+      ],
+      "other": [
+        {
+          "code": "374",
+          "title": "Mio tutto",
+          "genRosso": false
+        },
+        {
+          "code": "SP212",
+          "title": "Gente di tutto il mondo",
+          "subtitle": "in Mi",
+          "genRosso": false
+        },
+        {
+          "code": "SP273",
+          "title": "Tutto il mio amore",
+          "subtitle": "os 2 - p.cori (in Fa)",
+          "genRosso": false
+        },
+        {
+          "code": "DG099",
+          "title": "Tutto è possibile",
+          "genRosso": false
+        }
+      ]
+    },
+    {
+      "title": "(Fa-)",
+      "stato": "ok_gen",
+      "gen": [
+        {
+          "code": "SP068",
+          "title": "Tutto sei per me",
+          "subtitle": "p. fanelli",
+          "genRosso": true
+        }
+      ],
+      "other": [
+        {
+          "code": "LA176",
+          "title": "O AMORE INEFFABILE",
+          "genRosso": false
+        },
+        {
+          "code": "LA283",
+          "title": "ORACAO PELA FAMILIA",
+          "genRosso": false
+        },
+        {
+          "code": "LA291",
+          "title": "FA CHE IO CREDA",
+          "genRosso": false
+        },
+        {
+          "code": "109",
+          "title": "Il mistero",
+          "subtitle": "in Fa/Sol",
+          "genRosso": false
+        },
+        {
+          "code": "278",
+          "title": "E' la gioia che fa cantare",
+          "genRosso": false
+        },
+        {
+          "code": "SP008",
+          "title": "Gloria",
+          "subtitle": "f. buttazzo vita n. con te (in Fa)",
+          "genRosso": false
+        },
+        {
+          "code": "SP032",
+          "title": "Santo 2",
+          "subtitle": "m. bonfitto (in Fa)",
+          "genRosso": false
+        },
+        {
+          "code": "SP036",
+          "title": "Santo 6",
+          "subtitle": "in Fa",
+          "genRosso": false
+        },
+        {
+          "code": "SP079",
+          "title": "Facciamo festa",
+          "subtitle": "g. tranchida",
+          "genRosso": false
+        },
+        {
+          "code": "SP124",
+          "title": "Amatevi fratelli",
+          "subtitle": "in Fa",
+          "genRosso": false
+        },
+        {
+          "code": "SP130",
+          "title": "Passa questo mondo",
+          "subtitle": "in Fa",
+          "genRosso": false
+        },
+        {
+          "code": "SP147",
+          "title": "Nel mistero",
+          "subtitle": "in Fa/Sol",
+          "genRosso": false
+        },
+        {
+          "code": "SP155",
+          "title": "Dacci il tuo pane",
+          "subtitle": "p. fanelli",
+          "genRosso": false
+        },
+        {
+          "code": "SP182",
+          "title": "Preghiera",
+          "subtitle": "p. fanelli",
+          "genRosso": false
+        },
+        {
+          "code": "SP197",
+          "title": "Dio s’è fatto come noi",
+          "subtitle": "in Do e Re",
+          "genRosso": false
+        },
+        {
+          "code": "SP213",
+          "title": "È risorto il Signore",
+          "subtitle": "in Sol e Fa",
+          "genRosso": false
+        },
+        {
+          "code": "SP222",
+          "title": "è piena la terra",
+          "subtitle": "sal 103 (in Fa)",
+          "genRosso": false
+        },
+        {
+          "code": "SP273",
+          "title": "Tutto il mio amore",
+          "subtitle": "os 2 - p.cori (in Fa)",
+          "genRosso": false
+        },
+        {
+          "code": "SP288",
+          "title": "Bellezza sei Tu",
+          "subtitle": "g. difatta",
+          "genRosso": false
+        },
+        {
+          "code": "SP289",
+          "title": "Omnipotens",
+          "subtitle": "franc. as.-g.difatta (in Mi-)",
+          "genRosso": false
+        },
+        {
+          "code": "DG031",
+          "title": "Dio fammi strumento",
+          "genRosso": false
+        }
+      ]
+    },
+    {
+      "title": "(Sol)",
+      "stato": "ok_gen",
+      "gen": [
+        {
+          "code": "B5",
+          "title": "Gloria a Dio",
+          "subtitle": "Lodate Dio — tonalità SOL",
+          "genRosso": true
+        },
+        {
+          "code": "SP034",
+          "title": "Santo 3",
+          "subtitle": "gen rosso (in Sol)",
+          "genRosso": true
+        },
+        {
+          "code": "SP074",
+          "title": "Cantate al Signore",
+          "subtitle": "gen r. (in Sol)",
+          "genRosso": true
+        }
+      ],
+      "other": [
+        {
+          "code": "LA63",
+          "title": "CON UN CUORE SOLO",
+          "subtitle": "G. Ferrante",
+          "genRosso": false
+        },
+        {
+          "code": "LA95",
+          "title": "FRATELLO SOLE, SORELLA LUNA",
+          "genRosso": false
+        },
+        {
+          "code": "LA180",
+          "title": "NON VIVE DI SOLO PANE",
+          "genRosso": false
+        },
+        {
+          "code": "LA251",
+          "title": "TU SEI",
+          "subtitle": "p. paci-d. preti) (in La e Sol",
+          "genRosso": false
+        },
+        {
+          "code": "LA256",
+          "title": "UN SOLO PANE UN SOLO CORPO",
+          "genRosso": false
+        },
+        {
+          "code": "077",
+          "title": "E sono solo un uomo",
+          "genRosso": false
+        },
+        {
+          "code": "109",
+          "title": "Il mistero",
+          "subtitle": "in Fa/Sol",
+          "genRosso": false
+        },
+        {
+          "code": "128",
+          "title": "Sulla solida roccia",
+          "genRosso": false
+        },
+        {
+          "code": "SP006",
+          "title": "Gloria",
+          "subtitle": "f. buttazzo sorgente di unità (in Sol)",
+          "genRosso": false
+        },
+        {
+          "code": "SP007",
+          "title": "Gloria",
+          "subtitle": "f. buttazzo vita nuova con te (in Sol)",
+          "genRosso": false
+        },
+        {
+          "code": "SP042",
+          "title": "Santo 9",
+          "subtitle": "f. buttazzo 2 (in Sol)",
+          "genRosso": false
+        },
+        {
+          "code": "SP043",
+          "title": "Santo - zaire",
+          "subtitle": "in Sol",
+          "genRosso": false
+        },
+        {
+          "code": "SP067",
+          "title": "Venite, applaudiamo al Signore",
+          "subtitle": "sal 94 (in Sol)",
+          "genRosso": false
+        },
+        {
+          "code": "SP118",
+          "title": "Io vedo il Re",
+          "subtitle": "in Sol",
+          "genRosso": false
+        },
+        {
+          "code": "SP119",
+          "title": "Vi consolerò",
+          "subtitle": "gen verde",
+          "genRosso": false
+        },
+        {
+          "code": "SP122",
+          "title": "Davanti al Re",
+          "subtitle": "rns (in Sol)",
+          "genRosso": false
+        },
+        {
+          "code": "SP147",
+          "title": "Nel mistero",
+          "subtitle": "in Fa/Sol",
+          "genRosso": false
+        },
+        {
+          "code": "SP151",
+          "title": "Tu qui",
+          "subtitle": "p. paci-d. preti) (in La e Sol",
+          "genRosso": false
+        },
+        {
+          "code": "SP165",
+          "title": "Cerco solo Te",
+          "subtitle": "rns (in Si-)",
+          "genRosso": false
+        },
+        {
+          "code": "SP199",
+          "title": "Astro del ciel",
+          "subtitle": "in La e Sol",
+          "genRosso": false
+        },
+        {
+          "code": "SP204",
+          "title": "Venite fedeli / B",
+          "subtitle": "in Sol",
+          "genRosso": false
+        },
+        {
+          "code": "SP213",
+          "title": "È risorto il Signore",
+          "subtitle": "in Sol e Fa",
+          "genRosso": false
+        },
+        {
+          "code": "SP234",
+          "title": "Maria quando l’Amor",
+          "subtitle": "in Sol",
+          "genRosso": false
+        },
+        {
+          "code": "SP260",
+          "title": "Magnificat",
+          "subtitle": "com. taizè) (in Sol e Re",
+          "genRosso": false
+        },
+        {
+          "code": "SP284",
+          "title": "Solo in Dio",
+          "subtitle": "rns",
+          "genRosso": false
+        },
+        {
+          "code": "LG019",
+          "title": "SEI SOLO TU",
+          "genRosso": false
+        }
+      ]
+    },
+    {
+      "title": "(Re-)",
+      "stato": "ok_gen",
+      "gen": [
+        {
+          "code": "LA64",
+          "title": "COSA AVREMO IN CAMBIO",
+          "genRosso": true
+        },
+        {
+          "code": "LA185",
+          "title": "PADRE MIO TI CHIAMERO’",
+          "genRosso": true
+        },
+        {
+          "code": "LA192",
+          "title": "PADRE MIO",
+          "genRosso": true
+        },
+        {
+          "code": "121",
+          "title": "A Te vorrei dire",
+          "genRosso": true
+        },
+        {
+          "code": "186",
+          "title": "Resurrezione",
+          "genRosso": true
+        },
+        {
+          "code": "192",
+          "title": "Madre io vorrei [Pierangelo Sequeri]",
+          "subtitle": "Sequeri",
+          "genRosso": true
+        },
+        {
+          "code": "SP002",
+          "title": "Signore pietà",
+          "subtitle": "gen rosso dove tu sei (in Do)",
+          "genRosso": true
+        },
+        {
+          "code": "SP003",
+          "title": "Signore pietà",
+          "subtitle": "gen rosso dove tu sei (in Re)",
+          "genRosso": true
+        },
+        {
+          "code": "SP074",
+          "title": "Cantate al Signore",
+          "subtitle": "gen r. (in Sol)",
+          "genRosso": true
+        },
+        {
+          "code": "SP095",
+          "title": "Speranze di pace",
+          "subtitle": "gen rosso (in Re)",
+          "genRosso": true
+        },
+        {
+          "code": "SP105",
+          "title": "Benedici, o Signore",
+          "subtitle": "gen r. (in La-)",
+          "genRosso": true
+        },
+        {
+          "code": "SP107",
+          "title": "Servo per amore",
+          "subtitle": "in Si-",
+          "genRosso": true
+        },
+        {
+          "code": "SP133",
+          "title": "Dove Tu sei",
+          "subtitle": "gen rosso)(in Re e Do",
+          "genRosso": true
+        },
+        {
+          "code": "SP134",
+          "title": "Dio sei l’amore",
+          "subtitle": "gen rosso",
+          "genRosso": true
+        },
+        {
+          "code": "SP138",
+          "title": "Pane del cielo",
+          "subtitle": "gen rosso (in Re)",
+          "genRosso": true
+        },
+        {
+          "code": "SP168",
+          "title": "Resta qui con noi",
+          "subtitle": "gen r. (in Do)",
+          "genRosso": true
+        },
+        {
+          "code": "SP180",
+          "title": "Ricominciare",
+          "subtitle": "gen rosso",
+          "genRosso": true
+        },
+        {
+          "code": "SP253",
+          "title": "Maria sei unico fiore",
+          "subtitle": "gen rosso",
+          "genRosso": true
+        },
+        {
+          "code": "DG005",
+          "title": "Alleluia",
+          "subtitle": "Cantate al Signore",
+          "genRosso": true
+        },
+        {
+          "code": "DG108",
+          "title": "Vorrei saperti amare",
+          "subtitle": "Come ti ama Dio",
+          "genRosso": true
+        }
+      ],
+      "other": [
+        {
+          "code": "A2",
+          "title": "Signore che sei venuto",
+          "subtitle": "f. buttazzo",
+          "genRosso": false
+        },
+        {
+          "code": "A3",
+          "title": "Kyrie Eleison",
+          "subtitle": "Emberti / Gialloreti",
+          "genRosso": false
+        },
+        {
+          "code": "A4",
+          "title": "Kyrie Eleison",
+          "subtitle": "Emberti / Gialloreti",
+          "genRosso": false
+        },
+        {
+          "code": "A6",
+          "title": "Signore pietà",
+          "genRosso": false
+        },
+        {
+          "code": "A8",
+          "title": "Signore pietà",
+          "subtitle": "Messa Gen",
+          "genRosso": false
+        },
+        {
+          "code": "A10",
+          "title": "Perdonaci Signore",
+          "genRosso": false
+        },
+        {
+          "code": "A11",
+          "title": "Signore pietà",
+          "genRosso": false
+        },
+        {
+          "code": "B4",
+          "title": "Il Signore è la luce",
+          "genRosso": false
+        },
+        {
+          "code": "LA33",
+          "title": "BENEDICI IL SIGNORE",
+          "subtitle": "m. frisina",
+          "genRosso": false
+        },
+        {
+          "code": "LA42",
+          "title": "BENEDETTO SEI TU SIGNORE DIO",
+          "genRosso": false
+        },
+        {
+          "code": "LA43",
+          "title": "CAMMINIAMO INCONTRO AL SIGNORE",
+          "genRosso": false
+        },
+        {
+          "code": "LA46",
+          "title": "CANTICO DELLE CREATURE",
+          "genRosso": false
+        },
+        {
+          "code": "LA50",
+          "title": "CHI E’ MIA MADRE",
+          "subtitle": "D. Machetta",
+          "genRosso": false
+        },
+        {
+          "code": "LA62",
+          "title": "COME SIGILLO SUL TUO CUORE",
+          "genRosso": false
+        },
+        {
+          "code": "LA63",
+          "title": "CON UN CUORE SOLO",
+          "subtitle": "G. Ferrante",
+          "genRosso": false
+        },
+        {
+          "code": "LA68",
+          "title": "DOVE REGNA IL VERO AMORE",
+          "genRosso": false
+        },
+        {
+          "code": "LA73",
+          "title": "E MI SORPRENDE",
+          "genRosso": false
+        },
+        {
+          "code": "LA75",
+          "title": "DOVE DUE O TRE",
+          "genRosso": false
+        },
+        {
+          "code": "LA78",
+          "title": "GESU’ E’ IL SIGNORE",
+          "subtitle": "Re dei Re",
+          "genRosso": false
+        },
+        {
+          "code": "LA88",
+          "title": "E LA STRADA SI APRE",
+          "genRosso": false
+        },
+        {
+          "code": "LA92",
+          "title": "E’ BELLO, SIGNORE, RESTARE",
+          "genRosso": false
+        },
+        {
+          "code": "LA95",
+          "title": "FRATELLO SOLE, SORELLA LUNA",
+          "genRosso": false
+        },
+        {
+          "code": "LA97",
+          "title": "GRAZIE SIGNORE",
+          "genRosso": false
+        },
+        {
+          "code": "LA101",
+          "title": "GIOITE SEMPRE NEL SIGNORE",
+          "genRosso": false
+        },
+        {
+          "code": "LA106",
+          "title": "IL CANTO DEL MARE",
+          "genRosso": false
+        },
+        {
+          "code": "LA120",
+          "title": "IL REGNO DI DIO",
+          "genRosso": false
+        },
+        {
+          "code": "LA123",
+          "title": "ILLUMINA IL CUORE MIO",
+          "genRosso": false
+        },
+        {
+          "code": "LA127",
+          "title": "IL SIGNORE E’ IL MIO PASTORE",
+          "genRosso": false
+        },
+        {
+          "code": "LA131",
+          "title": "IO CREDO RISORGERO’",
+          "genRosso": false
+        },
+        {
+          "code": "LA141",
+          "title": "LA MIA VOCE SIGNORE ASCOLTA",
+          "genRosso": false
+        },
+        {
+          "code": "LA142",
+          "title": "LAUDATO SII, O MI’ SIGNORE",
+          "subtitle": "Agape",
+          "genRosso": false
+        },
+        {
+          "code": "LA151",
+          "title": "MADRE DELLA SPERANZA",
+          "genRosso": false
+        },
+        {
+          "code": "LA153",
+          "title": "LO SPIRITO DEL SIGNORE",
+          "genRosso": false
+        },
+        {
+          "code": "LA165",
+          "title": "NOI CANTEREMO GLORIA A TE",
+          "genRosso": false
+        },
+        {
+          "code": "LA168",
+          "title": "MISERERE",
+          "subtitle": "Gregorio Allegri",
+          "genRosso": false
+        },
+        {
+          "code": "LA171",
+          "title": "NELLA CHIESA DEL SIGNORE",
+          "genRosso": false
+        },
+        {
+          "code": "LA172",
+          "title": "MI PENSAMIENTO ERES TU",
+          "genRosso": false
+        },
+        {
+          "code": "LA173",
+          "title": "O DIO UN CUORE PURO",
+          "genRosso": false
+        },
+        {
+          "code": "LA176",
+          "title": "O AMORE INEFFABILE",
+          "genRosso": false
+        },
+        {
+          "code": "LA181",
+          "title": "PURIFICAMI. O SIGNORE",
+          "genRosso": false
+        },
+        {
+          "code": "LA193",
+          "title": "PER SEMPRE RE DELLA GLORIA",
+          "genRosso": false
+        },
+        {
+          "code": "LA196",
+          "title": "POPOLI TUTTI, LODATE IL SIGNORE",
+          "genRosso": false
+        },
+        {
+          "code": "LA201",
+          "title": "SALDO E’ IL MIO CUORE, DIO",
+          "genRosso": false
+        },
+        {
+          "code": "LA202",
+          "title": "PRECONIO PASQUALE.",
+          "genRosso": false
+        },
+        {
+          "code": "LA210",
+          "title": "RACCOGLI O PADRE",
+          "genRosso": false
+        },
+        {
+          "code": "LA212",
+          "title": "PARABOLA DEL SEMINATORE",
+          "genRosso": false
+        },
+        {
+          "code": "LA216",
+          "title": "SANTO IL SIGNORE",
+          "subtitle": "MARCIA F.",
+          "genRosso": false
+        },
+        {
+          "code": "LA219",
+          "title": "RE DI GLORIA",
+          "genRosso": false
+        },
+        {
+          "code": "LA220",
+          "title": "RESTA CON NOI",
+          "genRosso": false
+        },
+        {
+          "code": "LA232",
+          "title": "SEGNI DEL TUO AMORE",
+          "genRosso": false
+        },
+        {
+          "code": "LA245",
+          "title": "SHEMA’ ISRAEL",
+          "subtitle": "E. Preghiere",
+          "genRosso": false
+        },
+        {
+          "code": "LA247",
+          "title": "SIA QUESTA O MADRE",
+          "genRosso": false
+        },
+        {
+          "code": "LA250",
+          "title": "TU DIO AMORE",
+          "genRosso": false
+        },
+        {
+          "code": "LA251",
+          "title": "TU SEI",
+          "subtitle": "p. paci-d. preti) (in La e Sol",
+          "genRosso": false
+        },
+        {
+          "code": "LA253",
+          "title": "TE AL CENTRO DEL MIO CUORE",
+          "genRosso": false
+        },
+        {
+          "code": "LA260",
+          "title": "VOGLIO CANTARE AL SIGNOR",
+          "genRosso": false
+        },
+        {
+          "code": "LA261",
+          "title": "TU SEI, SIGNORE",
+          "genRosso": false
+        },
+        {
+          "code": "LA264",
+          "title": "VIENI, VIENI SPIRITO D’AMORE",
+          "genRosso": false
+        },
+        {
+          "code": "LA271",
+          "title": "VI DARO’ UN CUORE NUOVO",
+          "genRosso": false
+        },
+        {
+          "code": "LA274",
+          "title": "VIENI SIGNORE",
+          "genRosso": false
+        },
+        {
+          "code": "LA285",
+          "title": "ORA E’ TEMPO DI ANDARE",
+          "genRosso": false
+        },
+        {
+          "code": "LA290",
+          "title": "IL CANTO DELL’AMORE",
+          "genRosso": false
+        },
+        {
+          "code": "LA291",
+          "title": "FA CHE IO CREDA",
+          "genRosso": false
+        },
+        {
+          "code": "LA300",
+          "title": "GLORIA AL SIGNORE CHE SALVA",
+          "genRosso": false
+        },
+        {
+          "code": "LA304",
+          "title": "RIPRENDIAMO IL VIAGGIO",
+          "genRosso": false
+        },
+        {
+          "code": "LA320",
+          "title": "VOGLIAMO CANTARE L’AMORE",
+          "genRosso": false
+        },
+        {
+          "code": "LA323",
+          "title": "ALLA MENSA DEL SIGNORE",
+          "genRosso": false
+        },
+        {
+          "code": "LA326",
+          "title": "SIGNORE CHE A PIETRO PENTITO",
+          "genRosso": false
+        },
+        {
+          "code": "LA331",
+          "title": "ALZA LE BRACCIA, APRI IL TUO CUORE",
+          "genRosso": false
+        },
+        {
+          "code": "LA337",
+          "title": "DIO TI ADORERO’",
+          "genRosso": false
+        },
+        {
+          "code": "LA340",
+          "title": "BENEDETTO TU SIGNORE",
+          "genRosso": false
+        },
+        {
+          "code": "LA342",
+          "title": "DEL TUO SPIRITO SIGNORE",
+          "genRosso": false
+        },
+        {
+          "code": "LA344",
+          "title": "PEACE MIO AMORE",
+          "genRosso": false
+        },
+        {
+          "code": "004",
+          "title": "Noi canteremo",
+          "genRosso": false
+        },
+        {
+          "code": "006",
+          "title": "Signore Padre Santo",
+          "genRosso": false
+        },
+        {
+          "code": "007",
+          "title": "Cantico dei redenti",
+          "genRosso": false
+        },
+        {
+          "code": "013",
+          "title": "Come canto d’amore",
+          "genRosso": false
+        },
+        {
+          "code": "015",
+          "title": "Alzano i fiumi Signore",
+          "genRosso": false
+        },
+        {
+          "code": "025",
+          "title": "Alleluia lodate il Signore",
+          "genRosso": false
+        },
+        {
+          "code": "031",
+          "title": "Alleluia al Signore dei cieli",
+          "genRosso": false
+        },
+        {
+          "code": "032",
+          "title": "Lodate il Signore",
+          "genRosso": false
+        },
+        {
+          "code": "036",
+          "title": "Donaci un cuore nuovo",
+          "genRosso": false
+        },
+        {
+          "code": "064",
+          "title": "Su questo altare",
+          "genRosso": false
+        },
+        {
+          "code": "070",
+          "title": "Verso l’altare",
+          "genRosso": false
+        },
+        {
+          "code": "084",
+          "title": "Signore, sei Tu il mio pastor",
+          "genRosso": false
+        },
+        {
+          "code": "087",
+          "title": "Il Signore ci ha amato",
+          "genRosso": false
+        },
+        {
+          "code": "089",
+          "title": "Io loderò il Signore",
+          "genRosso": false
+        },
+        {
+          "code": "092",
+          "title": "Il canto della creazione",
+          "genRosso": false
+        },
+        {
+          "code": "102",
+          "title": "Dove due o tre [Versione Sammartinese]",
+          "genRosso": false
+        },
+        {
+          "code": "103",
+          "title": "Beatitudine",
+          "subtitle": "Dove due o tre",
+          "genRosso": false
+        },
+        {
+          "code": "107",
+          "title": "L’amore",
+          "genRosso": false
+        },
+        {
+          "code": "114",
+          "title": "Il giorno ormai scompare",
+          "genRosso": false
+        },
+        {
+          "code": "129",
+          "title": "Voglio esaltare",
+          "genRosso": false
+        },
+        {
+          "code": "130",
+          "title": "E canteremo",
+          "genRosso": false
+        },
+        {
+          "code": "133",
+          "title": "Sii esaltato Signore",
+          "genRosso": false
+        },
+        {
+          "code": "136",
+          "title": "Saldo è il mio cuore in Dio",
+          "genRosso": false
+        },
+        {
+          "code": "142",
+          "title": "Ti ringrazio mio Signore",
+          "genRosso": false
+        },
+        {
+          "code": "143",
+          "title": "Gloria al Re dei re",
+          "genRosso": false
+        },
+        {
+          "code": "159",
+          "title": "Preghiera dei poveri di Jahve’",
+          "genRosso": false
+        },
+        {
+          "code": "171",
+          "title": "Perdonami mio Signore",
+          "subtitle": "Claudio Chieffo",
+          "genRosso": false
+        },
+        {
+          "code": "172",
+          "title": "Padre perdona",
+          "genRosso": false
+        },
+        {
+          "code": "176",
+          "title": "Prendete e mangiate",
+          "genRosso": false
+        },
+        {
+          "code": "177",
+          "title": "Signore dolce volto",
+          "genRosso": false
+        },
+        {
+          "code": "178",
+          "title": "Se il Signore non",
+          "genRosso": false
+        },
+        {
+          "code": "244",
+          "title": "Alla Tua presenza",
+          "genRosso": false
+        },
+        {
+          "code": "252",
+          "title": "Mia forza è il Signore",
+          "genRosso": false
+        },
+        {
+          "code": "258",
+          "title": "Sempre canterò",
+          "subtitle": "-3 semitoni",
+          "genRosso": false
+        },
+        {
+          "code": "262",
+          "title": "Ti rendiamo grazie",
+          "genRosso": false
+        },
+        {
+          "code": "277",
+          "title": "Ballata dell’amore vero",
+          "genRosso": false
+        },
+        {
+          "code": "278",
+          "title": "E' la gioia che fa cantare",
+          "genRosso": false
+        },
+        {
+          "code": "280",
+          "title": "Creati per Te",
+          "genRosso": false
+        },
+        {
+          "code": "316",
+          "title": "Annunciare",
+          "genRosso": false
+        },
+        {
+          "code": "319",
+          "title": "Come creta",
+          "genRosso": false
+        },
+        {
+          "code": "321",
+          "title": "Jesus Christ you are my life",
+          "genRosso": false
+        },
+        {
+          "code": "330",
+          "title": "Tuo è il regno",
+          "genRosso": false
+        },
+        {
+          "code": "339",
+          "title": "Questo amore",
+          "genRosso": false
+        },
+        {
+          "code": "357",
+          "title": "Venimus adorare Eum",
+          "subtitle": "INNO DELLA XX GMG",
+          "genRosso": false
+        },
+        {
+          "code": "383",
+          "title": "Ave Maria, splendore del mattino",
+          "genRosso": false
+        },
+        {
+          "code": "388",
+          "title": "Il Signore è il pastore della vita mia",
+          "genRosso": false
+        },
+        {
+          "code": "407",
+          "title": "Del tuo Spirito, Signore, è piena la terra",
+          "genRosso": false
+        },
+        {
+          "code": "408",
+          "title": "Attingeremo con gioia",
+          "genRosso": false
+        },
+        {
+          "code": "415",
+          "title": "Re dei Re",
+          "subtitle": "RNS",
+          "genRosso": false
+        },
+        {
+          "code": "416",
+          "title": "Ti loderò, ti adorerò, ti canterò",
+          "subtitle": "RNS",
+          "genRosso": false
+        },
+        {
+          "code": "418",
+          "title": "Servire è regnare (Gen Verde) ♫",
+          "subtitle": "Gen Verde",
+          "genRosso": false
+        },
+        {
+          "code": "SP001",
+          "title": "Signore pietà",
+          "subtitle": "f. buttazzo",
+          "genRosso": false
+        },
+        {
+          "code": "SP004",
+          "title": "Signore nostra pace",
+          "subtitle": "g. tranchida",
+          "genRosso": false
+        },
+        {
+          "code": "SP015",
+          "title": "Alleluia - la nostra festa",
+          "subtitle": "in Re",
+          "genRosso": false
+        },
+        {
+          "code": "SP021",
+          "title": "Alleluia - vieni Signore",
+          "genRosso": false
+        },
+        {
+          "code": "SP022",
+          "title": "Alleluia al Redentor",
+          "subtitle": "rns",
+          "genRosso": false
+        },
+        {
+          "code": "SP023",
+          "title": "Alleluia - da chi andremo",
+          "genRosso": false
+        },
+        {
+          "code": "SP030",
+          "title": "Santo 1",
+          "subtitle": "c. rossi–m. emberti gialloreti",
+          "genRosso": false
+        },
+        {
+          "code": "SP031",
+          "title": "Santo 2",
+          "subtitle": "m. bonfitto (in Re)",
+          "genRosso": false
+        },
+        {
+          "code": "SP039",
+          "title": "Santo il Signore Dio",
+          "genRosso": false
+        },
+        {
+          "code": "SP043",
+          "title": "Santo - zaire",
+          "subtitle": "in Sol",
+          "genRosso": false
+        },
+        {
+          "code": "SP044",
+          "title": "Santo - zaire",
+          "subtitle": "in Mi",
+          "genRosso": false
+        },
+        {
+          "code": "SP046",
+          "title": "Santo il Signore",
+          "subtitle": "g. tranchida",
+          "genRosso": false
+        },
+        {
+          "code": "SP054",
+          "title": "Padre nostro",
+          "subtitle": "m. giombini (in Do)",
+          "genRosso": false
+        },
+        {
+          "code": "SP056",
+          "title": "Agnello di Dio",
+          "subtitle": "rns (in Re)",
+          "genRosso": false
+        },
+        {
+          "code": "SP060",
+          "title": "Acclamate al Signore",
+          "subtitle": "m. frisina (in Do)",
+          "genRosso": false
+        },
+        {
+          "code": "SP061",
+          "title": "Canto dei tre giovani",
+          "subtitle": "rns",
+          "genRosso": false
+        },
+        {
+          "code": "SP063",
+          "title": "Lodate il Signore dai cieli",
+          "subtitle": "in Do",
+          "genRosso": false
+        },
+        {
+          "code": "SP066",
+          "title": "Amo il Signore perché ascolta",
+          "subtitle": "in Mi",
+          "genRosso": false
+        },
+        {
+          "code": "SP067",
+          "title": "Venite, applaudiamo al Signore",
+          "subtitle": "sal 94 (in Sol)",
+          "genRosso": false
+        },
+        {
+          "code": "SP070",
+          "title": "Benedirò il Signore",
+          "subtitle": "in Do",
+          "genRosso": false
+        },
+        {
+          "code": "SP078",
+          "title": "Ascolta il mio cuore",
+          "subtitle": "rns grazie",
+          "genRosso": false
+        },
+        {
+          "code": "SP081",
+          "title": "Dio ha un cuore",
+          "subtitle": "g. cento",
+          "genRosso": false
+        },
+        {
+          "code": "SP083",
+          "title": "Oggi Signore",
+          "subtitle": "g. cento",
+          "genRosso": false
+        },
+        {
+          "code": "SP086",
+          "title": "Scusa Signore",
+          "subtitle": "biagioli (in Re)",
+          "genRosso": false
+        },
+        {
+          "code": "SP088",
+          "title": "Padre voglio ritornare da te",
+          "genRosso": false
+        },
+        {
+          "code": "SP089",
+          "title": "Un cuore nuovo",
+          "subtitle": "f. buttazzo (in Mi-)",
+          "genRosso": false
+        },
+        {
+          "code": "SP092",
+          "title": "Se non ritornerete",
+          "subtitle": "c. chieffo",
+          "genRosso": false
+        },
+        {
+          "code": "SP100",
+          "title": "Prendi la mia vita",
+          "subtitle": "rns",
+          "genRosso": false
+        },
+        {
+          "code": "SP102",
+          "title": "Accetta, o Padre",
+          "subtitle": "b. guidotti",
+          "genRosso": false
+        },
+        {
+          "code": "SP104",
+          "title": "Io ti offro",
+          "subtitle": "cd.cloninger-d. moen (in Re)",
+          "genRosso": false
+        },
+        {
+          "code": "SP113",
+          "title": "Rendete grazie",
+          "subtitle": "d. moen",
+          "genRosso": false
+        },
+        {
+          "code": "SP115",
+          "title": "Donaci Te stesso",
+          "subtitle": "p migani (in Re-)",
+          "genRosso": false
+        },
+        {
+          "code": "SP118",
+          "title": "Io vedo il Re",
+          "subtitle": "in Sol",
+          "genRosso": false
+        },
+        {
+          "code": "SP122",
+          "title": "Davanti al Re",
+          "subtitle": "rns (in Sol)",
+          "genRosso": false
+        },
+        {
+          "code": "SP128",
+          "title": "Dov’è carità e amore",
+          "subtitle": "in Si7",
+          "genRosso": false
+        },
+        {
+          "code": "SP135",
+          "title": "Adoro Te",
+          "subtitle": "rns) (in Re e Do",
+          "genRosso": false
+        },
+        {
+          "code": "SP139",
+          "title": "Quando l’amore chiama",
+          "subtitle": "p. cori",
+          "genRosso": false
+        },
+        {
+          "code": "SP141",
+          "title": "Stella polare",
+          "subtitle": "gen verde",
+          "genRosso": false
+        },
+        {
+          "code": "SP142",
+          "title": "Nel tuo silenzio",
+          "subtitle": "gen v.- r. (in Re)",
+          "genRosso": false
+        },
+        {
+          "code": "SP144",
+          "title": "Resto con Te",
+          "subtitle": "gen v. mistero pasquale",
+          "genRosso": false
+        },
+        {
+          "code": "SP145",
+          "title": "Dolce Cuor",
+          "subtitle": "in Do e Re",
+          "genRosso": false
+        },
+        {
+          "code": "SP148",
+          "title": "Voglio adorare Te",
+          "subtitle": "rns",
+          "genRosso": false
+        },
+        {
+          "code": "SP149",
+          "title": "Hai dato un cibo",
+          "subtitle": "in Re e Do",
+          "genRosso": false
+        },
+        {
+          "code": "SP151",
+          "title": "Tu qui",
+          "subtitle": "p. paci-d. preti) (in La e Sol",
+          "genRosso": false
+        },
+        {
+          "code": "SP152",
+          "title": "Cuore di Cristo",
+          "subtitle": "m. frisina",
+          "genRosso": false
+        },
+        {
+          "code": "SP159",
+          "title": "Dio è amore",
+          "subtitle": "rns",
+          "genRosso": false
+        },
+        {
+          "code": "SP162",
+          "title": "Non c’è amore più grande",
+          "subtitle": "m.t.hender-son, n.l.uelmen, j.k.belamide / gen v. mist. pasquale",
+          "genRosso": false
+        },
+        {
+          "code": "SP163",
+          "title": "Vivere la vita",
+          "subtitle": "gen verde",
+          "genRosso": false
+        },
+        {
+          "code": "SP174",
+          "title": "Le tue meraviglie",
+          "subtitle": "in Re",
+          "genRosso": false
+        },
+        {
+          "code": "SP175",
+          "title": "Resta accanto a me",
+          "subtitle": "gen verde",
+          "genRosso": false
+        },
+        {
+          "code": "SP177",
+          "title": "Annunceremo che Tu",
+          "subtitle": "p. auricchio",
+          "genRosso": false
+        },
+        {
+          "code": "SP182",
+          "title": "Preghiera",
+          "subtitle": "p. fanelli",
+          "genRosso": false
+        },
+        {
+          "code": "SP185",
+          "title": "Padre per sempre",
+          "subtitle": "rns",
+          "genRosso": false
+        },
+        {
+          "code": "SP188",
+          "title": "Vocazione",
+          "subtitle": "pa. sequeri in cerca d’autore",
+          "genRosso": false
+        },
+        {
+          "code": "SP189",
+          "title": "Here I am, Lord",
+          "subtitle": "d. schutte",
+          "genRosso": false
+        },
+        {
+          "code": "SP194",
+          "title": "Dal tronco di Jesse",
+          "subtitle": "f. buttazzo – f. baggio - d. ricci - d. semprini maranatha vieni signore",
+          "genRosso": false
+        },
+        {
+          "code": "SP197",
+          "title": "Dio s’è fatto come noi",
+          "subtitle": "in Do e Re",
+          "genRosso": false
+        },
+        {
+          "code": "SP198",
+          "title": "Tutta la Terra",
+          "subtitle": "d. ricci salmo resp.",
+          "genRosso": false
+        },
+        {
+          "code": "SP203",
+          "title": "Venite fedeli / A",
+          "subtitle": "in Re",
+          "genRosso": false
+        },
+        {
+          "code": "SP206",
+          "title": "Signore sei venuto",
+          "subtitle": "l. scaglianti",
+          "genRosso": false
+        },
+        {
+          "code": "SP210",
+          "title": "Amore abbandonato",
+          "subtitle": "p.sequeri - m.t.hen-derson, n.l.uelmen, j.k.belamide / gen v. mist. pasquale",
+          "genRosso": false
+        },
+        {
+          "code": "SP213",
+          "title": "È risorto il Signore",
+          "subtitle": "in Sol e Fa",
+          "genRosso": false
+        },
+        {
+          "code": "SP218",
+          "title": "Vieni, Spirito d’amore",
+          "subtitle": "rns",
+          "genRosso": false
+        },
+        {
+          "code": "SP221",
+          "title": "Spirito santo vieni",
+          "subtitle": "c. recalcati",
+          "genRosso": false
+        },
+        {
+          "code": "SP226",
+          "title": "Spirito d’amore",
+          "subtitle": "rns",
+          "genRosso": false
+        },
+        {
+          "code": "SP227",
+          "title": "Spirito",
+          "subtitle": "in Re e Do",
+          "genRosso": false
+        },
+        {
+          "code": "SP229",
+          "title": "Litanie a Maria",
+          "subtitle": "g. cento (in Re)",
+          "genRosso": false
+        },
+        {
+          "code": "SP235",
+          "title": "Salve Regina",
+          "subtitle": "gen v. è bello lodarti",
+          "genRosso": false
+        },
+        {
+          "code": "SP236",
+          "title": "Vivere dentro",
+          "subtitle": "gen verde gratitudine",
+          "genRosso": false
+        },
+        {
+          "code": "SP237",
+          "title": "Canto a te, Maria",
+          "subtitle": "gen v. (in Re)",
+          "genRosso": false
+        },
+        {
+          "code": "SP242",
+          "title": "in me cose grandi",
+          "subtitle": "rns (in Re)",
+          "genRosso": false
+        },
+        {
+          "code": "SP244",
+          "title": "Gioisci regina",
+          "subtitle": "in Do",
+          "genRosso": false
+        },
+        {
+          "code": "SP250",
+          "title": "Ave Regina dei cieli",
+          "subtitle": "lit.-m.zambuto",
+          "genRosso": false
+        },
+        {
+          "code": "SP254",
+          "title": "Ascolta la preghiera. Ai piedi della croce",
+          "subtitle": "d. semprini) (in Si- e La-",
+          "genRosso": false
+        },
+        {
+          "code": "SP255",
+          "title": "Ho respirato il tuo Sì",
+          "subtitle": "g. cento",
+          "genRosso": false
+        },
+        {
+          "code": "SP256",
+          "title": "Piccola donna di Nazareth",
+          "subtitle": "g.cento",
+          "genRosso": false
+        },
+        {
+          "code": "SP257",
+          "title": "Mia Madre",
+          "subtitle": "g. cento Dio della gente",
+          "genRosso": false
+        },
+        {
+          "code": "SP259",
+          "title": "Tutta la terra ti prega",
+          "subtitle": "m. zambuto",
+          "genRosso": false
+        },
+        {
+          "code": "SP260",
+          "title": "Magnificat",
+          "subtitle": "com. taizè) (in Sol e Re",
+          "genRosso": false
+        },
+        {
+          "code": "SP267",
+          "title": "Chi confida nel Signore",
+          "subtitle": "sal 124",
+          "genRosso": false
+        },
+        {
+          "code": "SP270",
+          "title": "Su ali d’aquila",
+          "subtitle": "m. joncas)(in Re7+",
+          "genRosso": false
+        },
+        {
+          "code": "SP272",
+          "title": "Chi ci separerà",
+          "subtitle": "rm 8,31-39 - m. frisina chi ci separerà dall’amore di cristo? (in Re)",
+          "genRosso": false
+        },
+        {
+          "code": "SP273",
+          "title": "Tutto il mio amore",
+          "subtitle": "os 2 - p.cori (in Fa)",
+          "genRosso": false
+        },
+        {
+          "code": "SP274",
+          "title": "Non temere",
+          "subtitle": "m. frisina",
+          "genRosso": false
+        },
+        {
+          "code": "SP276",
+          "title": "L’acqua viva",
+          "subtitle": "m. frisina (in Re-)",
+          "genRosso": false
+        },
+        {
+          "code": "SP277",
+          "title": "Io l’attirerò",
+          "subtitle": "com. maria",
+          "genRosso": false
+        },
+        {
+          "code": "SP286",
+          "title": "O Signore, nostro Dio",
+          "subtitle": "m. frisina",
+          "genRosso": false
+        },
+        {
+          "code": "SP293",
+          "title": "Io voglio amarti",
+          "subtitle": "ter. lis.-a. agrelli",
+          "genRosso": false
+        },
+        {
+          "code": "DG027",
+          "title": "Credo in Te",
+          "genRosso": false
+        },
+        {
+          "code": "DG046",
+          "title": "In un mondo maschere",
+          "subtitle": "canto dell’amicizia",
+          "genRosso": false
+        },
+        {
+          "code": "DG047",
+          "title": "Inno all’Amore",
+          "subtitle": "Debora Vezzani",
+          "genRosso": false
+        },
+        {
+          "code": "DG048",
+          "title": "Invochiamo la tua presenza",
+          "genRosso": false
+        },
+        {
+          "code": "DG072",
+          "title": "Preghiera per la pace",
+          "genRosso": false
+        },
+        {
+          "code": "DG073",
+          "title": "Preghiera semplice",
+          "genRosso": false
+        },
+        {
+          "code": "DG075",
+          "title": "Rendo grazie a Te Signor",
+          "genRosso": false
+        },
+        {
+          "code": "DG076",
+          "title": "Restate qui",
+          "genRosso": false
+        },
+        {
+          "code": "DG086",
+          "title": "Se prendo le ali",
+          "genRosso": false
+        },
+        {
+          "code": "DG094",
+          "title": "Stupore di un nuovo canto",
+          "genRosso": false
+        },
+        {
+          "code": "DG101",
+          "title": "Un amore imperfetto",
+          "genRosso": false
+        },
+        {
+          "code": "DG102",
+          "title": "Veni Creator",
+          "genRosso": false
+        },
+        {
+          "code": "DG107",
+          "title": "Volare Volare",
+          "genRosso": false
+        },
+        {
+          "code": "LG001",
+          "title": "IO TI PRENDO COME MIA SPOSA",
+          "genRosso": false
+        },
+        {
+          "code": "LG003",
+          "title": "OGGI PRENDO TE",
+          "genRosso": false
+        },
+        {
+          "code": "LG008",
+          "title": "PADRE NOSTRO DI S. ANDREA",
+          "genRosso": false
+        },
+        {
+          "code": "LG020",
+          "title": "SENZA FRONTIERE",
+          "genRosso": false
+        },
+        {
+          "code": "LG037",
+          "title": "SANTO",
+          "subtitle": "S. GREGORIO",
+          "genRosso": false
+        },
+        {
+          "code": "LG046",
+          "title": "CREDO IN TE",
+          "genRosso": false
+        },
+        {
+          "code": "SM009",
+          "title": "ALLELUIA",
+          "subtitle": "Gesù è il re",
+          "genRosso": false
+        },
+        {
+          "code": "SM020",
+          "title": "DOLCE SENTIRE",
+          "genRosso": false
+        },
+        {
+          "code": "SM027",
+          "title": "IO LO SO SIGNORE",
+          "genRosso": false
+        },
+        {
+          "code": "SM036",
+          "title": "RISURREZIONE",
+          "genRosso": false
+        },
+        {
+          "code": "SM039",
+          "title": "SIGNORE DA CHI ANDREMO",
+          "genRosso": false
+        },
+        {
+          "code": "FJ024",
+          "title": "LAUDATO SII MIO DOLCISSIMO SIGNORE",
+          "genRosso": false
+        },
+        {
+          "code": "FJ030",
+          "title": "ABBA' PADRE",
+          "subtitle": "S. Martinez",
+          "genRosso": false
+        },
+        {
+          "code": "FJ041",
+          "title": "NELLA LUCE DEL SIGNORE MARCIAMO",
+          "genRosso": false
+        },
+        {
+          "code": "FJ042",
+          "title": "CELEBRIAMO IL DIO D'AMORE",
+          "genRosso": false
+        },
+        {
+          "code": "FJ043",
+          "title": "DAL PROFONDO O SIGNORE",
+          "genRosso": false
+        },
+        {
+          "code": "FJ044",
+          "title": "ARDERANNO SEMPRE I NOSTRI CUORI",
+          "genRosso": false
+        },
+        {
+          "code": "FJ045",
+          "title": "ALLELUIA AL  REDENTORE",
+          "subtitle": "rns",
+          "genRosso": false
+        },
+        {
+          "code": "FJ055",
+          "title": "CI LIBERERA' IL SIGNOR",
+          "genRosso": false
+        },
+        {
+          "code": "FJ070",
+          "title": "GLORIA AL SIGNORE CHE SALVA",
+          "genRosso": false
+        },
+        {
+          "code": "FJ075",
+          "title": "CANTERO' AL SIGNORE PER SEMPRE",
+          "genRosso": false
+        },
+        {
+          "code": "FJ076",
+          "title": "GRANDE E' IL SIGNORE",
+          "genRosso": false
+        },
+        {
+          "code": "FJ078",
+          "title": "DAVANTI A QUESTO AMORE",
+          "genRosso": false
+        }
+      ]
+    },
+    {
+      "title": "Io vorrei",
+      "stato": "ok_gen",
+      "gen": [
+        {
+          "code": "121",
+          "title": "A Te vorrei dire",
+          "genRosso": true
+        },
+        {
+          "code": "192",
+          "title": "Madre io vorrei [Pierangelo Sequeri]",
+          "subtitle": "Sequeri",
+          "genRosso": true
+        },
+        {
+          "code": "DG108",
+          "title": "Vorrei saperti amare",
+          "subtitle": "Come ti ama Dio",
+          "genRosso": true
+        }
+      ],
+      "other": []
+    },
+    {
+      "title": "Io vorrei, io vorrei",
+      "stato": "ok_gen",
+      "gen": [
+        {
+          "code": "121",
+          "title": "A Te vorrei dire",
+          "genRosso": true
+        },
+        {
+          "code": "192",
+          "title": "Madre io vorrei [Pierangelo Sequeri]",
+          "subtitle": "Sequeri",
+          "genRosso": true
+        },
+        {
+          "code": "DG108",
+          "title": "Vorrei saperti amare",
+          "subtitle": "Come ti ama Dio",
+          "genRosso": true
+        }
+      ],
+      "other": []
+    },
+    {
+      "title": "Sì, vorrei, vorrei...",
+      "stato": "ok_gen",
+      "gen": [
+        {
+          "code": "121",
+          "title": "A Te vorrei dire",
+          "genRosso": true
+        },
+        {
+          "code": "192",
+          "title": "Madre io vorrei [Pierangelo Sequeri]",
+          "subtitle": "Sequeri",
+          "genRosso": true
+        },
+        {
+          "code": "DG108",
+          "title": "Vorrei saperti amare",
+          "subtitle": "Come ti ama Dio",
+          "genRosso": true
+        }
+      ],
+      "other": []
+    },
+    {
+      "title": "(Mi-)",
+      "stato": "ok_gen",
+      "gen": [
+        {
+          "code": "B5",
+          "title": "Gloria a Dio",
+          "subtitle": "Lodate Dio — tonalità MI",
+          "genRosso": true
+        },
+        {
+          "code": "LA185",
+          "title": "PADRE MIO TI CHIAMERO’",
+          "genRosso": true
+        },
+        {
+          "code": "LA192",
+          "title": "PADRE MIO",
+          "genRosso": true
+        },
+        {
+          "code": "SP180",
+          "title": "Ricominciare",
+          "subtitle": "gen rosso",
+          "genRosso": true
+        },
+        {
+          "code": "SP280",
+          "title": "Vieni e seguimi",
+          "subtitle": "gen r. se siamo uniti",
+          "genRosso": true
+        }
+      ],
+      "other": [
+        {
+          "code": "B9",
+          "title": "Gloria",
+          "subtitle": "Buttazzo / Beltrami",
+          "genRosso": false
+        },
+        {
+          "code": "LA28",
+          "title": "ARTIGIANO MISTERIOSO",
+          "genRosso": false
+        },
+        {
+          "code": "LA40",
+          "title": "CANZONE DI SAN DAMIANO",
+          "subtitle": "R. Ortolani",
+          "genRosso": false
+        },
+        {
+          "code": "LA41",
+          "title": "CAMMINERO’",
+          "subtitle": "Alberto Marani",
+          "genRosso": false
+        },
+        {
+          "code": "LA43",
+          "title": "CAMMINIAMO INCONTRO AL SIGNORE",
+          "genRosso": false
+        },
+        {
+          "code": "LA45",
+          "title": "CAMMINIAMO SULLA STRADA",
+          "genRosso": false
+        },
+        {
+          "code": "LA50",
+          "title": "CHI E’ MIA MADRE",
+          "subtitle": "D. Machetta",
+          "genRosso": false
+        },
+        {
+          "code": "LA55",
+          "title": "COME RAMI D'OLIVO",
+          "genRosso": false
+        },
+        {
+          "code": "LA56",
+          "title": "CUSTODISCIMI",
+          "genRosso": false
+        },
+        {
+          "code": "LA73",
+          "title": "E MI SORPRENDE",
+          "genRosso": false
+        },
+        {
+          "code": "LA77",
+          "title": "DIO MIO PERCHE’ MI HAI",
+          "genRosso": false
+        },
+        {
+          "code": "LA89",
+          "title": "ECCOMI",
+          "subtitle": "m. frisina",
+          "genRosso": false
+        },
+        {
+          "code": "LA118",
+          "title": "IL PANE DEL CAMMINO",
+          "genRosso": false
+        },
+        {
+          "code": "LA123",
+          "title": "ILLUMINA IL CUORE MIO",
+          "genRosso": false
+        },
+        {
+          "code": "LA127",
+          "title": "IL SIGNORE E’ IL MIO PASTORE",
+          "genRosso": false
+        },
+        {
+          "code": "LA135",
+          "title": "LA MIA ANIMA CANTA",
+          "genRosso": false
+        },
+        {
+          "code": "LA141",
+          "title": "LA MIA VOCE SIGNORE ASCOLTA",
+          "genRosso": false
+        },
+        {
+          "code": "LA142",
+          "title": "LAUDATO SII, O MI’ SIGNORE",
+          "subtitle": "Agape",
+          "genRosso": false
+        },
+        {
+          "code": "LA152",
+          "title": "LE MIE MANI SON PIENE",
+          "genRosso": false
+        },
+        {
+          "code": "LA160",
+          "title": "MIRA IL TUO POPOLO",
+          "genRosso": false
+        },
+        {
+          "code": "LA168",
+          "title": "MISERERE",
+          "subtitle": "Gregorio Allegri",
+          "genRosso": false
+        },
+        {
+          "code": "LA172",
+          "title": "MI PENSAMIENTO ERES TU",
+          "genRosso": false
+        },
+        {
+          "code": "LA174",
+          "title": "O DIO, TU SEI IL MIO DIO",
+          "genRosso": false
+        },
+        {
+          "code": "LA178",
+          "title": "PACE A TE FRATELLO MIO",
+          "genRosso": false
+        },
+        {
+          "code": "LA181",
+          "title": "PURIFICAMI. O SIGNORE",
+          "genRosso": false
+        },
+        {
+          "code": "LA200",
+          "title": "QUESTO E’ IL MIO COMANDAMENTO",
+          "genRosso": false
+        },
+        {
+          "code": "LA201",
+          "title": "SALDO E’ IL MIO CUORE, DIO",
+          "genRosso": false
+        },
+        {
+          "code": "LA212",
+          "title": "PARABOLA DEL SEMINATORE",
+          "genRosso": false
+        },
+        {
+          "code": "LA225",
+          "title": "QUESTA E’ LA MIA FEDE",
+          "genRosso": false
+        },
+        {
+          "code": "LA233",
+          "title": "SANTA MARIA DEL CAMMINO",
+          "genRosso": false
+        },
+        {
+          "code": "LA243",
+          "title": "TU CI CHIAMI ALLA FESTA",
+          "genRosso": false
+        },
+        {
+          "code": "LA252",
+          "title": "TRASFORMI IN GESU’",
+          "genRosso": false
+        },
+        {
+          "code": "LA253",
+          "title": "TE AL CENTRO DEL MIO CUORE",
+          "genRosso": false
+        },
+        {
+          "code": "LA267",
+          "title": "UN GIORNO TRA LE MIE MANI",
+          "genRosso": false
+        },
+        {
+          "code": "LA283",
+          "title": "ORACAO PELA FAMILIA",
+          "genRosso": false
+        },
+        {
+          "code": "LA292",
+          "title": "LAUDATO SII, MIO DOLCISSIMO",
+          "genRosso": false
+        },
+        {
+          "code": "LA293",
+          "title": "ALLELUIA : LODE COSMICA",
+          "subtitle": "s. muti",
+          "genRosso": false
+        },
+        {
+          "code": "LA327",
+          "title": "MI BASTA LA TUA GRAZIA",
+          "genRosso": false
+        },
+        {
+          "code": "LA344",
+          "title": "PEACE MIO AMORE",
+          "genRosso": false
+        },
+        {
+          "code": "001",
+          "title": "Dio è mia luce",
+          "genRosso": false
+        },
+        {
+          "code": "015",
+          "title": "Alzano i fiumi Signore",
+          "genRosso": false
+        },
+        {
+          "code": "027",
+          "title": "Proteggimi o Dio",
+          "genRosso": false
+        },
+        {
+          "code": "043",
+          "title": "L'anima mia elevo",
+          "genRosso": false
+        },
+        {
+          "code": "080",
+          "title": "Accoglimi",
+          "genRosso": false
+        },
+        {
+          "code": "084",
+          "title": "Signore, sei Tu il mio pastor",
+          "genRosso": false
+        },
+        {
+          "code": "093",
+          "title": "San Damiano",
+          "genRosso": false
+        },
+        {
+          "code": "101",
+          "title": "Canto d’umiltà",
+          "genRosso": false
+        },
+        {
+          "code": "109",
+          "title": "Il mistero",
+          "subtitle": "in Fa/Sol",
+          "genRosso": false
+        },
+        {
+          "code": "136",
+          "title": "Saldo è il mio cuore in Dio",
+          "genRosso": false
+        },
+        {
+          "code": "142",
+          "title": "Ti ringrazio mio Signore",
+          "genRosso": false
+        },
+        {
+          "code": "171",
+          "title": "Perdonami mio Signore",
+          "subtitle": "Claudio Chieffo",
+          "genRosso": false
+        },
+        {
+          "code": "184",
+          "title": "Il canto degli umili",
+          "genRosso": false
+        },
+        {
+          "code": "219",
+          "title": "Un giorno fra le mie mani",
+          "genRosso": false
+        },
+        {
+          "code": "227",
+          "title": "Tu chi sei",
+          "subtitle": "s. tommasi) (in Mi- e Si-",
+          "genRosso": false
+        },
+        {
+          "code": "234",
+          "title": "Guidami",
+          "genRosso": false
+        },
+        {
+          "code": "252",
+          "title": "Mia forza è il Signore",
+          "genRosso": false
+        },
+        {
+          "code": "258",
+          "title": "Sempre canterò",
+          "subtitle": "-3 semitoni",
+          "genRosso": false
+        },
+        {
+          "code": "291",
+          "title": "Mistero della cena",
+          "genRosso": false
+        },
+        {
+          "code": "318",
+          "title": "Alzati amica mia",
+          "genRosso": false
+        },
+        {
+          "code": "342",
+          "title": "Tu mi guardi dalla Croce",
+          "genRosso": false
+        },
+        {
+          "code": "374",
+          "title": "Mio tutto",
+          "genRosso": false
+        },
+        {
+          "code": "382",
+          "title": "Cammina con Lui",
+          "genRosso": false
+        },
+        {
+          "code": "388",
+          "title": "Il Signore è il pastore della vita mia",
+          "genRosso": false
+        },
+        {
+          "code": "SP020",
+          "title": "Alleluia – la tua Parola",
+          "subtitle": "pa. comi",
+          "genRosso": false
+        },
+        {
+          "code": "SP025",
+          "title": "Alleluia - lode cosmica",
+          "subtitle": "s. muti",
+          "genRosso": false
+        },
+        {
+          "code": "SP028",
+          "title": "Luce in noi",
+          "subtitle": "a. beltrami – f. buttazzo",
+          "genRosso": false
+        },
+        {
+          "code": "SP037",
+          "title": "Santo 6",
+          "subtitle": "in Mi",
+          "genRosso": false
+        },
+        {
+          "code": "SP044",
+          "title": "Santo - zaire",
+          "subtitle": "in Mi",
+          "genRosso": false
+        },
+        {
+          "code": "SP048",
+          "title": "Santo 13",
+          "subtitle": "a. cimini",
+          "genRosso": false
+        },
+        {
+          "code": "SP049",
+          "title": "Santo 14",
+          "subtitle": "m. palmitessa",
+          "genRosso": false
+        },
+        {
+          "code": "SP051",
+          "title": "Santo 16",
+          "subtitle": "a. cimini",
+          "genRosso": false
+        },
+        {
+          "code": "SP052",
+          "title": "Amen, tutte le promesse",
+          "subtitle": "pa. comi",
+          "genRosso": false
+        },
+        {
+          "code": "SP059",
+          "title": "Popoli tutti acclamate",
+          "subtitle": "in La) (sl 98 - d.zschech / rns eterna è la sua misericordia 1993",
+          "genRosso": false
+        },
+        {
+          "code": "SP066",
+          "title": "Amo il Signore perché ascolta",
+          "subtitle": "in Mi",
+          "genRosso": false
+        },
+        {
+          "code": "SP077",
+          "title": "Eccomi Gesù",
+          "subtitle": "gen verde (in Mi)",
+          "genRosso": false
+        },
+        {
+          "code": "SP078",
+          "title": "Ascolta il mio cuore",
+          "subtitle": "rns grazie",
+          "genRosso": false
+        },
+        {
+          "code": "SP089",
+          "title": "Un cuore nuovo",
+          "subtitle": "f. buttazzo (in Mi-)",
+          "genRosso": false
+        },
+        {
+          "code": "SP090",
+          "title": "Abbà misericordia",
+          "subtitle": "rns",
+          "genRosso": false
+        },
+        {
+          "code": "SP100",
+          "title": "Prendi la mia vita",
+          "subtitle": "rns",
+          "genRosso": false
+        },
+        {
+          "code": "SP101",
+          "title": "Antica, eterna danza",
+          "subtitle": "m.t.henderson, j.belamide / gen v. Cerco il tuo volto",
+          "genRosso": false
+        },
+        {
+          "code": "SP115",
+          "title": "Donaci Te stesso",
+          "subtitle": "p migani (in Re-)",
+          "genRosso": false
+        },
+        {
+          "code": "SP144",
+          "title": "Resto con Te",
+          "subtitle": "gen v. mistero pasquale",
+          "genRosso": false
+        },
+        {
+          "code": "SP147",
+          "title": "Nel mistero",
+          "subtitle": "in Fa/Sol",
+          "genRosso": false
+        },
+        {
+          "code": "SP150",
+          "title": "Mia gioia sei",
+          "subtitle": "d. branca",
+          "genRosso": false
+        },
+        {
+          "code": "SP153",
+          "title": "Mi affido a Te",
+          "subtitle": "rns",
+          "genRosso": false
+        },
+        {
+          "code": "SP157",
+          "title": "Ora i miei occhi ti vedono",
+          "subtitle": "rns",
+          "genRosso": false
+        },
+        {
+          "code": "SP162",
+          "title": "Non c’è amore più grande",
+          "subtitle": "m.t.hender-son, n.l.uelmen, j.k.belamide / gen v. mist. pasquale",
+          "genRosso": false
+        },
+        {
+          "code": "SP166",
+          "title": "Come Tu mi vuoi",
+          "subtitle": "d. branca / rns",
+          "genRosso": false
+        },
+        {
+          "code": "SP170",
+          "title": "Tu ci Sei",
+          "subtitle": "s. tommasi) (in Mi- e Si-",
+          "genRosso": false
+        },
+        {
+          "code": "SP200",
+          "title": "un bimbo è nato",
+          "subtitle": "in Mi e La",
+          "genRosso": false
+        },
+        {
+          "code": "SP210",
+          "title": "Amore abbandonato",
+          "subtitle": "p.sequeri - m.t.hen-derson, n.l.uelmen, j.k.belamide / gen v. mist. pasquale",
+          "genRosso": false
+        },
+        {
+          "code": "SP212",
+          "title": "Gente di tutto il mondo",
+          "subtitle": "in Mi",
+          "genRosso": false
+        },
+        {
+          "code": "SP216",
+          "title": "È risorto",
+          "subtitle": "p. stradi - m.t. henderson, n. l. uelmen, j.k. belamide /gen verde mistero pasquale",
+          "genRosso": false
+        },
+        {
+          "code": "SP217",
+          "title": "Effonderò il mio Spirito",
+          "subtitle": "m.frisina",
+          "genRosso": false
+        },
+        {
+          "code": "SP248",
+          "title": "Gioisci figlia di Sion",
+          "subtitle": "in Mi-",
+          "genRosso": false
+        },
+        {
+          "code": "SP257",
+          "title": "Mia Madre",
+          "subtitle": "g. cento Dio della gente",
+          "genRosso": false
+        },
+        {
+          "code": "SP271",
+          "title": "Mia forza e mio canto",
+          "subtitle": "pa. comi",
+          "genRosso": false
+        },
+        {
+          "code": "SP273",
+          "title": "Tutto il mio amore",
+          "subtitle": "os 2 - p.cori (in Fa)",
+          "genRosso": false
+        },
+        {
+          "code": "SP281",
+          "title": "Alleluia - Ap 19",
+          "subtitle": "p. migani",
+          "genRosso": false
+        },
+        {
+          "code": "SP287",
+          "title": "Stringimi",
+          "subtitle": "d. moen",
+          "genRosso": false
+        },
+        {
+          "code": "SP289",
+          "title": "Omnipotens",
+          "subtitle": "franc. as.-g.difatta (in Mi-)",
+          "genRosso": false
+        },
+        {
+          "code": "SP292",
+          "title": "Nada te turbe",
+          "subtitle": "com. taizè)(in La- e Mi-",
+          "genRosso": false
+        },
+        {
+          "code": "DG001",
+          "title": "Abbracciami",
+          "genRosso": false
+        },
+        {
+          "code": "DG013",
+          "title": "Alma misionera",
+          "genRosso": false
+        },
+        {
+          "code": "DG025",
+          "title": "Conducimi Tu",
+          "genRosso": false
+        },
+        {
+          "code": "DG031",
+          "title": "Dio fammi strumento",
+          "genRosso": false
+        },
+        {
+          "code": "DG046",
+          "title": "In un mondo maschere",
+          "subtitle": "canto dell’amicizia",
+          "genRosso": false
+        },
+        {
+          "code": "DG071",
+          "title": "Potente sei mio Signor",
+          "genRosso": false
+        },
+        {
+          "code": "LG001",
+          "title": "IO TI PRENDO COME MIA SPOSA",
+          "genRosso": false
+        },
+        {
+          "code": "LG004",
+          "title": "OGNI MIA PAROLA",
+          "genRosso": false
+        },
+        {
+          "code": "LG017",
+          "title": "SE MI ACCOGLI",
+          "subtitle": "pa. sequeri (in La)",
+          "genRosso": false
+        },
+        {
+          "code": "LG028",
+          "title": "TU IL MIO RIFUGIO DIO",
+          "genRosso": false
+        },
+        {
+          "code": "SM006",
+          "title": "ALLELUIA",
+          "subtitle": "Mirco Caldart",
+          "genRosso": false
+        },
+        {
+          "code": "SM033",
+          "title": "MIO SIGNOR CHE MATTINO",
+          "genRosso": false
+        },
+        {
+          "code": "FJ014",
+          "title": "PORTAMI CON TE",
+          "genRosso": false
+        },
+        {
+          "code": "FJ024",
+          "title": "LAUDATO SII MIO DOLCISSIMO SIGNORE",
+          "genRosso": false
+        }
+      ]
+    },
+    {
+      "title": "(Do)",
+      "stato": "ok_gen",
+      "gen": [
+        {
+          "code": "224",
+          "title": "Guardando lontano",
+          "subtitle": "Gen Rosso",
+          "genRosso": true
+        },
+        {
+          "code": "SP002",
+          "title": "Signore pietà",
+          "subtitle": "gen rosso dove tu sei (in Do)",
+          "genRosso": true
+        },
+        {
+          "code": "SP003",
+          "title": "Signore pietà",
+          "subtitle": "gen rosso dove tu sei (in Re)",
+          "genRosso": true
+        },
+        {
+          "code": "SP057",
+          "title": "Agnello di Dio",
+          "subtitle": "gen r. dove tu sei",
+          "genRosso": true
+        },
+        {
+          "code": "SP080",
+          "title": "Lodate Dio",
+          "subtitle": "gen rosso dove tu sei",
+          "genRosso": true
+        },
+        {
+          "code": "SP117",
+          "title": "Sei Dio",
+          "subtitle": "gen rosso (in Do)",
+          "genRosso": true
+        },
+        {
+          "code": "SP133",
+          "title": "Dove Tu sei",
+          "subtitle": "gen rosso)(in Re e Do",
+          "genRosso": true
+        },
+        {
+          "code": "SP158",
+          "title": "Come fuoco vivo",
+          "subtitle": "gen v.-gen r. (in Do)",
+          "genRosso": true
+        },
+        {
+          "code": "SP168",
+          "title": "Resta qui con noi",
+          "subtitle": "gen r. (in Do)",
+          "genRosso": true
+        }
+      ],
+      "other": [
+        {
+          "code": "A1",
+          "title": "Ti chiedo perdono",
+          "subtitle": "Sequeri",
+          "genRosso": false
+        },
+        {
+          "code": "A9",
+          "title": "Kyrie",
+          "subtitle": "Pardonne-moi Seigneur",
+          "genRosso": false
+        },
+        {
+          "code": "A10",
+          "title": "Perdonaci Signore",
+          "genRosso": false
+        },
+        {
+          "code": "LA3",
+          "title": "ACCOGLI I NOSTRI DONI",
+          "subtitle": "f. buttazzo",
+          "genRosso": false
+        },
+        {
+          "code": "LA60",
+          "title": "DOLCE LEGNO DOLCI CHIODI",
+          "genRosso": false
+        },
+        {
+          "code": "LA61",
+          "title": "DAL PROFONDO A TE GRIDO",
+          "subtitle": "m. frisina",
+          "genRosso": false
+        },
+        {
+          "code": "LA68",
+          "title": "DOVE REGNA IL VERO AMORE",
+          "genRosso": false
+        },
+        {
+          "code": "LA75",
+          "title": "DOVE DUE O TRE",
+          "genRosso": false
+        },
+        {
+          "code": "LA82",
+          "title": "GIOIA AL MONDO",
+          "genRosso": false
+        },
+        {
+          "code": "LA85",
+          "title": "DOV’E’ CARITA’",
+          "genRosso": false
+        },
+        {
+          "code": "LA131",
+          "title": "IO CREDO RISORGERO’",
+          "genRosso": false
+        },
+        {
+          "code": "LA132",
+          "title": "IO VEDO LA TUA LUCE",
+          "genRosso": false
+        },
+        {
+          "code": "LA189",
+          "title": "SALVE DOLCE VERGINE",
+          "subtitle": "m. frisina",
+          "genRosso": false
+        },
+        {
+          "code": "LA201",
+          "title": "SALDO E’ IL MIO CUORE, DIO",
+          "genRosso": false
+        },
+        {
+          "code": "LA206",
+          "title": "QUANDO BUSSERO’",
+          "genRosso": false
+        },
+        {
+          "code": "LA215",
+          "title": "QUANDO ISRAELE USCI’ DALL’EGITTO",
+          "genRosso": false
+        },
+        {
+          "code": "LA259",
+          "title": "T'ADORIAM OSTIA DIVINA",
+          "genRosso": false
+        },
+        {
+          "code": "LA292",
+          "title": "LAUDATO SII, MIO DOLCISSIMO",
+          "genRosso": false
+        },
+        {
+          "code": "LA308",
+          "title": "LUCE DEL MONDO",
+          "genRosso": false
+        },
+        {
+          "code": "LA318",
+          "title": "SEI PICCOLA DONNA",
+          "genRosso": false
+        },
+        {
+          "code": "LA337",
+          "title": "DIO TI ADORERO’",
+          "genRosso": false
+        },
+        {
+          "code": "036",
+          "title": "Donaci un cuore nuovo",
+          "genRosso": false
+        },
+        {
+          "code": "102",
+          "title": "Dove due o tre [Versione Sammartinese]",
+          "genRosso": false
+        },
+        {
+          "code": "103",
+          "title": "Beatitudine",
+          "subtitle": "Dove due o tre",
+          "genRosso": false
+        },
+        {
+          "code": "136",
+          "title": "Saldo è il mio cuore in Dio",
+          "genRosso": false
+        },
+        {
+          "code": "138",
+          "title": "Cantando gloria",
+          "genRosso": false
+        },
+        {
+          "code": "171",
+          "title": "Perdonami mio Signore",
+          "subtitle": "Claudio Chieffo",
+          "genRosso": false
+        },
+        {
+          "code": "172",
+          "title": "Padre perdona",
+          "genRosso": false
+        },
+        {
+          "code": "177",
+          "title": "Signore dolce volto",
+          "genRosso": false
+        },
+        {
+          "code": "187",
+          "title": "Nei Cieli un grido risuonò",
+          "genRosso": false
+        },
+        {
+          "code": "188",
+          "title": "Cantando un canto nuovo",
+          "genRosso": false
+        },
+        {
+          "code": "341",
+          "title": "Dona nobis pacem",
+          "genRosso": false
+        },
+        {
+          "code": "357",
+          "title": "Venimus adorare Eum",
+          "subtitle": "INNO DELLA XX GMG",
+          "genRosso": false
+        },
+        {
+          "code": "362",
+          "title": "Rallegriamoci",
+          "subtitle": "Don Paolo Auricchio",
+          "genRosso": false
+        },
+        {
+          "code": "378",
+          "title": "Nella Tua storia il Dono",
+          "subtitle": "Inno marcia 2005",
+          "genRosso": false
+        },
+        {
+          "code": "383",
+          "title": "Ave Maria, splendore del mattino",
+          "genRosso": false
+        },
+        {
+          "code": "416",
+          "title": "Ti loderò, ti adorerò, ti canterò",
+          "subtitle": "RNS",
+          "genRosso": false
+        },
+        {
+          "code": "SP054",
+          "title": "Padre nostro",
+          "subtitle": "m. giombini (in Do)",
+          "genRosso": false
+        },
+        {
+          "code": "SP060",
+          "title": "Acclamate al Signore",
+          "subtitle": "m. frisina (in Do)",
+          "genRosso": false
+        },
+        {
+          "code": "SP063",
+          "title": "Lodate il Signore dai cieli",
+          "subtitle": "in Do",
+          "genRosso": false
+        },
+        {
+          "code": "SP064",
+          "title": "I cieli narrano",
+          "subtitle": "m. frisina (in Do)",
+          "genRosso": false
+        },
+        {
+          "code": "SP070",
+          "title": "Benedirò il Signore",
+          "subtitle": "in Do",
+          "genRosso": false
+        },
+        {
+          "code": "SP102",
+          "title": "Accetta, o Padre",
+          "subtitle": "b. guidotti",
+          "genRosso": false
+        },
+        {
+          "code": "SP111",
+          "title": "Ecco quel che abbiamo",
+          "subtitle": "gen v. (in Do)",
+          "genRosso": false
+        },
+        {
+          "code": "SP115",
+          "title": "Donaci Te stesso",
+          "subtitle": "p migani (in Re-)",
+          "genRosso": false
+        },
+        {
+          "code": "SP118",
+          "title": "Io vedo il Re",
+          "subtitle": "in Sol",
+          "genRosso": false
+        },
+        {
+          "code": "SP120",
+          "title": "Venite dal profondo",
+          "subtitle": "rns",
+          "genRosso": false
+        },
+        {
+          "code": "SP128",
+          "title": "Dov’è carità e amore",
+          "subtitle": "in Si7",
+          "genRosso": false
+        },
+        {
+          "code": "SP130",
+          "title": "Passa questo mondo",
+          "subtitle": "in Fa",
+          "genRosso": false
+        },
+        {
+          "code": "SP135",
+          "title": "Adoro Te",
+          "subtitle": "rns) (in Re e Do",
+          "genRosso": false
+        },
+        {
+          "code": "SP139",
+          "title": "Quando l’amore chiama",
+          "subtitle": "p. cori",
+          "genRosso": false
+        },
+        {
+          "code": "SP140",
+          "title": "Genti tutte proclamate",
+          "subtitle": "in Do",
+          "genRosso": false
+        },
+        {
+          "code": "SP145",
+          "title": "Dolce Cuor",
+          "subtitle": "in Do e Re",
+          "genRosso": false
+        },
+        {
+          "code": "SP148",
+          "title": "Voglio adorare Te",
+          "subtitle": "rns",
+          "genRosso": false
+        },
+        {
+          "code": "SP149",
+          "title": "Hai dato un cibo",
+          "subtitle": "in Re e Do",
+          "genRosso": false
+        },
+        {
+          "code": "SP153",
+          "title": "Mi affido a Te",
+          "subtitle": "rns",
+          "genRosso": false
+        },
+        {
+          "code": "SP157",
+          "title": "Ora i miei occhi ti vedono",
+          "subtitle": "rns",
+          "genRosso": false
+        },
+        {
+          "code": "SP193",
+          "title": "Su tutte le strade del mondo",
+          "subtitle": "g.cento",
+          "genRosso": false
+        },
+        {
+          "code": "SP196",
+          "title": "Innalziamo lo sguardo",
+          "subtitle": "f. buttazzo – f. baggio - d. ricci - d. semprini maranatha vieni sign.",
+          "genRosso": false
+        },
+        {
+          "code": "SP197",
+          "title": "Dio s’è fatto come noi",
+          "subtitle": "in Do e Re",
+          "genRosso": false
+        },
+        {
+          "code": "SP210",
+          "title": "Amore abbandonato",
+          "subtitle": "p.sequeri - m.t.hen-derson, n.l.uelmen, j.k.belamide / gen v. mist. pasquale",
+          "genRosso": false
+        },
+        {
+          "code": "SP212",
+          "title": "Gente di tutto il mondo",
+          "subtitle": "in Mi",
+          "genRosso": false
+        },
+        {
+          "code": "SP214",
+          "title": "Cristo è risorto",
+          "subtitle": "rns (in Do)",
+          "genRosso": false
+        },
+        {
+          "code": "SP227",
+          "title": "Spirito",
+          "subtitle": "in Re e Do",
+          "genRosso": false
+        },
+        {
+          "code": "SP230",
+          "title": "Salve, o dolce Vergine",
+          "subtitle": "m. frisina",
+          "genRosso": false
+        },
+        {
+          "code": "SP234",
+          "title": "Maria quando l’Amor",
+          "subtitle": "in Sol",
+          "genRosso": false
+        },
+        {
+          "code": "SP244",
+          "title": "Gioisci regina",
+          "subtitle": "in Do",
+          "genRosso": false
+        },
+        {
+          "code": "SP251",
+          "title": "Giovane donna",
+          "subtitle": "l.scaglianti-l.bancolini",
+          "genRosso": false
+        },
+        {
+          "code": "SP256",
+          "title": "Piccola donna di Nazareth",
+          "subtitle": "g.cento",
+          "genRosso": false
+        },
+        {
+          "code": "DG027",
+          "title": "Credo in Te",
+          "genRosso": false
+        },
+        {
+          "code": "DG033",
+          "title": "Dona la pace",
+          "genRosso": false
+        },
+        {
+          "code": "DG034",
+          "title": "Dove vita è davvero",
+          "genRosso": false
+        },
+        {
+          "code": "DG046",
+          "title": "In un mondo maschere",
+          "subtitle": "canto dell’amicizia",
+          "genRosso": false
+        },
+        {
+          "code": "DG075",
+          "title": "Rendo grazie a Te Signor",
+          "genRosso": false
+        },
+        {
+          "code": "DG086",
+          "title": "Se prendo le ali",
+          "genRosso": false
+        },
+        {
+          "code": "LG001",
+          "title": "IO TI PRENDO COME MIA SPOSA",
+          "genRosso": false
+        },
+        {
+          "code": "LG003",
+          "title": "OGGI PRENDO TE",
+          "genRosso": false
+        },
+        {
+          "code": "LG046",
+          "title": "CREDO IN TE",
+          "genRosso": false
+        },
+        {
+          "code": "SM020",
+          "title": "DOLCE SENTIRE",
+          "genRosso": false
+        },
+        {
+          "code": "SM026",
+          "title": "HO ABBANDONATO",
+          "genRosso": false
+        },
+        {
+          "code": "SM042",
+          "title": "VA' PER LE VIE DEL MONDO",
+          "genRosso": false
+        },
+        {
+          "code": "FJ024",
+          "title": "LAUDATO SII MIO DOLCISSIMO SIGNORE",
+          "genRosso": false
+        },
+        {
+          "code": "FJ040",
+          "title": "STRADE E PENSIERI PER DOMANI",
+          "genRosso": false
+        },
+        {
+          "code": "FJ043",
+          "title": "DAL PROFONDO O SIGNORE",
+          "genRosso": false
+        }
+      ]
+    },
+    {
+      "title": "Chi?",
+      "stato": "ok_gen",
+      "gen": [
+        {
+          "code": "LA185",
+          "title": "PADRE MIO TI CHIAMERO’",
+          "genRosso": true
+        }
+      ],
+      "other": [
+        {
+          "code": "A1",
+          "title": "Ti chiedo perdono",
+          "subtitle": "Sequeri",
+          "genRosso": false
+        },
+        {
+          "code": "LA17",
+          "title": "ALZO GLI OCCHI VERSO I MONTI",
+          "genRosso": false
+        },
+        {
+          "code": "LA49",
+          "title": "CHIESA VIVA",
+          "genRosso": false
+        },
+        {
+          "code": "LA50",
+          "title": "CHI E’ MIA MADRE",
+          "subtitle": "D. Machetta",
+          "genRosso": false
+        },
+        {
+          "code": "LA60",
+          "title": "DOLCE LEGNO DOLCI CHIODI",
+          "genRosso": false
+        },
+        {
+          "code": "LA171",
+          "title": "NELLA CHIESA DEL SIGNORE",
+          "genRosso": false
+        },
+        {
+          "code": "LA243",
+          "title": "TU CI CHIAMI ALLA FESTA",
+          "genRosso": false
+        },
+        {
+          "code": "LA297",
+          "title": "BENEDIZIONE DI SANTA CHIARA",
+          "genRosso": false
+        },
+        {
+          "code": "076",
+          "title": "Chiara è la Tua sorgente",
+          "genRosso": false
+        },
+        {
+          "code": "085",
+          "title": "Chi ha sete",
+          "genRosso": false
+        },
+        {
+          "code": "171",
+          "title": "Perdonami mio Signore",
+          "subtitle": "Claudio Chieffo",
+          "genRosso": false
+        },
+        {
+          "code": "227",
+          "title": "Tu chi sei",
+          "subtitle": "s. tommasi) (in Mi- e Si-",
+          "genRosso": false
+        },
+        {
+          "code": "288",
+          "title": "Ho chiesto a Lui",
+          "genRosso": false
+        },
+        {
+          "code": "289",
+          "title": "E chissà",
+          "genRosso": false
+        },
+        {
+          "code": "290",
+          "title": "La tenda",
+          "subtitle": "Claudio Chieffo",
+          "genRosso": false
+        },
+        {
+          "code": "307",
+          "title": "Il seme",
+          "subtitle": "Claudio Chieffo",
+          "genRosso": false
+        },
+        {
+          "code": "334",
+          "title": "Chi",
+          "genRosso": false
+        },
+        {
+          "code": "362",
+          "title": "Rallegriamoci",
+          "subtitle": "Don Paolo Auricchio",
+          "genRosso": false
+        },
+        {
+          "code": "372",
+          "title": "Canzone di Maria Chiara",
+          "genRosso": false
+        },
+        {
+          "code": "419",
+          "title": "Chiamati per nome ♫",
+          "genRosso": false
+        },
+        {
+          "code": "SP004",
+          "title": "Signore nostra pace",
+          "subtitle": "g. tranchida",
+          "genRosso": false
+        },
+        {
+          "code": "SP023",
+          "title": "Alleluia - da chi andremo",
+          "genRosso": false
+        },
+        {
+          "code": "SP026",
+          "title": "Alleluia alleluia",
+          "subtitle": "g. tranchida",
+          "genRosso": false
+        },
+        {
+          "code": "SP046",
+          "title": "Santo il Signore",
+          "subtitle": "g. tranchida",
+          "genRosso": false
+        },
+        {
+          "code": "SP079",
+          "title": "Facciamo festa",
+          "subtitle": "g. tranchida",
+          "genRosso": false
+        },
+        {
+          "code": "SP091",
+          "title": "Io non sono degno",
+          "subtitle": "c. chieffo",
+          "genRosso": false
+        },
+        {
+          "code": "SP092",
+          "title": "Se non ritornerete",
+          "subtitle": "c. chieffo",
+          "genRosso": false
+        },
+        {
+          "code": "SP139",
+          "title": "Quando l’amore chiama",
+          "subtitle": "p. cori",
+          "genRosso": false
+        },
+        {
+          "code": "SP157",
+          "title": "Ora i miei occhi ti vedono",
+          "subtitle": "rns",
+          "genRosso": false
+        },
+        {
+          "code": "SP160",
+          "title": "Pane della vita",
+          "subtitle": "g. tranchida",
+          "genRosso": false
+        },
+        {
+          "code": "SP177",
+          "title": "Annunceremo che Tu",
+          "subtitle": "p. auricchio",
+          "genRosso": false
+        },
+        {
+          "code": "SP267",
+          "title": "Chi confida nel Signore",
+          "subtitle": "sal 124",
+          "genRosso": false
+        },
+        {
+          "code": "SP272",
+          "title": "Chi ci separerà",
+          "subtitle": "rm 8,31-39 - m. frisina chi ci separerà dall’amore di cristo? (in Re)",
+          "genRosso": false
+        },
+        {
+          "code": "DG007",
+          "title": "Alleluia",
+          "subtitle": "Chiama ed io",
+          "genRosso": false
+        },
+        {
+          "code": "DG048",
+          "title": "Invochiamo la tua presenza",
+          "genRosso": false
+        },
+        {
+          "code": "DG089",
+          "title": "Specchio dell'eternità",
+          "genRosso": false
+        },
+        {
+          "code": "SM039",
+          "title": "SIGNORE DA CHI ANDREMO",
+          "genRosso": false
+        },
+        {
+          "code": "FJ048",
+          "title": "APRI GLI OCCHI",
+          "genRosso": false
+        }
+      ]
+    },
+    {
+      "title": "Dio Amore.",
+      "stato": "ok_gen",
+      "gen": [
+        {
+          "code": "SP134",
+          "title": "Dio sei l’amore",
+          "subtitle": "gen rosso",
+          "genRosso": true
+        }
+      ],
+      "other": [
+        {
+          "code": "LA250",
+          "title": "TU DIO AMORE",
+          "genRosso": false
+        },
+        {
+          "code": "LA339",
+          "title": "AMO",
+          "genRosso": false
+        },
+        {
+          "code": "SP159",
+          "title": "Dio è amore",
+          "subtitle": "rns",
+          "genRosso": false
+        },
+        {
+          "code": "FJ042",
+          "title": "CELEBRIAMO IL DIO D'AMORE",
+          "genRosso": false
+        }
+      ]
+    },
+    {
+      "title": "Nascerà...",
+      "stato": "ok_gen",
+      "gen": [
+        {
+          "code": "284",
+          "title": "Nascerà",
+          "subtitle": "Gen Rosso",
+          "genRosso": true
+        }
+      ],
+      "other": []
+    },
+    {
+      "title": "(Per me)",
+      "stato": "ok_gen",
+      "gen": [
+        {
+          "code": "SP068",
+          "title": "Tutto sei per me",
+          "subtitle": "p. fanelli",
+          "genRosso": true
+        },
+        {
+          "code": "SP107",
+          "title": "Servo per amore",
+          "subtitle": "in Si-",
+          "genRosso": true
+        }
+      ],
+      "other": [
+        {
+          "code": "LA193",
+          "title": "PER SEMPRE RE DELLA GLORIA",
+          "genRosso": false
+        },
+        {
+          "code": "LA277",
+          "title": "OGGI E’ NATO PER NOI",
+          "genRosso": false
+        },
+        {
+          "code": "LA316",
+          "title": "ALLELUIA: E’ LUI PER NOI",
+          "subtitle": "pa. sequeri",
+          "genRosso": false
+        },
+        {
+          "code": "LA317",
+          "title": "PANE PER NOI SPEZZATO",
+          "genRosso": false
+        },
+        {
+          "code": "280",
+          "title": "Creati per Te",
+          "genRosso": false
+        },
+        {
+          "code": "419",
+          "title": "Chiamati per nome ♫",
+          "genRosso": false
+        },
+        {
+          "code": "SP018",
+          "title": "Alleluia - è Lui per noi",
+          "subtitle": "pa. sequeri",
+          "genRosso": false
+        },
+        {
+          "code": "SP169",
+          "title": "Andate per le strade",
+          "subtitle": "a.roncari",
+          "genRosso": false
+        },
+        {
+          "code": "SP185",
+          "title": "Padre per sempre",
+          "subtitle": "rns",
+          "genRosso": false
+        },
+        {
+          "code": "SP205",
+          "title": "È nato per noi",
+          "subtitle": "d. ricci",
+          "genRosso": false
+        },
+        {
+          "code": "DG006",
+          "title": "Alleluia",
+          "subtitle": "Canto per Cristo",
+          "genRosso": false
+        },
+        {
+          "code": "DG072",
+          "title": "Preghiera per la pace",
+          "genRosso": false
+        },
+        {
+          "code": "SM022",
+          "title": "GESÙ PER LE STRADE",
+          "genRosso": false
+        },
+        {
+          "code": "SM042",
+          "title": "VA' PER LE VIE DEL MONDO",
+          "genRosso": false
+        },
+        {
+          "code": "FJ040",
+          "title": "STRADE E PENSIERI PER DOMANI",
+          "genRosso": false
+        },
+        {
+          "code": "FJ075",
+          "title": "CANTERO' AL SIGNORE PER SEMPRE",
+          "genRosso": false
+        }
+      ]
+    },
+    {
+      "title": "Pace!",
+      "stato": "ok_gen",
+      "gen": [
+        {
+          "code": "SP095",
+          "title": "Speranze di pace",
+          "subtitle": "gen rosso (in Re)",
+          "genRosso": true
+        },
+        {
+          "code": "SP096",
+          "title": "Pace sia, pace a voi",
+          "subtitle": "gen v.-gen r.",
+          "genRosso": true
+        }
+      ],
+      "other": [
+        {
+          "code": "B1",
+          "title": "Gloria a Dio, pace all'uomo",
+          "genRosso": false
+        },
+        {
+          "code": "LA91",
+          "title": "E’ PACE INTIMA",
+          "genRosso": false
+        },
+        {
+          "code": "LA139",
+          "title": "LA PACE SIA CON TE",
+          "genRosso": false
+        },
+        {
+          "code": "LA161",
+          "title": "PACE DEI PESCI",
+          "genRosso": false
+        },
+        {
+          "code": "LA178",
+          "title": "PACE A TE FRATELLO MIO",
+          "genRosso": false
+        },
+        {
+          "code": "LA298",
+          "title": "E SIA LA PACE",
+          "genRosso": false
+        },
+        {
+          "code": "072",
+          "title": "Pace a te A. Costa - S. Varnavà",
+          "genRosso": false
+        },
+        {
+          "code": "073",
+          "title": "Pace",
+          "subtitle": "Piero Sansoni",
+          "genRosso": false
+        },
+        {
+          "code": "341",
+          "title": "Dona nobis pacem",
+          "genRosso": false
+        },
+        {
+          "code": "SP004",
+          "title": "Signore nostra pace",
+          "subtitle": "g. tranchida",
+          "genRosso": false
+        },
+        {
+          "code": "SP093",
+          "title": "Pace a te",
+          "subtitle": "m. giombini",
+          "genRosso": false
+        },
+        {
+          "code": "SP097",
+          "title": "Metti pace",
+          "subtitle": "d. semprini",
+          "genRosso": false
+        },
+        {
+          "code": "SP098",
+          "title": "Pace alle genti",
+          "subtitle": "l. mariano",
+          "genRosso": false
+        },
+        {
+          "code": "DG033",
+          "title": "Dona la pace",
+          "genRosso": false
+        },
+        {
+          "code": "DG072",
+          "title": "Preghiera per la pace",
+          "genRosso": false
+        }
+      ]
+    },
+    {
+      "title": "(Hopes of peace)",
+      "stato": "ok_gen",
+      "gen": [
+        {
+          "code": "LA343",
+          "title": "HOPES OF PEACE",
+          "genRosso": true
+        }
+      ],
+      "other": []
+    },
+    {
+      "title": "Sei lì",
+      "stato": "ok_gen",
+      "gen": [
+        {
+          "code": "SP002",
+          "title": "Signore pietà",
+          "subtitle": "gen rosso dove tu sei (in Do)",
+          "genRosso": true
+        },
+        {
+          "code": "SP003",
+          "title": "Signore pietà",
+          "subtitle": "gen rosso dove tu sei (in Re)",
+          "genRosso": true
+        },
+        {
+          "code": "SP057",
+          "title": "Agnello di Dio",
+          "subtitle": "gen r. dove tu sei",
+          "genRosso": true
+        },
+        {
+          "code": "SP068",
+          "title": "Tutto sei per me",
+          "subtitle": "p. fanelli",
+          "genRosso": true
+        },
+        {
+          "code": "SP080",
+          "title": "Lodate Dio",
+          "subtitle": "gen rosso dove tu sei",
+          "genRosso": true
+        },
+        {
+          "code": "SP117",
+          "title": "Sei Dio",
+          "subtitle": "gen rosso (in Do)",
+          "genRosso": true
+        },
+        {
+          "code": "SP133",
+          "title": "Dove Tu sei",
+          "subtitle": "gen rosso)(in Re e Do",
+          "genRosso": true
+        },
+        {
+          "code": "SP134",
+          "title": "Dio sei l’amore",
+          "subtitle": "gen rosso",
+          "genRosso": true
+        },
+        {
+          "code": "SP253",
+          "title": "Maria sei unico fiore",
+          "subtitle": "gen rosso",
+          "genRosso": true
+        },
+        {
+          "code": "SP258",
+          "title": "Maria tu sei",
+          "subtitle": "gen rosso",
+          "genRosso": true
+        }
+      ],
+      "other": [
+        {
+          "code": "A2",
+          "title": "Signore che sei venuto",
+          "subtitle": "f. buttazzo",
+          "genRosso": false
+        },
+        {
+          "code": "LA42",
+          "title": "BENEDETTO SEI TU SIGNORE DIO",
+          "genRosso": false
+        },
+        {
+          "code": "LA166",
+          "title": "ORA SEI QUI",
+          "genRosso": false
+        },
+        {
+          "code": "LA174",
+          "title": "O DIO, TU SEI IL MIO DIO",
+          "genRosso": false
+        },
+        {
+          "code": "LA199",
+          "title": "PERCHE’ TU SEI CON ME",
+          "genRosso": false
+        },
+        {
+          "code": "LA251",
+          "title": "TU SEI",
+          "subtitle": "p. paci-d. preti) (in La e Sol",
+          "genRosso": false
+        },
+        {
+          "code": "LA261",
+          "title": "TU SEI, SIGNORE",
+          "genRosso": false
+        },
+        {
+          "code": "LA318",
+          "title": "SEI PICCOLA DONNA",
+          "genRosso": false
+        },
+        {
+          "code": "084",
+          "title": "Signore, sei Tu il mio pastor",
+          "genRosso": false
+        },
+        {
+          "code": "227",
+          "title": "Tu chi sei",
+          "subtitle": "s. tommasi) (in Mi- e Si-",
+          "genRosso": false
+        },
+        {
+          "code": "232",
+          "title": "Gesù sei qui con me",
+          "genRosso": false
+        },
+        {
+          "code": "400",
+          "title": "Tu sei bambino",
+          "genRosso": false
+        },
+        {
+          "code": "SP112",
+          "title": "Benedetto sei Tu",
+          "subtitle": "lit.-gen verde",
+          "genRosso": false
+        },
+        {
+          "code": "SP150",
+          "title": "Mia gioia sei",
+          "subtitle": "d. branca",
+          "genRosso": false
+        },
+        {
+          "code": "SP170",
+          "title": "Tu ci Sei",
+          "subtitle": "s. tommasi) (in Mi- e Si-",
+          "genRosso": false
+        },
+        {
+          "code": "SP206",
+          "title": "Signore sei venuto",
+          "subtitle": "l. scaglianti",
+          "genRosso": false
+        },
+        {
+          "code": "SP288",
+          "title": "Bellezza sei Tu",
+          "subtitle": "g. difatta",
+          "genRosso": false
+        },
+        {
+          "code": "DG011",
+          "title": "Alleluia sei parola",
+          "genRosso": false
+        },
+        {
+          "code": "DG062",
+          "title": "Meraviglioso Sei",
+          "genRosso": false
+        },
+        {
+          "code": "DG071",
+          "title": "Potente sei mio Signor",
+          "genRosso": false
+        },
+        {
+          "code": "DG097",
+          "title": "Tu sei con noi",
+          "genRosso": false
+        },
+        {
+          "code": "DG098",
+          "title": "Tu sei Santo",
+          "genRosso": false
+        },
+        {
+          "code": "LG019",
+          "title": "SEI SOLO TU",
+          "genRosso": false
+        },
+        {
+          "code": "SM041",
+          "title": "ADESSO TU SEI QUI",
+          "genRosso": false
+        }
+      ]
+    },
+    {
+      "title": "A te vorrei dire",
+      "stato": "ok_gen",
+      "gen": [
+        {
+          "code": "121",
+          "title": "A Te vorrei dire",
+          "genRosso": true
+        }
+      ],
+      "other": []
+    },
+    {
+      "title": "Ricominciare",
+      "stato": "ok_gen",
+      "gen": [
+        {
+          "code": "SP180",
+          "title": "Ricominciare",
+          "subtitle": "gen rosso",
+          "genRosso": true
+        }
+      ],
+      "other": []
+    },
+    {
+      "title": "Se siamo uniti ('87)",
+      "stato": "ok_gen",
+      "gen": [
+        {
+          "code": "SP073",
+          "title": "Grandi cose",
+          "subtitle": "gen rosso se siamo uniti",
+          "genRosso": true
+        },
+        {
+          "code": "SP280",
+          "title": "Vieni e seguimi",
+          "subtitle": "gen r. se siamo uniti",
+          "genRosso": true
+        }
+      ],
+      "other": [
+        {
+          "code": "LA339",
+          "title": "AMO",
+          "genRosso": false
+        }
+      ]
+    },
+    {
+      "title": "Se siamo uniti",
+      "stato": "ok_gen",
+      "gen": [
+        {
+          "code": "SP073",
+          "title": "Grandi cose",
+          "subtitle": "gen rosso se siamo uniti",
+          "genRosso": true
+        },
+        {
+          "code": "SP280",
+          "title": "Vieni e seguimi",
+          "subtitle": "gen r. se siamo uniti",
+          "genRosso": true
+        }
+      ],
+      "other": [
+        {
+          "code": "LA339",
+          "title": "AMO",
+          "genRosso": false
+        }
+      ]
+    },
+    {
+      "title": "Vieni e seguimi",
+      "stato": "ok_gen",
+      "gen": [
+        {
+          "code": "SP280",
+          "title": "Vieni e seguimi",
+          "subtitle": "gen r. se siamo uniti",
+          "genRosso": true
+        }
+      ],
+      "other": []
+    },
+    {
+      "title": "Ma tu, tu vieni e seguimi, tu vieni e seguimi.",
+      "stato": "ok_gen",
+      "gen": [
+        {
+          "code": "SP280",
+          "title": "Vieni e seguimi",
+          "subtitle": "gen r. se siamo uniti",
+          "genRosso": true
+        }
+      ],
+      "other": []
+    },
+    {
+      "title": "Grandi cose...",
+      "stato": "ok_gen",
+      "gen": [
+        {
+          "code": "SP073",
+          "title": "Grandi cose",
+          "subtitle": "gen rosso se siamo uniti",
+          "genRosso": true
+        }
+      ],
+      "other": [
+        {
+          "code": "SP242",
+          "title": "in me cose grandi",
+          "subtitle": "rns (in Re)",
+          "genRosso": false
+        }
+      ]
+    },
+    {
+      "title": "Benedici, o Signore,",
+      "stato": "ok_gen",
+      "gen": [
+        {
+          "code": "SP105",
+          "title": "Benedici, o Signore",
+          "subtitle": "gen r. (in La-)",
+          "genRosso": true
+        }
+      ],
+      "other": [
+        {
+          "code": "LA33",
+          "title": "BENEDICI IL SIGNORE",
+          "subtitle": "m. frisina",
+          "genRosso": false
+        },
+        {
+          "code": "062",
+          "title": "Benedici",
+          "genRosso": false
+        }
+      ]
+    },
+    {
+      "title": "Maria",
+      "stato": "ok_gen",
+      "gen": [
+        {
+          "code": "SP253",
+          "title": "Maria sei unico fiore",
+          "subtitle": "gen rosso",
+          "genRosso": true
+        },
+        {
+          "code": "SP258",
+          "title": "Maria tu sei",
+          "subtitle": "gen rosso",
+          "genRosso": true
+        },
+        {
+          "code": "SM019",
+          "title": "COME MARIA",
+          "genRosso": true
+        }
+      ],
+      "other": [
+        {
+          "code": "LA233",
+          "title": "SANTA MARIA DEL CAMMINO",
+          "genRosso": false
+        },
+        {
+          "code": "191",
+          "title": "Maria",
+          "genRosso": false
+        },
+        {
+          "code": "201",
+          "title": "Maria, vogliamo amarti",
+          "genRosso": false
+        },
+        {
+          "code": "372",
+          "title": "Canzone di Maria Chiara",
+          "genRosso": false
+        },
+        {
+          "code": "383",
+          "title": "Ave Maria, splendore del mattino",
+          "genRosso": false
+        },
+        {
+          "code": "SP005",
+          "title": "Gloria a Dio",
+          "subtitle": "l. mariano",
+          "genRosso": false
+        },
+        {
+          "code": "SP016",
+          "title": "Alleluia – io sono la luce",
+          "subtitle": "l. mariano",
+          "genRosso": false
+        },
+        {
+          "code": "SP082",
+          "title": "Venite a Me",
+          "subtitle": "l. mariano",
+          "genRosso": false
+        },
+        {
+          "code": "SP098",
+          "title": "Pace alle genti",
+          "subtitle": "l. mariano",
+          "genRosso": false
+        },
+        {
+          "code": "SP229",
+          "title": "Litanie a Maria",
+          "subtitle": "g. cento (in Re)",
+          "genRosso": false
+        },
+        {
+          "code": "SP231",
+          "title": "Ave Maria",
+          "subtitle": "m. balduzzi–c. casucci verbum panis",
+          "genRosso": false
+        },
+        {
+          "code": "SP234",
+          "title": "Maria quando l’Amor",
+          "subtitle": "in Sol",
+          "genRosso": false
+        },
+        {
+          "code": "SP237",
+          "title": "Canto a te, Maria",
+          "subtitle": "gen v. (in Re)",
+          "genRosso": false
+        },
+        {
+          "code": "SP252",
+          "title": "Invocazioni a Maria",
+          "subtitle": "g. cento",
+          "genRosso": false
+        },
+        {
+          "code": "SP277",
+          "title": "Io l’attirerò",
+          "subtitle": "com. maria",
+          "genRosso": false
+        },
+        {
+          "code": "DG016",
+          "title": "Ave Maria di Lourdes",
+          "genRosso": false
+        },
+        {
+          "code": "DG061",
+          "title": "Maria, voglio amarti",
+          "genRosso": false
+        }
+      ]
+    },
+    {
+      "title": "Cantate al Signore",
+      "stato": "ok_gen",
+      "gen": [
+        {
+          "code": "SP074",
+          "title": "Cantate al Signore",
+          "subtitle": "gen r. (in Sol)",
+          "genRosso": true
+        },
+        {
+          "code": "DG005",
+          "title": "Alleluia",
+          "subtitle": "Cantate al Signore",
+          "genRosso": true
+        }
+      ],
+      "other": []
+    },
+    {
+      "title": "Come Maria",
+      "stato": "ok_gen",
+      "gen": [
+        {
+          "code": "SM019",
+          "title": "COME MARIA",
+          "genRosso": true
+        }
+      ],
+      "other": [
+        {
+          "code": "191",
+          "title": "Maria",
+          "genRosso": false
+        }
+      ]
+    },
+    {
+      "title": "Vogliamo vivere come Maria,",
+      "stato": "ok_gen",
+      "gen": [
+        {
+          "code": "SM019",
+          "title": "COME MARIA",
+          "genRosso": true
+        }
+      ],
+      "other": [
+        {
+          "code": "LA339",
+          "title": "AMO",
+          "genRosso": false
+        },
+        {
+          "code": "191",
+          "title": "Maria",
+          "genRosso": false
+        }
+      ]
+    },
+    {
+      "title": "(Pane del cielo)",
+      "stato": "ok_gen",
+      "gen": [
+        {
+          "code": "SP138",
+          "title": "Pane del cielo",
+          "subtitle": "gen rosso (in Re)",
+          "genRosso": true
+        }
+      ],
+      "other": []
+    },
+    {
+      "title": "Pane del cielo... (2v)",
+      "stato": "ok_gen",
+      "gen": [
+        {
+          "code": "SP138",
+          "title": "Pane del cielo",
+          "subtitle": "gen rosso (in Re)",
+          "genRosso": true
+        }
+      ],
+      "other": []
+    },
+    {
+      "title": "Padre mio",
+      "stato": "ok_gen",
+      "gen": [
+        {
+          "code": "LA185",
+          "title": "PADRE MIO TI CHIAMERO’",
+          "genRosso": true
+        },
+        {
+          "code": "LA192",
+          "title": "PADRE MIO",
+          "genRosso": true
+        }
+      ],
+      "other": []
+    },
+    {
+      "title": "Padre mio, m'abbandono a te,",
+      "stato": "ok_gen",
+      "gen": [
+        {
+          "code": "LA192",
+          "title": "PADRE MIO",
+          "genRosso": true
+        }
+      ],
+      "other": []
+    },
+    {
+      "title": "Lodate Dio...",
+      "stato": "ok_gen",
+      "gen": [
+        {
+          "code": "B5",
+          "title": "Gloria a Dio",
+          "subtitle": "Lodate Dio — tonalità SOL",
+          "genRosso": true
+        },
+        {
+          "code": "B5",
+          "title": "Gloria a Dio",
+          "subtitle": "Lodate Dio — tonalità MI",
+          "genRosso": true
+        },
+        {
+          "code": "SP080",
+          "title": "Lodate Dio",
+          "subtitle": "gen rosso dove tu sei",
+          "genRosso": true
+        }
+      ],
+      "other": []
+    },
+    {
+      "title": "Dio è Amore.",
+      "stato": "ok_gen",
+      "gen": [
+        {
+          "code": "SP134",
+          "title": "Dio sei l’amore",
+          "subtitle": "gen rosso",
+          "genRosso": true
+        }
+      ],
+      "other": [
+        {
+          "code": "LA250",
+          "title": "TU DIO AMORE",
+          "genRosso": false
+        },
+        {
+          "code": "LA339",
+          "title": "AMO",
+          "genRosso": false
+        },
+        {
+          "code": "SP159",
+          "title": "Dio è amore",
+          "subtitle": "rns",
+          "genRosso": false
+        },
+        {
+          "code": "FJ042",
+          "title": "CELEBRIAMO IL DIO D'AMORE",
+          "genRosso": false
+        }
+      ]
+    },
+    {
+      "title": "Dio, sei l'Amore!",
+      "stato": "ok_gen",
+      "gen": [
+        {
+          "code": "SP134",
+          "title": "Dio sei l’amore",
+          "subtitle": "gen rosso",
+          "genRosso": true
+        }
+      ],
+      "other": [
+        {
+          "code": "LA339",
+          "title": "AMO",
+          "genRosso": false
+        },
+        {
+          "code": "107",
+          "title": "L’amore",
+          "genRosso": false
+        }
+      ]
+    },
+    {
+      "title": "Gloria",
+      "stato": "ok_gen",
+      "gen": [
+        {
+          "code": "B5",
+          "title": "Gloria a Dio",
+          "subtitle": "Lodate Dio — tonalità SOL",
+          "genRosso": true
+        },
+        {
+          "code": "B5",
+          "title": "Gloria a Dio",
+          "subtitle": "Lodate Dio — tonalità MI",
+          "genRosso": true
+        }
+      ],
+      "other": [
+        {
+          "code": "B1",
+          "title": "Gloria a Dio, pace all'uomo",
+          "genRosso": false
+        },
+        {
+          "code": "B2",
+          "title": "Gloria a Cristo",
+          "genRosso": false
+        },
+        {
+          "code": "B3",
+          "title": "Gloria in excelsis Deo",
+          "genRosso": false
+        },
+        {
+          "code": "B6",
+          "title": "Gloria a Dio",
+          "subtitle": "RnS",
+          "genRosso": false
+        },
+        {
+          "code": "B7",
+          "title": "Gloria",
+          "subtitle": "D. Ricci",
+          "genRosso": false
+        },
+        {
+          "code": "B8",
+          "title": "Gloria, Gloria!",
+          "subtitle": "Giombini",
+          "genRosso": false
+        },
+        {
+          "code": "B9",
+          "title": "Gloria",
+          "subtitle": "Buttazzo / Beltrami",
+          "genRosso": false
+        },
+        {
+          "code": "LA98",
+          "title": "GLORIA A CRISTO NOSTRA VITA",
+          "subtitle": "m. frisina",
+          "genRosso": false
+        },
+        {
+          "code": "LA99",
+          "title": "GLORIA, GLORIA A DIO",
+          "subtitle": "Giombini",
+          "genRosso": false
+        },
+        {
+          "code": "LA102",
+          "title": "GLORIA A DIO NELL’ALTO DEI CIELI",
+          "genRosso": false
+        },
+        {
+          "code": "LA105",
+          "title": "GLORIA, GLORIA, GLORIA A DIO",
+          "genRosso": false
+        },
+        {
+          "code": "LA109",
+          "title": "GLORIA NELL'ALTO DEI CIELI (Gen Verde)",
+          "subtitle": "Gen Verde",
+          "genRosso": false
+        },
+        {
+          "code": "LA150",
+          "title": "LODE E GLORIA A TE",
+          "genRosso": false
+        },
+        {
+          "code": "LA165",
+          "title": "NOI CANTEREMO GLORIA A TE",
+          "genRosso": false
+        },
+        {
+          "code": "LA193",
+          "title": "PER SEMPRE RE DELLA GLORIA",
+          "genRosso": false
+        },
+        {
+          "code": "LA219",
+          "title": "RE DI GLORIA",
+          "genRosso": false
+        },
+        {
+          "code": "LA300",
+          "title": "GLORIA AL SIGNORE CHE SALVA",
+          "genRosso": false
+        },
+        {
+          "code": "021",
+          "title": "Gloria Piero Sansoni?",
+          "genRosso": false
+        },
+        {
+          "code": "138",
+          "title": "Cantando gloria",
+          "genRosso": false
+        },
+        {
+          "code": "143",
+          "title": "Gloria al Re dei re",
+          "genRosso": false
+        },
+        {
+          "code": "165",
+          "title": "Gloria in Cielo",
+          "genRosso": false
+        },
+        {
+          "code": "263",
+          "title": "Gloria a Te Cristo Gesù",
+          "genRosso": false
+        },
+        {
+          "code": "349",
+          "title": "Gloria nell'alto dei cieli",
+          "genRosso": false
+        },
+        {
+          "code": "SP005",
+          "title": "Gloria a Dio",
+          "subtitle": "l. mariano",
+          "genRosso": false
+        },
+        {
+          "code": "SP006",
+          "title": "Gloria",
+          "subtitle": "f. buttazzo sorgente di unità (in Sol)",
+          "genRosso": false
+        },
+        {
+          "code": "SP007",
+          "title": "Gloria",
+          "subtitle": "f. buttazzo vita nuova con te (in Sol)",
+          "genRosso": false
+        },
+        {
+          "code": "SP008",
+          "title": "Gloria",
+          "subtitle": "f. buttazzo vita n. con te (in Fa)",
+          "genRosso": false
+        },
+        {
+          "code": "SP009",
+          "title": "Gloria a Dio",
+          "genRosso": false
+        },
+        {
+          "code": "SP010",
+          "title": "Gloria",
+          "subtitle": "p. rita-k. arguello",
+          "genRosso": false
+        },
+        {
+          "code": "SP011",
+          "title": "Gloria",
+          "subtitle": "gen verde",
+          "genRosso": false
+        },
+        {
+          "code": "SP012",
+          "title": "Gloria",
+          "subtitle": "m. frisina",
+          "genRosso": false
+        },
+        {
+          "code": "SP013",
+          "title": "Gloria a Dio",
+          "subtitle": "f. buittazzo – d. scarpa",
+          "genRosso": false
+        },
+        {
+          "code": "SP029",
+          "title": "Lode e gloria",
+          "subtitle": "a. parisi-mn",
+          "genRosso": false
+        },
+        {
+          "code": "DG042",
+          "title": "Gloria rock",
+          "genRosso": false
+        },
+        {
+          "code": "SM024",
+          "title": "GLORIA",
+          "genRosso": false
+        },
+        {
+          "code": "FJ038",
+          "title": "NOSTRA GLORIA E' LA CROCE",
+          "genRosso": false
+        },
+        {
+          "code": "FJ070",
+          "title": "GLORIA AL SIGNORE CHE SALVA",
+          "genRosso": false
+        }
+      ]
+    },
+    {
+      "title": "Alleluia",
+      "stato": "ok_gen",
+      "gen": [
+        {
+          "code": "DG005",
+          "title": "Alleluia",
+          "subtitle": "Cantate al Signore",
+          "genRosso": true
+        }
+      ],
+      "other": [
+        {
+          "code": "LA9",
+          "title": "ALLELUIA",
+          "genRosso": false
+        },
+        {
+          "code": "LA19",
+          "title": "ALLELUIA LODATE",
+          "genRosso": false
+        },
+        {
+          "code": "LA293",
+          "title": "ALLELUIA : LODE COSMICA",
+          "subtitle": "s. muti",
+          "genRosso": false
+        },
+        {
+          "code": "LA316",
+          "title": "ALLELUIA: E’ LUI PER NOI",
+          "subtitle": "pa. sequeri",
+          "genRosso": false
+        },
+        {
+          "code": "025",
+          "title": "Alleluia lodate il Signore",
+          "genRosso": false
+        },
+        {
+          "code": "031",
+          "title": "Alleluia al Signore dei cieli",
+          "genRosso": false
+        },
+        {
+          "code": "038",
+          "title": "Alleluia passeranno i cieli",
+          "genRosso": false
+        },
+        {
+          "code": "044",
+          "title": "Alleluia: ed oggi ancora",
+          "genRosso": false
+        },
+        {
+          "code": "182",
+          "title": "Alleluia Cristo è risorto",
+          "genRosso": false
+        },
+        {
+          "code": "183",
+          "title": "Alleluia ora Lui vive",
+          "genRosso": false
+        },
+        {
+          "code": "274",
+          "title": "Alleluia la Tua festa",
+          "genRosso": false
+        },
+        {
+          "code": "344",
+          "title": "Alleluia malgascio",
+          "genRosso": false
+        },
+        {
+          "code": "SP014",
+          "title": "Alleluia - a Colui che risuscitò",
+          "genRosso": false
+        },
+        {
+          "code": "SP015",
+          "title": "Alleluia - la nostra festa",
+          "subtitle": "in Re",
+          "genRosso": false
+        },
+        {
+          "code": "SP016",
+          "title": "Alleluia – io sono la luce",
+          "subtitle": "l. mariano",
+          "genRosso": false
+        },
+        {
+          "code": "SP017",
+          "title": "Alleluia",
+          "subtitle": "m. balduzzi verbum panis",
+          "genRosso": false
+        },
+        {
+          "code": "SP018",
+          "title": "Alleluia - è Lui per noi",
+          "subtitle": "pa. sequeri",
+          "genRosso": false
+        },
+        {
+          "code": "SP019",
+          "title": "Alleluia",
+          "subtitle": "gen verde",
+          "genRosso": false
+        },
+        {
+          "code": "SP020",
+          "title": "Alleluia – la tua Parola",
+          "subtitle": "pa. comi",
+          "genRosso": false
+        },
+        {
+          "code": "SP021",
+          "title": "Alleluia - vieni Signore",
+          "genRosso": false
+        },
+        {
+          "code": "SP022",
+          "title": "Alleluia al Redentor",
+          "subtitle": "rns",
+          "genRosso": false
+        },
+        {
+          "code": "SP023",
+          "title": "Alleluia - da chi andremo",
+          "genRosso": false
+        },
+        {
+          "code": "SP024",
+          "title": "Alleluia – e poi",
+          "subtitle": "l.diliberto–g.monti",
+          "genRosso": false
+        },
+        {
+          "code": "SP025",
+          "title": "Alleluia - lode cosmica",
+          "subtitle": "s. muti",
+          "genRosso": false
+        },
+        {
+          "code": "SP026",
+          "title": "Alleluia alleluia",
+          "subtitle": "g. tranchida",
+          "genRosso": false
+        },
+        {
+          "code": "SP027",
+          "title": "Canta alleluia",
+          "subtitle": "rns",
+          "genRosso": false
+        },
+        {
+          "code": "SP281",
+          "title": "Alleluia - Ap 19",
+          "subtitle": "p. migani",
+          "genRosso": false
+        },
+        {
+          "code": "SP294",
+          "title": "Alleluia (gen verde)\t15",
+          "subtitle": "Gen Verde",
+          "genRosso": false
+        },
+        {
+          "code": "DG006",
+          "title": "Alleluia",
+          "subtitle": "Canto per Cristo",
+          "genRosso": false
+        },
+        {
+          "code": "DG007",
+          "title": "Alleluia",
+          "subtitle": "Chiama ed io",
+          "genRosso": false
+        },
+        {
+          "code": "DG008",
+          "title": "Alleluia",
+          "subtitle": "ed oggi ancora",
+          "genRosso": false
+        },
+        {
+          "code": "DG009",
+          "title": "Alleluia",
+          "subtitle": "La nostra Festa",
+          "genRosso": false
+        },
+        {
+          "code": "DG010",
+          "title": "Alleluia",
+          "subtitle": "passeranno i cieli",
+          "genRosso": false
+        },
+        {
+          "code": "DG011",
+          "title": "Alleluia sei parola",
+          "genRosso": false
+        },
+        {
+          "code": "DG054",
+          "title": "Lui",
+          "genRosso": false
+        },
+        {
+          "code": "LG013",
+          "title": "RISUSCITÒ ALLELUIA",
+          "genRosso": false
+        },
+        {
+          "code": "SM006",
+          "title": "ALLELUIA",
+          "subtitle": "Mirco Caldart",
+          "genRosso": false
+        },
+        {
+          "code": "SM007",
+          "title": "ALLELUIA",
+          "subtitle": "Varnavà-Costa",
+          "genRosso": false
+        },
+        {
+          "code": "SM008",
+          "title": "ALLELUIA",
+          "subtitle": "è risorto",
+          "genRosso": false
+        },
+        {
+          "code": "SM009",
+          "title": "ALLELUIA",
+          "subtitle": "Gesù è il re",
+          "genRosso": false
+        },
+        {
+          "code": "SM010",
+          "title": "ALLELUIA",
+          "subtitle": "La tua Parola Signor",
+          "genRosso": false
+        },
+        {
+          "code": "SM011",
+          "title": "ALLELUIA",
+          "subtitle": "La nostra festa",
+          "genRosso": false
+        },
+        {
+          "code": "SM012",
+          "title": "ALLELUIA",
+          "subtitle": "ed oggi ancora",
+          "genRosso": false
+        },
+        {
+          "code": "FJ045",
+          "title": "ALLELUIA AL  REDENTORE",
+          "subtitle": "rns",
+          "genRosso": false
+        }
+      ]
+    },
+    {
+      "title": "Agnello di Dio",
+      "stato": "ok_gen",
+      "gen": [
+        {
+          "code": "SP057",
+          "title": "Agnello di Dio",
+          "subtitle": "gen r. dove tu sei",
+          "genRosso": true
+        }
+      ],
+      "other": [
+        {
+          "code": "LA5",
+          "title": "AGNELLO DI DIO",
+          "subtitle": "ABBI PIETA’",
+          "genRosso": false
+        },
+        {
+          "code": "SP055",
+          "title": "Agnello di Dio",
+          "subtitle": "rns ad una voce",
+          "genRosso": false
+        },
+        {
+          "code": "SP056",
+          "title": "Agnello di Dio",
+          "subtitle": "rns (in Re)",
+          "genRosso": false
+        },
+        {
+          "code": "SP058",
+          "title": "Agnello di Dio",
+          "subtitle": "messa bambini",
+          "genRosso": false
+        },
+        {
+          "code": "DG003",
+          "title": "Agnello di Dio",
+          "genRosso": false
+        }
+      ]
+    }
+  ],
+  "soloList": [
+    {
+      "title": "C'è bisogno di domani, c'è bisogno di futuro",
+      "stato": "solo_altra",
+      "gen": [],
+      "other": [
+        {
+          "code": "LA162",
+          "title": "MANI",
+          "genRosso": false
+        }
+      ]
+    },
+    {
+      "title": "C'è bisogno di un amore vero",
+      "stato": "solo_altra",
+      "gen": [],
+      "other": [
+        {
+          "code": "LA339",
+          "title": "AMO",
+          "genRosso": false
+        }
+      ]
+    },
+    {
+      "title": "Oh...",
+      "stato": "solo_altra",
+      "gen": [],
+      "other": [
+        {
+          "code": "386",
+          "title": "Oh oh canterò",
+          "genRosso": false
+        }
+      ]
+    },
+    {
+      "title": "Abbiamo visto cose nuove",
+      "stato": "solo_altra",
+      "gen": [],
+      "other": [
+        {
+          "code": "LA339",
+          "title": "AMO",
+          "genRosso": false
+        }
+      ]
+    },
+    {
+      "title": "As a child life moves in a dream",
+      "stato": "solo_altra",
+      "gen": [],
+      "other": [
+        {
+          "code": "334",
+          "title": "Chi",
+          "genRosso": false
+        }
+      ]
+    },
+    {
+      "title": "Mother earth bless your children",
+      "stato": "solo_altra",
+      "gen": [],
+      "other": [
+        {
+          "code": "334",
+          "title": "Chi",
+          "genRosso": false
+        }
+      ]
+    },
+    {
+      "title": "Queste mie mani sono le tue mani,",
+      "stato": "solo_altra",
+      "gen": [],
+      "other": [
+        {
+          "code": "LA146",
+          "title": "LE TUE MANI",
+          "genRosso": false
+        },
+        {
+          "code": "LA162",
+          "title": "MANI",
+          "genRosso": false
+        }
+      ]
+    },
+    {
+      "title": "Questo sì...",
+      "stato": "solo_altra",
+      "gen": [],
+      "other": [
+        {
+          "code": "LA200",
+          "title": "QUESTO E’ IL MIO COMANDAMENTO",
+          "genRosso": false
+        },
+        {
+          "code": "064",
+          "title": "Su questo altare",
+          "genRosso": false
+        },
+        {
+          "code": "339",
+          "title": "Questo amore",
+          "genRosso": false
+        },
+        {
+          "code": "SP130",
+          "title": "Passa questo mondo",
+          "subtitle": "in Fa",
+          "genRosso": false
+        },
+        {
+          "code": "FJ050",
+          "title": "IN QUESTO GIORNO DI LUCE",
+          "genRosso": false
+        },
+        {
+          "code": "FJ078",
+          "title": "DAVANTI A QUESTO AMORE",
+          "genRosso": false
+        }
+      ]
+    },
+    {
+      "title": "Eh oh, eh oh, il sereno torna ancora sopra.",
+      "stato": "solo_altra",
+      "gen": [],
+      "other": [
+        {
+          "code": "091",
+          "title": "Ora so",
+          "genRosso": false
+        }
+      ]
+    },
+    {
+      "title": "Eh oh, eh oh, il sereno torna ancora sopra noi.",
+      "stato": "solo_altra",
+      "gen": [],
+      "other": [
+        {
+          "code": "091",
+          "title": "Ora so",
+          "genRosso": false
+        }
+      ]
+    },
+    {
+      "title": "(Sib)",
+      "stato": "solo_altra",
+      "gen": [],
+      "other": [
+        {
+          "code": "DG099",
+          "title": "Tutto è possibile",
+          "genRosso": false
+        }
+      ]
+    },
+    {
+      "title": "Lui va a scuola, ma non sa perché",
+      "stato": "solo_altra",
+      "gen": [],
+      "other": [
+        {
+          "code": "DG054",
+          "title": "Lui",
+          "genRosso": false
+        }
+      ]
+    },
+    {
+      "title": "Lui non ha tempo per nessuno.",
+      "stato": "solo_altra",
+      "gen": [],
+      "other": [
+        {
+          "code": "DG054",
+          "title": "Lui",
+          "genRosso": false
+        }
+      ]
+    },
+    {
+      "title": "È l'unità",
+      "stato": "solo_altra",
+      "gen": [],
+      "other": [
+        {
+          "code": "LA67",
+          "title": "DIO DELL’UNITA’",
+          "genRosso": false
+        },
+        {
+          "code": "SP006",
+          "title": "Gloria",
+          "subtitle": "f. buttazzo sorgente di unità (in Sol)",
+          "genRosso": false
+        }
+      ]
+    },
+    {
+      "title": "Spirito, oceano di luce,",
+      "stato": "solo_altra",
+      "gen": [],
+      "other": [
+        {
+          "code": "DG053",
+          "title": "Luce",
+          "genRosso": false
+        }
+      ]
+    },
+    {
+      "title": "Ma chi non ti ricorda ragazzo di Tienanmen",
+      "stato": "solo_altra",
+      "gen": [],
+      "other": [
+        {
+          "code": "334",
+          "title": "Chi",
+          "genRosso": false
+        }
+      ]
+    },
+    {
+      "title": "Ha rughe di sudore attorno agli occhi",
+      "stato": "solo_altra",
+      "gen": [],
+      "other": [
+        {
+          "code": "334",
+          "title": "Chi",
+          "genRosso": false
+        }
+      ]
+    },
+    {
+      "title": "Sognando ad occhi aperti",
+      "stato": "solo_altra",
+      "gen": [],
+      "other": [
+        {
+          "code": "334",
+          "title": "Chi",
+          "genRosso": false
+        }
+      ]
+    },
+    {
+      "title": "Seguiva un richiamo",
+      "stato": "solo_altra",
+      "gen": [],
+      "other": [
+        {
+          "code": "LA339",
+          "title": "AMO",
+          "genRosso": false
+        },
+        {
+          "code": "334",
+          "title": "Chi",
+          "genRosso": false
+        }
+      ]
+    },
+    {
+      "title": "Sono gesti ispirati, trasparenti colori:",
+      "stato": "solo_altra",
+      "gen": [],
+      "other": [
+        {
+          "code": "SM016",
+          "title": "COLORI",
+          "genRosso": false
+        }
+      ]
+    },
+    {
+      "title": "Quante albe chiare per arrivare dove il sole c'è?",
+      "stato": "solo_altra",
+      "gen": [],
+      "other": [
+        {
+          "code": "334",
+          "title": "Chi",
+          "genRosso": false
+        }
+      ]
+    },
+    {
+      "title": "Non riesco a vedere il chiarore dell'alba,",
+      "stato": "solo_altra",
+      "gen": [],
+      "other": [
+        {
+          "code": "334",
+          "title": "Chi",
+          "genRosso": false
+        }
+      ]
+    },
+    {
+      "title": "Fragili volti senza domani",
+      "stato": "solo_altra",
+      "gen": [],
+      "other": [
+        {
+          "code": "LA162",
+          "title": "MANI",
+          "genRosso": false
+        }
+      ]
+    },
+    {
+      "title": "Nascosto dentro un chip, mente da robot,",
+      "stato": "solo_altra",
+      "gen": [],
+      "other": [
+        {
+          "code": "334",
+          "title": "Chi",
+          "genRosso": false
+        }
+      ]
+    },
+    {
+      "title": "Macchina fredda che ormai (che ormai)",
+      "stato": "solo_altra",
+      "gen": [],
+      "other": [
+        {
+          "code": "334",
+          "title": "Chi",
+          "genRosso": false
+        }
+      ]
+    },
+    {
+      "title": "Figlio dell'umanità",
+      "stato": "solo_altra",
+      "gen": [],
+      "other": [
+        {
+          "code": "LA162",
+          "title": "MANI",
+          "genRosso": false
+        }
+      ]
+    },
+    {
+      "title": "Picchiato a sangue, come cane randagio",
+      "stato": "solo_altra",
+      "gen": [],
+      "other": [
+        {
+          "code": "334",
+          "title": "Chi",
+          "genRosso": false
+        }
+      ]
+    },
+    {
+      "title": "(Un'altra umanità)",
+      "stato": "solo_altra",
+      "gen": [],
+      "other": [
+        {
+          "code": "LA162",
+          "title": "MANI",
+          "genRosso": false
+        },
+        {
+          "code": "DG100",
+          "title": "Un’altra umanità",
+          "genRosso": false
+        }
+      ]
+    },
+    {
+      "title": "Conosco un'altra umanità",
+      "stato": "solo_altra",
+      "gen": [],
+      "other": [
+        {
+          "code": "LA162",
+          "title": "MANI",
+          "genRosso": false
+        },
+        {
+          "code": "DG100",
+          "title": "Un’altra umanità",
+          "genRosso": false
+        }
+      ]
+    },
+    {
+      "title": "Ma chi veste i fiori dei campi?",
+      "stato": "solo_altra",
+      "gen": [],
+      "other": [
+        {
+          "code": "334",
+          "title": "Chi",
+          "genRosso": false
+        }
+      ]
+    },
+    {
+      "title": "Ma chi nutre gli uccelli del cielo?",
+      "stato": "solo_altra",
+      "gen": [],
+      "other": [
+        {
+          "code": "334",
+          "title": "Chi",
+          "genRosso": false
+        }
+      ]
+    },
+    {
+      "title": "Chi ad ognuno dà un nido? Chi?",
+      "stato": "solo_altra",
+      "gen": [],
+      "other": [
+        {
+          "code": "334",
+          "title": "Chi",
+          "genRosso": false
+        }
+      ]
+    },
+    {
+      "title": "Tu, sole infinito: Dio Amore.",
+      "stato": "solo_altra",
+      "gen": [],
+      "other": [
+        {
+          "code": "LA339",
+          "title": "AMO",
+          "genRosso": false
+        }
+      ]
+    },
+    {
+      "title": "Tu, immenso mistero: Dio Amore,",
+      "stato": "solo_altra",
+      "gen": [],
+      "other": [
+        {
+          "code": "LA339",
+          "title": "AMO",
+          "genRosso": false
+        }
+      ]
+    },
+    {
+      "title": "Chi a lui ha dato un cuore? Chi?",
+      "stato": "solo_altra",
+      "gen": [],
+      "other": [
+        {
+          "code": "334",
+          "title": "Chi",
+          "genRosso": false
+        },
+        {
+          "code": "DG054",
+          "title": "Lui",
+          "genRosso": false
+        }
+      ]
+    },
+    {
+      "title": "Tu, Creatore... mistero: Dio Amore,",
+      "stato": "solo_altra",
+      "gen": [],
+      "other": [
+        {
+          "code": "LA339",
+          "title": "AMO",
+          "genRosso": false
+        }
+      ]
+    },
+    {
+      "title": "Vogliamo che questo stadio non diventi un ring,",
+      "stato": "solo_altra",
+      "gen": [],
+      "other": [
+        {
+          "code": "LA339",
+          "title": "AMO",
+          "genRosso": false
+        }
+      ]
+    },
+    {
+      "title": "Non posso non cantare per amore.",
+      "stato": "solo_altra",
+      "gen": [],
+      "other": [
+        {
+          "code": "LA339",
+          "title": "AMO",
+          "genRosso": false
+        }
+      ]
+    },
+    {
+      "title": "Pensare che hai sete d'amore",
+      "stato": "solo_altra",
+      "gen": [],
+      "other": [
+        {
+          "code": "LA339",
+          "title": "AMO",
+          "genRosso": false
+        }
+      ]
+    },
+    {
+      "title": "Venite alla festa",
+      "stato": "solo_altra",
+      "gen": [],
+      "other": [
+        {
+          "code": "LG030",
+          "title": "VENITE ALLA FESTA",
+          "genRosso": false
+        }
+      ]
+    },
+    {
+      "title": "Senza frontiere",
+      "stato": "solo_altra",
+      "gen": [],
+      "other": [
+        {
+          "code": "LG020",
+          "title": "SENZA FRONTIERE",
+          "genRosso": false
+        }
+      ]
+    },
+    {
+      "title": "Se un giorno",
+      "stato": "solo_altra",
+      "gen": [],
+      "other": [
+        {
+          "code": "LA80",
+          "title": "GIORNO DI FESTA",
+          "genRosso": false
+        },
+        {
+          "code": "LA187",
+          "title": "ORA CHE IL GIORNO FINISCE",
+          "genRosso": false
+        },
+        {
+          "code": "LA191",
+          "title": "OGNI GIORNO",
+          "genRosso": false
+        },
+        {
+          "code": "LA267",
+          "title": "UN GIORNO TRA LE MIE MANI",
+          "genRosso": false
+        },
+        {
+          "code": "LA279",
+          "title": "UN NUOVO GIORNO",
+          "genRosso": false
+        },
+        {
+          "code": "LA310",
+          "title": "GIORNO DI PENTECOSTE",
+          "genRosso": false
+        },
+        {
+          "code": "114",
+          "title": "Il giorno ormai scompare",
+          "genRosso": false
+        },
+        {
+          "code": "219",
+          "title": "Un giorno fra le mie mani",
+          "genRosso": false
+        },
+        {
+          "code": "SP084",
+          "title": "Oggi è giorno di festa",
+          "subtitle": "m. muolo",
+          "genRosso": false
+        },
+        {
+          "code": "FJ050",
+          "title": "IN QUESTO GIORNO DI LUCE",
+          "genRosso": false
+        }
+      ]
+    },
+    {
+      "title": "Che gioia ci dà",
+      "stato": "solo_altra",
+      "gen": [],
+      "other": [
+        {
+          "code": "278",
+          "title": "E' la gioia che fa cantare",
+          "genRosso": false
+        }
+      ]
+    },
+    {
+      "title": "Chi ti fermerà?",
+      "stato": "solo_altra",
+      "gen": [],
+      "other": [
+        {
+          "code": "334",
+          "title": "Chi",
+          "genRosso": false
+        }
+      ]
+    },
+    {
+      "title": "E sarai luce per gli uomini",
+      "stato": "solo_altra",
+      "gen": [],
+      "other": [
+        {
+          "code": "DG053",
+          "title": "Luce",
+          "genRosso": false
+        }
+      ]
+    },
+    {
+      "title": "Ora è tempo di gioia...",
+      "stato": "solo_altra",
+      "gen": [],
+      "other": [
+        {
+          "code": "LA182",
+          "title": "ORA E’ TEMPO DI GIOIA",
+          "genRosso": false
+        }
+      ]
+    },
+    {
+      "title": "Ed ora possiamo cantare, possiamo gridare",
+      "stato": "solo_altra",
+      "gen": [],
+      "other": [
+        {
+          "code": "LA339",
+          "title": "AMO",
+          "genRosso": false
+        }
+      ]
+    },
+    {
+      "title": "È pace intima...",
+      "stato": "solo_altra",
+      "gen": [],
+      "other": [
+        {
+          "code": "LA91",
+          "title": "E’ PACE INTIMA",
+          "genRosso": false
+        }
+      ]
+    },
+    {
+      "title": "Un giorno fra le mie mani,",
+      "stato": "solo_altra",
+      "gen": [],
+      "other": [
+        {
+          "code": "LA162",
+          "title": "MANI",
+          "genRosso": false
+        },
+        {
+          "code": "LA267",
+          "title": "UN GIORNO TRA LE MIE MANI",
+          "genRosso": false
+        },
+        {
+          "code": "219",
+          "title": "Un giorno fra le mie mani",
+          "genRosso": false
+        }
+      ]
+    },
+    {
+      "title": "Chi è costui",
+      "stato": "solo_altra",
+      "gen": [],
+      "other": [
+        {
+          "code": "334",
+          "title": "Chi",
+          "genRosso": false
+        }
+      ]
+    },
+    {
+      "title": "Sei venuto",
+      "stato": "solo_altra",
+      "gen": [],
+      "other": [
+        {
+          "code": "A2",
+          "title": "Signore che sei venuto",
+          "subtitle": "f. buttazzo",
+          "genRosso": false
+        },
+        {
+          "code": "SP206",
+          "title": "Signore sei venuto",
+          "subtitle": "l. scaglianti",
+          "genRosso": false
+        }
+      ]
+    },
+    {
+      "title": "Quando l'Amor",
+      "stato": "solo_altra",
+      "gen": [],
+      "other": [
+        {
+          "code": "LA339",
+          "title": "AMO",
+          "genRosso": false
+        },
+        {
+          "code": "SP139",
+          "title": "Quando l’amore chiama",
+          "subtitle": "p. cori",
+          "genRosso": false
+        },
+        {
+          "code": "SP234",
+          "title": "Maria quando l’Amor",
+          "subtitle": "in Sol",
+          "genRosso": false
+        }
+      ]
+    },
+    {
+      "title": "Chi è questa ombra mirabile,",
+      "stato": "solo_altra",
+      "gen": [],
+      "other": [
+        {
+          "code": "334",
+          "title": "Chi",
+          "genRosso": false
+        }
+      ]
+    },
+    {
+      "title": "Chi può cambiare questo destino?",
+      "stato": "solo_altra",
+      "gen": [],
+      "other": [
+        {
+          "code": "334",
+          "title": "Chi",
+          "genRosso": false
+        }
+      ]
+    },
+    {
+      "title": "Incerto domani è il mio futuro. (2v)",
+      "stato": "solo_altra",
+      "gen": [],
+      "other": [
+        {
+          "code": "LA162",
+          "title": "MANI",
+          "genRosso": false
+        }
+      ]
+    },
+    {
+      "title": "Col sole dell'amore il mondo solleverai,",
+      "stato": "solo_altra",
+      "gen": [],
+      "other": [
+        {
+          "code": "LA339",
+          "title": "AMO",
+          "genRosso": false
+        },
+        {
+          "code": "107",
+          "title": "L’amore",
+          "genRosso": false
+        }
+      ]
+    },
+    {
+      "title": "Nell'amore quel che vale è amare",
+      "stato": "solo_altra",
+      "gen": [],
+      "other": [
+        {
+          "code": "LA339",
+          "title": "AMO",
+          "genRosso": false
+        },
+        {
+          "code": "107",
+          "title": "L’amore",
+          "genRosso": false
+        }
+      ]
+    },
+    {
+      "title": "È Dio Amore l'Ideale,",
+      "stato": "solo_altra",
+      "gen": [],
+      "other": [
+        {
+          "code": "LA339",
+          "title": "AMO",
+          "genRosso": false
+        }
+      ]
+    },
+    {
+      "title": "E con l'amore il mondo cambierà.",
+      "stato": "solo_altra",
+      "gen": [],
+      "other": [
+        {
+          "code": "LA339",
+          "title": "AMO",
+          "genRosso": false
+        },
+        {
+          "code": "107",
+          "title": "L’amore",
+          "genRosso": false
+        }
+      ]
+    },
+    {
+      "title": "E in terra canta nei colori della natura,",
+      "stato": "solo_altra",
+      "gen": [],
+      "other": [
+        {
+          "code": "SM016",
+          "title": "COLORI",
+          "genRosso": false
+        }
+      ]
+    },
+    {
+      "title": "Il giorno cede il passo alla notte per amore,",
+      "stato": "solo_altra",
+      "gen": [],
+      "other": [
+        {
+          "code": "LA339",
+          "title": "AMO",
+          "genRosso": false
+        }
+      ]
+    },
+    {
+      "title": "Dal mare sale l'acqua al cielo per amore",
+      "stato": "solo_altra",
+      "gen": [],
+      "other": [
+        {
+          "code": "LA339",
+          "title": "AMO",
+          "genRosso": false
+        }
+      ]
+    },
+    {
+      "title": "Un seme cade in terra e muore per amore,",
+      "stato": "solo_altra",
+      "gen": [],
+      "other": [
+        {
+          "code": "LA339",
+          "title": "AMO",
+          "genRosso": false
+        }
+      ]
+    },
+    {
+      "title": "Se un uomo piange, tu piangi, piangi con lui;",
+      "stato": "solo_altra",
+      "gen": [],
+      "other": [
+        {
+          "code": "DG054",
+          "title": "Lui",
+          "genRosso": false
+        }
+      ]
+    },
+    {
+      "title": "Credo che l'Amore... (a canone 4v)",
+      "stato": "solo_altra",
+      "gen": [],
+      "other": [
+        {
+          "code": "LA339",
+          "title": "AMO",
+          "genRosso": false
+        },
+        {
+          "code": "107",
+          "title": "L’amore",
+          "genRosso": false
+        }
+      ]
+    },
+    {
+      "title": "Non è forse Lui l'amore vero che non ha misura,",
+      "stato": "solo_altra",
+      "gen": [],
+      "other": [
+        {
+          "code": "LA339",
+          "title": "AMO",
+          "genRosso": false
+        },
+        {
+          "code": "107",
+          "title": "L’amore",
+          "genRosso": false
+        },
+        {
+          "code": "DG054",
+          "title": "Lui",
+          "genRosso": false
+        }
+      ]
+    },
+    {
+      "title": "Ricominciare è credere all'amore",
+      "stato": "solo_altra",
+      "gen": [],
+      "other": [
+        {
+          "code": "LA339",
+          "title": "AMO",
+          "genRosso": false
+        },
+        {
+          "code": "107",
+          "title": "L’amore",
+          "genRosso": false
+        }
+      ]
+    },
+    {
+      "title": "Vogliamo vivere, Signore,",
+      "stato": "solo_altra",
+      "gen": [],
+      "other": [
+        {
+          "code": "LA339",
+          "title": "AMO",
+          "genRosso": false
+        }
+      ]
+    },
+    {
+      "title": "Pane di vita, ed infiammare col tuo amore",
+      "stato": "solo_altra",
+      "gen": [],
+      "other": [
+        {
+          "code": "LA339",
+          "title": "AMO",
+          "genRosso": false
+        }
+      ]
+    },
+    {
+      "title": "Grazie di ciò che fai per me,",
+      "stato": "solo_altra",
+      "gen": [],
+      "other": [
+        {
+          "code": "DG043",
+          "title": "Grazie!",
+          "genRosso": false
+        }
+      ]
+    },
+    {
+      "title": "Ti ringraziamo, Spirito d'amore,",
+      "stato": "solo_altra",
+      "gen": [],
+      "other": [
+        {
+          "code": "LA339",
+          "title": "AMO",
+          "genRosso": false
+        }
+      ]
+    },
+    {
+      "title": "Tu dai luce e conforto ad ogni cuore.",
+      "stato": "solo_altra",
+      "gen": [],
+      "other": [
+        {
+          "code": "DG053",
+          "title": "Luce",
+          "genRosso": false
+        }
+      ]
+    },
+    {
+      "title": "Ti ringraziamo perché con i tuoi santi doni",
+      "stato": "solo_altra",
+      "gen": [],
+      "other": [
+        {
+          "code": "LA339",
+          "title": "AMO",
+          "genRosso": false
+        }
+      ]
+    },
+    {
+      "title": "A te che piangi vorrei dire: Dio è Amore, Amore.",
+      "stato": "solo_altra",
+      "gen": [],
+      "other": [
+        {
+          "code": "LA339",
+          "title": "AMO",
+          "genRosso": false
+        }
+      ]
+    },
+    {
+      "title": "A te che lotti vorrei dire: Dio è Amore, Amore.",
+      "stato": "solo_altra",
+      "gen": [],
+      "other": [
+        {
+          "code": "LA339",
+          "title": "AMO",
+          "genRosso": false
+        }
+      ]
+    },
+    {
+      "title": "Non ci sarà mai amore più grande",
+      "stato": "solo_altra",
+      "gen": [],
+      "other": [
+        {
+          "code": "LA339",
+          "title": "AMO",
+          "genRosso": false
+        }
+      ]
+    },
+    {
+      "title": "E noi abbiamo creduto e conosciuto",
+      "stato": "solo_altra",
+      "gen": [],
+      "other": [
+        {
+          "code": "LA339",
+          "title": "AMO",
+          "genRosso": false
+        }
+      ]
+    },
+    {
+      "title": "Ad ogni uomo vorrei dire: Dio è Amore, Amore.",
+      "stato": "solo_altra",
+      "gen": [],
+      "other": [
+        {
+          "code": "LA339",
+          "title": "AMO",
+          "genRosso": false
+        }
+      ]
+    },
+    {
+      "title": "Ad ogni uomo vorrei dire: Dio è Amore,",
+      "stato": "solo_altra",
+      "gen": [],
+      "other": [
+        {
+          "code": "LA339",
+          "title": "AMO",
+          "genRosso": false
+        }
+      ]
+    },
+    {
+      "title": "Che gioia ci hai dato, vestito di luce,",
+      "stato": "solo_altra",
+      "gen": [],
+      "other": [
+        {
+          "code": "DG053",
+          "title": "Luce",
+          "genRosso": false
+        }
+      ]
+    },
+    {
+      "title": "Tu ami d'amore infinito:",
+      "stato": "solo_altra",
+      "gen": [],
+      "other": [
+        {
+          "code": "LA339",
+          "title": "AMO",
+          "genRosso": false
+        }
+      ]
+    },
+    {
+      "title": "Noi veniamo a te ('72)",
+      "stato": "solo_altra",
+      "gen": [],
+      "other": [
+        {
+          "code": "LA339",
+          "title": "AMO",
+          "genRosso": false
+        }
+      ]
+    },
+    {
+      "title": "Noi veniamo a te",
+      "stato": "solo_altra",
+      "gen": [],
+      "other": [
+        {
+          "code": "LA339",
+          "title": "AMO",
+          "genRosso": false
+        }
+      ]
+    },
+    {
+      "title": "Padre nostro",
+      "stato": "solo_altra",
+      "gen": [],
+      "other": [
+        {
+          "code": "SP054",
+          "title": "Padre nostro",
+          "subtitle": "m. giombini (in Do)",
+          "genRosso": false
+        },
+        {
+          "code": "LG008",
+          "title": "PADRE NOSTRO DI S. ANDREA",
+          "genRosso": false
+        }
+      ]
+    },
+    {
+      "title": "È bello",
+      "stato": "solo_altra",
+      "gen": [],
+      "other": [
+        {
+          "code": "LA54",
+          "title": "COME E’ BELLO",
+          "genRosso": false
+        },
+        {
+          "code": "LA92",
+          "title": "E’ BELLO, SIGNORE, RESTARE",
+          "genRosso": false
+        },
+        {
+          "code": "LA133",
+          "title": "INSIEME È PIÙ BELLO",
+          "genRosso": false
+        },
+        {
+          "code": "127",
+          "title": "Com’è bello dar lode",
+          "genRosso": false
+        },
+        {
+          "code": "369",
+          "title": "Come è bello Signor",
+          "genRosso": false
+        },
+        {
+          "code": "392",
+          "title": "Com'è bello, come da gioia",
+          "genRosso": false
+        },
+        {
+          "code": "SP121",
+          "title": "È bello lodarti",
+          "subtitle": "gen verde",
+          "genRosso": false
+        },
+        {
+          "code": "SP235",
+          "title": "Salve Regina",
+          "subtitle": "gen v. è bello lodarti",
+          "genRosso": false
+        },
+        {
+          "code": "SM021",
+          "title": "È BELLO ANDAR",
+          "genRosso": false
+        }
+      ]
+    },
+    {
+      "title": "Grazie perché sei con me,",
+      "stato": "solo_altra",
+      "gen": [],
+      "other": [
+        {
+          "code": "LA199",
+          "title": "PERCHE’ TU SEI CON ME",
+          "genRosso": false
+        },
+        {
+          "code": "DG043",
+          "title": "Grazie!",
+          "genRosso": false
+        }
+      ]
+    },
+    {
+      "title": "Salvezza dell'umanità.",
+      "stato": "solo_altra",
+      "gen": [],
+      "other": [
+        {
+          "code": "LA162",
+          "title": "MANI",
+          "genRosso": false
+        }
+      ]
+    },
+    {
+      "title": "Rimani con me",
+      "stato": "solo_altra",
+      "gen": [],
+      "other": [
+        {
+          "code": "LA162",
+          "title": "MANI",
+          "genRosso": false
+        }
+      ]
+    },
+    {
+      "title": "Maria tu sai, quello che vuoi,",
+      "stato": "solo_altra",
+      "gen": [],
+      "other": [
+        {
+          "code": "191",
+          "title": "Maria",
+          "genRosso": false
+        }
+      ]
+    }
+  ],
+  "missingList": [
+    {
+      "title": "It’s been too long I’m singing to myself",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "I’m like the morning sun",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "Making space for love…",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "GenRosso",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "C'è bisogno di silenzio, c'è bisogno di ascoltare,",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "C'è bisogno di qualcosa, c'è bisogno di qualcuno",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "C'è bisogno di fermarsi, c'è bisogno di aspettare",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "C'è bisogno di memoria, c'è bisogno di pensare",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "Gennaro, eh!",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "Cosa resta di me...",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "Cosa resta di me quando il giorno va via",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "Cosa mai darà forza alla mia voce",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "Mother Earth",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "Little wings sail on heaven's seas",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "'neath the shore waves of promise boom",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "Mother earth... (3+3v)",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "Dagli un'anima",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "Io, io ci voglio provare",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "Nuvole, nuvole, nuvole, nuvole",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "Cambiano, cambiano, cambiano, cambiano",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "Dagli l'anima che hai, dagli il cuore che tu sei",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "Se le nostre anime fossero stelle...",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "Se le nostre anime fossero gabbiani...",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "E stando soli sembra di essere persi",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "E stando soli che cosa sei non lo sai più.",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "Come uno stormo che migra,",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "Boomerang...",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "Dire di no ai consigli per consumatori",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "Boomerang, boomerang, effetto boomerang.",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "Boomerang, boomerang",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "Nanna na yò Loyal boomerang will take its turn",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "Boomerang, boomerang, attenti al boomerang.",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "Cocktail di stelle alla TV",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "Audience slogan, pubblicità",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "Tutto è O.K. tutto è top tutto è all right",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "Io, io guardo a in futuro che",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "Torna il sereno",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "Mondo futuro, mondo del 2.000",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "Voglio vivere in un mondo senza armi",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "Eh oh, eh oh... (2v)",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "Sta bruciando ancora fuoco",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "Mondo al contrario, mondo immaginario",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "Ninna nà",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "Quante cose avrei da dire",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "Ninna nanna, ninna nanna, ninna nà. (2v)",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "Storie di saggi e di potenti",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "Ninna nanna...",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "Io lo so che lo farai meraviglioso",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "Oh, oh, oh, vivi il momento che va,",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "Ma ormai l'acqua che è passata",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "E se in quest'attimo tu ami",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "Noi, con il futuro in mano,",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "Noi, mano nella mano,",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "Immagina di svegliarti un mattino",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "Come sarebbe il mondo",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "Vieni qui, dove ti nascondi?",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "Ho bisogno della tua presenza:",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "Spirito che dai vita al mondo,",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "Soffia proprio qui...",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "Tu ci spingi verso un punto che",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "Soffia, vento...",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "Vorrei abbracciare il tuo orizzonte,",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "Vorrei non pensare a soluzioni",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "Io vorrei essere uno con i tuoi pensieri.",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "Io vorrei essere uno coi tuoi desideri.",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "Vorrei ancorarti alla mia mano",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "Sì, vorrei, vorrei... perché nella mia vita",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "Davide e Golia",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "Se vuoi, diventerai",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "E tu solo non sarai,",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "Immagini",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "Tentacoli,",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "Ma Tu che vedi",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "Amatevi. Amatevi come ho amato voi.",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "Metropoli,",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "Sei l'unico che può",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "Tu ricomponi...",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "Ancora una volta",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "Rotola quella monetina sul tappeto verde,",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "C'è troppa pubblicità per animali raffinati,",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "Ancora una volta... (2v)",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "Non voglio più vedere",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "Non voglio più sentire",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "Non voglio più sapere",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "A volte le città son campi di battaglia",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "E presto, presto sia,",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "C'è da guardarsi attorno",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "E festa, festa sia,",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "Sognando",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "Il cuore tuo spaziava",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "Nell'etere una mano",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "Viaggiavi sul crinale",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "Come un fiore raro...",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "Fiore che morendo",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "Toccherà nuove corde che suoneranno dentro noi.",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "Uomini. Uomini d'oggi che guardano lontano.",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "Uomini... mano.",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "Uomini. Presi da un vento e portati nella mano.",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "Oltre l'invisibile",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "Eppure, nella notte vedo più lontano",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "Eppure, il tuo silenzio parla,",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "Eppure nella notte...",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "E ti accorgi che altri come te",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "Un'idea di pace ti conquisterà.",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "Poter vivere come uomini,",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "Arrivare là",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "Quanta strada ancora per arrivare là?",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "Leggere negli avvenimenti un senso,",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "Che tempeste affronterò per arrivare là?",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "Leggere e poi leggere pace",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "Uomini come noi credono nella pace.",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "Metropolitana",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "Nei meandri, formiche a milioni",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "Luci fredde, luci al neon",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "Che cos'ho oltre lo stress",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "Un grido assurdo scintilla nel buio,",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "Pensieri che non ho persi nell'oblio;",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "Quando mai ne uscirò libero?",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "Cerco un po' di vita, cerco un movimento,",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "Liberati saremo!",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "Liberati saremo se, liberati saremo se,",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "Uomini che avranno una visione planetaria",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "Tu cosa fai?",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "E tu cosa fai? Tu, cosa fai",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "Non provi proprio niente",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "E tu dove andrai? Tu, dove andrai",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "Prova a guardare ancora",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "Se non sarà più casa tua, tu dove andrai?",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "Ma John non prova vergogna",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "Apartheid...",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "Ferito dentro e di fuori",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "It's all in your care!",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "Continua violenza scandali, imbrogli e mali:",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "Give love",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "You may happen to be in a place,",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "Filtra un raggio di sole fra le nubi del cielo,",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "E poi mille corolle rivestite di poesia,",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "E poi intreccio di ali come giostra d'allegria,",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "Tu, Creatore del mondo.",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "Tu, degli uomini Padre.",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "Tu, che abiti il cielo.",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "Come sabbia fra le dita",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "Inquietudine, o malinconia:",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "Sempre nuovo è il tuo modo",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "Nascerà dentro me,",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "Nel buio della notte ci sei Tu.",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "Oh, oh, oh...",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "Questo mondo non avrà più barriere se lo sport",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "Non venirmi a dire che",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "Infinito",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "Nell'infinito... verso l'alto. (2v)",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "Come un'aquila",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "L'aquila perde quota e cade giù,",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "E a terra guarda fra le spine in alto lassù",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "Non riesco a trovare pace dentro me,",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "L'aquila vuole ancora volare via:",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "Pensarti lì solo su quel legno",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "Sapere che adesso il debito è pagato:",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "Tu l'hai cancellato",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "Pensarti lì, nella morte viva",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "Per me hai fatto questa pazzia, per me,",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "È troppo forte, è troppo grande",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "È una civiltà, una nuova melodia;",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "È un'alba nuova che risplenderà per noi:",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "Da sempre attesa, da sempre sperata,",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "Da sempre amata, da sempre desiderata,",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "Da sempre sospirata, da sempre cercata,",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "Se sapremo sanare ogni divisione.",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "Se saremo uniti con tutti:",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "Da sempre amata, da sempre attesa,",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "Sì, nascerà il mondo della pace...",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "Abre el horizonte entorno a ti",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "Note di (una?) musica",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "Desolata",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "Liberi...",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "Nuova creazione 2 (strum.)",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "Dagli abissi del suo cielo",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "E una Madre ci lasciò",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "Strappi gli argini",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "Il destino del cosmo",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "Sembrava un'utopia",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "E c'è Qualcuno che",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "Su questa nuova via",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "Un raggio di sole",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "Una notte di sudore",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "E per questa strada va', va'",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "L'eco torna d'antiche valli,",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "Ecco faccio una cosa nuova,",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "Come l'onda che sulla sabbia",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "Grandi cose ha fatto il Signore per noi,",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "Tu che sai strappare dalla morte,",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "Tu che hai sentito il nostro pianto,",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "Nebbia e freddo, giorni lunghi e amari",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "Poi il prodigio antico e sempre nuovo",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "E nel vento dell'estate ondeggiano le spighe;",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "Nei filari, dopo il lungo inverno,",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "Le ore volano via,",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "Nella tua casa so che t'incontrerò",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "È cielo limpido, è gioia pura che",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "Semplici cose, parole che tu sai,",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "Oh! Come vorrei in ogni momento",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "Come vorrei amarti",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "È quello che più vorrei,",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "Ah ah ah...",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "È quello che più vorrei per te.",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "Così oggi ti amerò,",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "Così oggi ti amerò di più.",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "Le sue",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "Per realizzar questo piano, il Signor",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "Vogliam di te in eterno cantar,",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "L'amico Gen",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "Innocenza",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "Una storia che cambia ('85)",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "Il sogno dov'è?",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "Gabbie di cristallo, fieri grattacieli,",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "Poi pensieri rassegnati, nudi sentimenti.",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "Voglio, un giorno,",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "Ci sarà ancora un'alba",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "Cambierà, cambierà, cambierà",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "Ci sarà, ci sarà, ci sarà",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "Fra ciminiere e strade sempre affollate",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "Una storia che cambia",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "Hai visto come l'erba cresce fra queste pietre?",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "Amare certo è dura lotta,",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "E noi vivremo nella libertà...",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "E tutto intorno... (3v)",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "C'è una legge vera nella vita",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "Ogni uomo vale...",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "Ogni uomo è come un attimo del tempo",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "Ogni uomo ha un valore immenso",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "Ama il prossimo... (2v)",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "Eccomi ancora: marionetta della strada.",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "Non fermarti mai,",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "Quando con terrore il fiato addosso sentirai",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "Il Signore della vita, Dio del cosmo,",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "Ricominciare è come rinascere,",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "Ricominciare è come dire ancora sì alla vita,",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "(note strofa)",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "Con te saremo sorgente di acqua pura,",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "Pane del cielo, sei tu, Gesù,",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "Dio in mezzo a noi.",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "Niente desidero di più:",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "Dammi che ti riconosca,",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "Ma toute belle",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "Dans mon jardin aride",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "Mon âme est toute belle,",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "L'hiver s'en est allé",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "Viens dans mon jardin.”",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "Les fruits sont au figuier, mon âme est toute prête.",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "J'attend son bon plaisir il me dira d'ouvrir.",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "Se il sole non illuminasse più",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "Che gioia ci hai dato, Signore del cielo,",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "Tu hai vinto il mondo, Gesù,",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "Che gioia ci hai dato, ti avremo per sempre.",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "Poser mes mains",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "Wiedergeboren",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "Oltre le nostre vanità,",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "Qligniti",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "Come mai",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "E veder che ogni mattino tu ci fai rinascere",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "Vedere l'uomo fatto a immagine della tua vita,",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "Uscire e per le vie cantare che",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "E sei rimasto qui",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "Sei Tu che hai messo dentro l'uomo",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "Ma Tu sapevi che quel vuoto lo colmavi Tu,",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "E sei rimasto qui, visibile mistero.",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "E sei rimasto qui, cuore del mondo intero.",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "E rimarrai con noi finché quest'universo girerà.",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "Tu, Pane Vivo, ci fai Uno:",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "E doni il Tuo Spirito che lascia dentro noi",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "E sei rimasto qui, (sei rimasto qui fra noi)",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "E sei rimasto qui, (sei rimasto in noi)",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "E rimarrai con noi",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "Presenza vera nel mistero,",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "Varcando l'infinito, tutti (troveremo tutti)",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "Noi, trasformati in te, saremo il seme che",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "E sei rimasto qui, (sei rimasto qui con noi)",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "E sei rimasto qui, (sei rimasto)",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "Ieri, oggi e sempre",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "Liberi, sei tu che ci fai liberi,",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "Seguendo i tuoi passi in te io avrò",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "(Mondo senza muri)",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "E c'è più sole nelle nostre città.",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "Il mondo unito splende qui fra di noi.",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "Vedo cambiare le cose che stanno attorno,",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "Corri corri a perdifiato",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "Corri corri...",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "Anche nei giorni tristi,",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "Oh, eh, oh, eoh,",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "Sombre, triste et désabusé,",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "Say our souls were shining up in heaven,",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "Say our souls were growing up like leaves,",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "Say our souls...",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "Say our souls were flying to be free,",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "So clear and so simple",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "Like the colours of the sun",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "Say our souls were flying...",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "And when alone you seem to feel like",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "Say our souls were pouring down from heaven,",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "Say our souls were burning like a fire,",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "Say our souls were coral in the sea,",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "Say our souls were falling down like snow,",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "(È come un grande fiume)",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "On les imagine riches de promesses",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "A say in all of our tomorrows.",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "Jour de chance",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "Une voix soudain perce l'horizon",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "Jour d'espoir jour de chance",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "Vivre en homme libre sans peur d'affronter",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "Un nouveau matin perce l'horizon",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "Tu découvriras mille merveilles,",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "Vois le soleil qui perce les nuages;",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "Tiefste Sehnsucht sie wird Wirklichkeit",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "Friede wird der Weg zum Leben sein.",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "Com o teu suor e o teu sofrer",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "Mais il y a Quelqu'un qui chemine avec nous,",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "Sur ce nouveau chemin, c'est nous qui marcherons",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "Le monde a l'envers",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "C'est vrai que dans le monde aujourd'hui,",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "J'ai rencontré sur mon chemin",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "J'ai vu un nouveau jour se lever,",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "J'ai vu des printemps fleurir au coeur de l'hiver",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "Je les ai suivis, j'ai vu sur leur visage",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "J'ai vu des hommes libres.",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "Avec toi c'est l'aventure,",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "Pourquoi ton regard s'est-il posé sur moi?",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "Au soir du grand jour quand je te verrai",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "Sur notre route, c'est Toi, Seigneur,",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "Sur notre route...",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "Partir au loin",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "(Guardano lontano)",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "Un musicien que l'on ne voit pas",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "L'horizon s'entrouvre aujourd'hui",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "Et sous nos mains, serrées comme un filet",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "Chante, tu n'es plus orphelin,",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "Quand je te vois, tout seul et sans lumière,",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "Pour moi tu as traversé l'agonie.",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "Pourquoi? Pour moi.",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "A ton pourquoi mon désarroi s'ajoute.",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "Puisque tu chantes avec nous,",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "Magnificat, Vierge Marie,",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    }
+  ],
+  "note": "Estrazione da .docx via word/document.xml"
+}

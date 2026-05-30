@@ -1,5 +1,5 @@
 {
-  "totalSongs": 866,
+  "totalSongs": 892,
   "duplicateIds": [],
   "duplicateTitles": [
     {
@@ -787,9 +787,27 @@
         "lineCount": 19
       },
       "preview": "signore che sei venuto a perdonare abbi pieta di noi abbi pieta di noi signore p"
+    },
+    {
+      "similarity": 0.97,
+      "kind": "truncated",
+      "a": {
+        "id": "longarone-segni-nuovi",
+        "code": "LG018",
+        "title": "SEGNI NUOVI",
+        "lineCount": 24
+      },
+      "b": {
+        "id": "genrosso-mondo-senza-muri",
+        "code": "GR033",
+        "title": "Mondo senza muri",
+        "subtitle": "Gen Rosso",
+        "lineCount": 24
+      },
+      "preview": "e segni nuovi oggi nascono gia e c'e piu sole nelle nostre citta il mondo unito "
     }
   ],
-  "crossTitleNearLyricsTotal": 1,
+  "crossTitleNearLyricsTotal": 2,
   "nearDuplicateTitles": [
     {
       "distance": 1,
@@ -849,6 +867,21 @@
         "code": "SM036",
         "title": "RISURREZIONE",
         "lines": 41
+      }
+    },
+    {
+      "distance": 1,
+      "a": {
+        "id": "guardando-lontano-gen-rosso",
+        "code": "224",
+        "title": "Guardando lontano",
+        "lines": 28
+      },
+      "b": {
+        "id": "genrosso-guardano-lontano",
+        "code": "GR029",
+        "title": "Guardano lontano",
+        "lines": 38
       }
     },
     {
@@ -2337,6 +2370,21 @@
       }
     },
     {
+      "distance": 2,
+      "a": {
+        "id": "mia-madre-g-cento-dio-della-gente",
+        "code": "SP257",
+        "title": "Mia Madre",
+        "lines": 117
+      },
+      "b": {
+        "id": "genrosso-la-madre",
+        "code": "GR021",
+        "title": "La madre",
+        "lines": 51
+      }
+    },
+    {
       "distance": 3,
       "a": {
         "id": "il-canto-del-mare",
@@ -2379,6 +2427,21 @@
         "code": "290",
         "title": "La tenda",
         "lines": 35
+      }
+    },
+    {
+      "distance": 3,
+      "a": {
+        "id": "la-fede",
+        "code": "LA126",
+        "title": "LA FEDE",
+        "lines": 19
+      },
+      "b": {
+        "id": "genrosso-la-madre",
+        "code": "GR021",
+        "title": "La madre",
+        "lines": 51
       }
     },
     {
@@ -3913,9 +3976,10 @@
     }
   ],
   "refusiSummary": {
-    "songsWithIssues": 14,
+    "songsWithIssues": 15,
     "byKind": {
-      "lyrics_looks_like_chords": 31
+      "lyrics_looks_like_chords": 31,
+      "duplicate_consecutive": 1
     }
   },
   "refusi": [
@@ -4169,6 +4233,18 @@
           "kind": "lyrics_looks_like_chords",
           "detail": "fa#-",
           "lineIndex": 31
+        }
+      ]
+    },
+    {
+      "id": "genrosso-guardano-lontano",
+      "code": "GR029",
+      "title": "Guardano lontano",
+      "issues": [
+        {
+          "kind": "duplicate_consecutive",
+          "detail": "FA-  RE  FA-  RE",
+          "lineIndex": 2
         }
       ]
     }

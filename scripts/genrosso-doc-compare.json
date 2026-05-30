@@ -1,0 +1,1700 @@
+{
+  "ok": [
+    {
+      "title": "Cerco la Tua voce",
+      "stato": "ok_gen",
+      "gen": [
+        {
+          "code": "246",
+          "title": "Cerco la Tua voce",
+          "subtitle": "Gen Rosso",
+          "genRosso": true
+        }
+      ],
+      "other": []
+    },
+    {
+      "title": "Vorrei",
+      "stato": "ok_gen",
+      "gen": [
+        {
+          "code": "121",
+          "title": "A Te vorrei dire",
+          "genRosso": true
+        },
+        {
+          "code": "192",
+          "title": "Madre io vorrei [Pierangelo Sequeri]",
+          "subtitle": "Sequeri",
+          "genRosso": true
+        },
+        {
+          "code": "DG108",
+          "title": "Vorrei saperti amare",
+          "subtitle": "Come ti ama Dio",
+          "genRosso": true
+        }
+      ],
+      "other": []
+    },
+    {
+      "title": "Costellazioni",
+      "stato": "ok_gen",
+      "gen": [
+        {
+          "code": "DG026",
+          "title": "Costellazioni",
+          "genRosso": true
+        }
+      ],
+      "other": []
+    },
+    {
+      "title": "Resta qui con noi",
+      "stato": "ok_gen",
+      "gen": [
+        {
+          "code": "SP168",
+          "title": "Resta qui con noi",
+          "subtitle": "gen r. (in Do)",
+          "genRosso": true
+        }
+      ],
+      "other": [
+        {
+          "code": "LA220",
+          "title": "RESTA CON NOI",
+          "genRosso": false
+        }
+      ]
+    },
+    {
+      "title": "Vieni e seguimi",
+      "stato": "ok_gen",
+      "gen": [
+        {
+          "code": "SP280",
+          "title": "Vieni e seguimi",
+          "subtitle": "gen r. se siamo uniti",
+          "genRosso": true
+        }
+      ],
+      "other": []
+    },
+    {
+      "title": "Maria tu sei",
+      "stato": "ok_gen",
+      "gen": [
+        {
+          "code": "SP253",
+          "title": "Maria sei unico fiore",
+          "subtitle": "gen rosso",
+          "genRosso": true
+        },
+        {
+          "code": "SP258",
+          "title": "Maria tu sei",
+          "subtitle": "gen rosso",
+          "genRosso": true
+        }
+      ],
+      "other": [
+        {
+          "code": "191",
+          "title": "Maria",
+          "genRosso": false
+        }
+      ]
+    },
+    {
+      "title": "Servo per amore",
+      "stato": "ok_gen",
+      "gen": [
+        {
+          "code": "SP107",
+          "title": "Servo per amore",
+          "subtitle": "in Si-",
+          "genRosso": true
+        }
+      ],
+      "other": [
+        {
+          "code": "LA339",
+          "title": "AMO",
+          "genRosso": false
+        }
+      ]
+    },
+    {
+      "title": "Dove tu sei",
+      "stato": "ok_gen",
+      "gen": [
+        {
+          "code": "SP002",
+          "title": "Signore pietà",
+          "subtitle": "gen rosso dove tu sei (in Do)",
+          "genRosso": true
+        },
+        {
+          "code": "SP003",
+          "title": "Signore pietà",
+          "subtitle": "gen rosso dove tu sei (in Re)",
+          "genRosso": true
+        },
+        {
+          "code": "SP057",
+          "title": "Agnello di Dio",
+          "subtitle": "gen r. dove tu sei",
+          "genRosso": true
+        },
+        {
+          "code": "SP080",
+          "title": "Lodate Dio",
+          "subtitle": "gen rosso dove tu sei",
+          "genRosso": true
+        },
+        {
+          "code": "SP133",
+          "title": "Dove Tu sei",
+          "subtitle": "gen rosso)(in Re e Do",
+          "genRosso": true
+        }
+      ],
+      "other": []
+    },
+    {
+      "title": "Cantate al Signore",
+      "stato": "ok_gen",
+      "gen": [
+        {
+          "code": "SP074",
+          "title": "Cantate al Signore",
+          "subtitle": "gen r. (in Sol)",
+          "genRosso": true
+        },
+        {
+          "code": "DG005",
+          "title": "Alleluia",
+          "subtitle": "Cantate al Signore",
+          "genRosso": true
+        }
+      ],
+      "other": []
+    },
+    {
+      "title": "Signore pietà",
+      "stato": "ok_gen",
+      "gen": [
+        {
+          "code": "SP002",
+          "title": "Signore pietà",
+          "subtitle": "gen rosso dove tu sei (in Do)",
+          "genRosso": true
+        },
+        {
+          "code": "SP003",
+          "title": "Signore pietà",
+          "subtitle": "gen rosso dove tu sei (in Re)",
+          "genRosso": true
+        }
+      ],
+      "other": [
+        {
+          "code": "A6",
+          "title": "Signore pietà",
+          "genRosso": false
+        },
+        {
+          "code": "A8",
+          "title": "Signore pietà",
+          "subtitle": "Messa Gen",
+          "genRosso": false
+        },
+        {
+          "code": "A11",
+          "title": "Signore pietà",
+          "genRosso": false
+        },
+        {
+          "code": "SP001",
+          "title": "Signore pietà",
+          "subtitle": "f. buttazzo",
+          "genRosso": false
+        }
+      ]
+    },
+    {
+      "title": "Gloria",
+      "stato": "ok_gen",
+      "gen": [
+        {
+          "code": "B5",
+          "title": "Gloria a Dio",
+          "subtitle": "Lodate Dio — tonalità SOL",
+          "genRosso": true
+        },
+        {
+          "code": "B5",
+          "title": "Gloria a Dio",
+          "subtitle": "Lodate Dio — tonalità MI",
+          "genRosso": true
+        }
+      ],
+      "other": [
+        {
+          "code": "B1",
+          "title": "Gloria a Dio, pace all'uomo",
+          "genRosso": false
+        },
+        {
+          "code": "B2",
+          "title": "Gloria a Cristo",
+          "genRosso": false
+        },
+        {
+          "code": "B3",
+          "title": "Gloria in excelsis Deo",
+          "genRosso": false
+        },
+        {
+          "code": "B6",
+          "title": "Gloria a Dio",
+          "subtitle": "RnS",
+          "genRosso": false
+        },
+        {
+          "code": "B7",
+          "title": "Gloria",
+          "subtitle": "D. Ricci",
+          "genRosso": false
+        },
+        {
+          "code": "B8",
+          "title": "Gloria, Gloria!",
+          "subtitle": "Giombini",
+          "genRosso": false
+        },
+        {
+          "code": "B9",
+          "title": "Gloria",
+          "subtitle": "Buttazzo / Beltrami",
+          "genRosso": false
+        },
+        {
+          "code": "LA98",
+          "title": "GLORIA A CRISTO NOSTRA VITA",
+          "subtitle": "m. frisina",
+          "genRosso": false
+        },
+        {
+          "code": "LA99",
+          "title": "GLORIA, GLORIA A DIO",
+          "subtitle": "Giombini",
+          "genRosso": false
+        },
+        {
+          "code": "LA102",
+          "title": "GLORIA A DIO NELL’ALTO DEI CIELI",
+          "genRosso": false
+        },
+        {
+          "code": "LA105",
+          "title": "GLORIA, GLORIA, GLORIA A DIO",
+          "genRosso": false
+        },
+        {
+          "code": "LA109",
+          "title": "GLORIA NELL'ALTO DEI CIELI (Gen Verde)",
+          "subtitle": "Gen Verde",
+          "genRosso": false
+        },
+        {
+          "code": "LA150",
+          "title": "LODE E GLORIA A TE",
+          "genRosso": false
+        },
+        {
+          "code": "LA165",
+          "title": "NOI CANTEREMO GLORIA A TE",
+          "genRosso": false
+        },
+        {
+          "code": "LA193",
+          "title": "PER SEMPRE RE DELLA GLORIA",
+          "genRosso": false
+        },
+        {
+          "code": "LA219",
+          "title": "RE DI GLORIA",
+          "genRosso": false
+        },
+        {
+          "code": "LA300",
+          "title": "GLORIA AL SIGNORE CHE SALVA",
+          "genRosso": false
+        },
+        {
+          "code": "021",
+          "title": "Gloria Piero Sansoni?",
+          "genRosso": false
+        },
+        {
+          "code": "138",
+          "title": "Cantando gloria",
+          "genRosso": false
+        },
+        {
+          "code": "143",
+          "title": "Gloria al Re dei re",
+          "genRosso": false
+        },
+        {
+          "code": "165",
+          "title": "Gloria in Cielo",
+          "genRosso": false
+        },
+        {
+          "code": "263",
+          "title": "Gloria a Te Cristo Gesù",
+          "genRosso": false
+        },
+        {
+          "code": "349",
+          "title": "Gloria nell'alto dei cieli",
+          "genRosso": false
+        },
+        {
+          "code": "SP005",
+          "title": "Gloria a Dio",
+          "subtitle": "l. mariano",
+          "genRosso": false
+        },
+        {
+          "code": "SP006",
+          "title": "Gloria",
+          "subtitle": "f. buttazzo sorgente di unità (in Sol)",
+          "genRosso": false
+        },
+        {
+          "code": "SP007",
+          "title": "Gloria",
+          "subtitle": "f. buttazzo vita nuova con te (in Sol)",
+          "genRosso": false
+        },
+        {
+          "code": "SP008",
+          "title": "Gloria",
+          "subtitle": "f. buttazzo vita n. con te (in Fa)",
+          "genRosso": false
+        },
+        {
+          "code": "SP009",
+          "title": "Gloria a Dio",
+          "genRosso": false
+        },
+        {
+          "code": "SP010",
+          "title": "Gloria",
+          "subtitle": "p. rita-k. arguello",
+          "genRosso": false
+        },
+        {
+          "code": "SP011",
+          "title": "Gloria",
+          "subtitle": "gen verde",
+          "genRosso": false
+        },
+        {
+          "code": "SP012",
+          "title": "Gloria",
+          "subtitle": "m. frisina",
+          "genRosso": false
+        },
+        {
+          "code": "SP013",
+          "title": "Gloria a Dio",
+          "subtitle": "f. buittazzo – d. scarpa",
+          "genRosso": false
+        },
+        {
+          "code": "SP029",
+          "title": "Lode e gloria",
+          "subtitle": "a. parisi-mn",
+          "genRosso": false
+        },
+        {
+          "code": "DG042",
+          "title": "Gloria rock",
+          "genRosso": false
+        },
+        {
+          "code": "SM024",
+          "title": "GLORIA",
+          "genRosso": false
+        },
+        {
+          "code": "FJ038",
+          "title": "NOSTRA GLORIA E' LA CROCE",
+          "genRosso": false
+        },
+        {
+          "code": "FJ070",
+          "title": "GLORIA AL SIGNORE CHE SALVA",
+          "genRosso": false
+        }
+      ]
+    },
+    {
+      "title": "Alleluia",
+      "stato": "ok_gen",
+      "gen": [
+        {
+          "code": "DG005",
+          "title": "Alleluia",
+          "subtitle": "Cantate al Signore",
+          "genRosso": true
+        }
+      ],
+      "other": [
+        {
+          "code": "LA9",
+          "title": "ALLELUIA",
+          "genRosso": false
+        },
+        {
+          "code": "LA19",
+          "title": "ALLELUIA LODATE",
+          "genRosso": false
+        },
+        {
+          "code": "LA293",
+          "title": "ALLELUIA : LODE COSMICA",
+          "subtitle": "s. muti",
+          "genRosso": false
+        },
+        {
+          "code": "LA316",
+          "title": "ALLELUIA: E’ LUI PER NOI",
+          "subtitle": "pa. sequeri",
+          "genRosso": false
+        },
+        {
+          "code": "025",
+          "title": "Alleluia lodate il Signore",
+          "genRosso": false
+        },
+        {
+          "code": "031",
+          "title": "Alleluia al Signore dei cieli",
+          "genRosso": false
+        },
+        {
+          "code": "038",
+          "title": "Alleluia passeranno i cieli",
+          "genRosso": false
+        },
+        {
+          "code": "044",
+          "title": "Alleluia: ed oggi ancora",
+          "genRosso": false
+        },
+        {
+          "code": "182",
+          "title": "Alleluia Cristo è risorto",
+          "genRosso": false
+        },
+        {
+          "code": "183",
+          "title": "Alleluia ora Lui vive",
+          "genRosso": false
+        },
+        {
+          "code": "274",
+          "title": "Alleluia la Tua festa",
+          "genRosso": false
+        },
+        {
+          "code": "344",
+          "title": "Alleluia malgascio",
+          "genRosso": false
+        },
+        {
+          "code": "SP014",
+          "title": "Alleluia - a Colui che risuscitò",
+          "genRosso": false
+        },
+        {
+          "code": "SP015",
+          "title": "Alleluia - la nostra festa",
+          "subtitle": "in Re",
+          "genRosso": false
+        },
+        {
+          "code": "SP016",
+          "title": "Alleluia – io sono la luce",
+          "subtitle": "l. mariano",
+          "genRosso": false
+        },
+        {
+          "code": "SP017",
+          "title": "Alleluia",
+          "subtitle": "m. balduzzi verbum panis",
+          "genRosso": false
+        },
+        {
+          "code": "SP018",
+          "title": "Alleluia - è Lui per noi",
+          "subtitle": "pa. sequeri",
+          "genRosso": false
+        },
+        {
+          "code": "SP019",
+          "title": "Alleluia",
+          "subtitle": "gen verde",
+          "genRosso": false
+        },
+        {
+          "code": "SP020",
+          "title": "Alleluia – la tua Parola",
+          "subtitle": "pa. comi",
+          "genRosso": false
+        },
+        {
+          "code": "SP021",
+          "title": "Alleluia - vieni Signore",
+          "genRosso": false
+        },
+        {
+          "code": "SP022",
+          "title": "Alleluia al Redentor",
+          "subtitle": "rns",
+          "genRosso": false
+        },
+        {
+          "code": "SP023",
+          "title": "Alleluia - da chi andremo",
+          "genRosso": false
+        },
+        {
+          "code": "SP024",
+          "title": "Alleluia – e poi",
+          "subtitle": "l.diliberto–g.monti",
+          "genRosso": false
+        },
+        {
+          "code": "SP025",
+          "title": "Alleluia - lode cosmica",
+          "subtitle": "s. muti",
+          "genRosso": false
+        },
+        {
+          "code": "SP026",
+          "title": "Alleluia alleluia",
+          "subtitle": "g. tranchida",
+          "genRosso": false
+        },
+        {
+          "code": "SP027",
+          "title": "Canta alleluia",
+          "subtitle": "rns",
+          "genRosso": false
+        },
+        {
+          "code": "SP281",
+          "title": "Alleluia - Ap 19",
+          "subtitle": "p. migani",
+          "genRosso": false
+        },
+        {
+          "code": "SP294",
+          "title": "Alleluia (gen verde)\t15",
+          "subtitle": "Gen Verde",
+          "genRosso": false
+        },
+        {
+          "code": "DG006",
+          "title": "Alleluia",
+          "subtitle": "Canto per Cristo",
+          "genRosso": false
+        },
+        {
+          "code": "DG007",
+          "title": "Alleluia",
+          "subtitle": "Chiama ed io",
+          "genRosso": false
+        },
+        {
+          "code": "DG008",
+          "title": "Alleluia",
+          "subtitle": "ed oggi ancora",
+          "genRosso": false
+        },
+        {
+          "code": "DG009",
+          "title": "Alleluia",
+          "subtitle": "La nostra Festa",
+          "genRosso": false
+        },
+        {
+          "code": "DG010",
+          "title": "Alleluia",
+          "subtitle": "passeranno i cieli",
+          "genRosso": false
+        },
+        {
+          "code": "DG011",
+          "title": "Alleluia sei parola",
+          "genRosso": false
+        },
+        {
+          "code": "DG054",
+          "title": "Lui",
+          "genRosso": false
+        },
+        {
+          "code": "LG013",
+          "title": "RISUSCITÒ ALLELUIA",
+          "genRosso": false
+        },
+        {
+          "code": "SM006",
+          "title": "ALLELUIA",
+          "subtitle": "Mirco Caldart",
+          "genRosso": false
+        },
+        {
+          "code": "SM007",
+          "title": "ALLELUIA",
+          "subtitle": "Varnavà-Costa",
+          "genRosso": false
+        },
+        {
+          "code": "SM008",
+          "title": "ALLELUIA",
+          "subtitle": "è risorto",
+          "genRosso": false
+        },
+        {
+          "code": "SM009",
+          "title": "ALLELUIA",
+          "subtitle": "Gesù è il re",
+          "genRosso": false
+        },
+        {
+          "code": "SM010",
+          "title": "ALLELUIA",
+          "subtitle": "La tua Parola Signor",
+          "genRosso": false
+        },
+        {
+          "code": "SM011",
+          "title": "ALLELUIA",
+          "subtitle": "La nostra festa",
+          "genRosso": false
+        },
+        {
+          "code": "SM012",
+          "title": "ALLELUIA",
+          "subtitle": "ed oggi ancora",
+          "genRosso": false
+        },
+        {
+          "code": "FJ045",
+          "title": "ALLELUIA AL  REDENTORE",
+          "subtitle": "rns",
+          "genRosso": false
+        }
+      ]
+    },
+    {
+      "title": "Come Maria",
+      "stato": "ok_gen",
+      "gen": [
+        {
+          "code": "SM019",
+          "title": "COME MARIA",
+          "genRosso": true
+        }
+      ],
+      "other": [
+        {
+          "code": "191",
+          "title": "Maria",
+          "genRosso": false
+        }
+      ]
+    },
+    {
+      "title": "Agnello di Dio",
+      "stato": "ok_gen",
+      "gen": [
+        {
+          "code": "SP057",
+          "title": "Agnello di Dio",
+          "subtitle": "gen r. dove tu sei",
+          "genRosso": true
+        }
+      ],
+      "other": [
+        {
+          "code": "LA5",
+          "title": "AGNELLO DI DIO",
+          "subtitle": "ABBI PIETA’",
+          "genRosso": false
+        },
+        {
+          "code": "SP055",
+          "title": "Agnello di Dio",
+          "subtitle": "rns ad una voce",
+          "genRosso": false
+        },
+        {
+          "code": "SP056",
+          "title": "Agnello di Dio",
+          "subtitle": "rns (in Re)",
+          "genRosso": false
+        },
+        {
+          "code": "SP058",
+          "title": "Agnello di Dio",
+          "subtitle": "messa bambini",
+          "genRosso": false
+        },
+        {
+          "code": "DG003",
+          "title": "Agnello di Dio",
+          "genRosso": false
+        }
+      ]
+    },
+    {
+      "title": "Pane del cielo",
+      "stato": "ok_gen",
+      "gen": [
+        {
+          "code": "SP138",
+          "title": "Pane del cielo",
+          "subtitle": "gen rosso (in Re)",
+          "genRosso": true
+        }
+      ],
+      "other": []
+    },
+    {
+      "title": "Padre mio",
+      "stato": "ok_gen",
+      "gen": [
+        {
+          "code": "LA185",
+          "title": "PADRE MIO TI CHIAMERO’",
+          "genRosso": true
+        },
+        {
+          "code": "LA192",
+          "title": "PADRE MIO",
+          "genRosso": true
+        }
+      ],
+      "other": []
+    },
+    {
+      "title": "Sei Dio",
+      "stato": "ok_gen",
+      "gen": [
+        {
+          "code": "SP057",
+          "title": "Agnello di Dio",
+          "subtitle": "gen r. dove tu sei",
+          "genRosso": true
+        },
+        {
+          "code": "SP080",
+          "title": "Lodate Dio",
+          "subtitle": "gen rosso dove tu sei",
+          "genRosso": true
+        },
+        {
+          "code": "SP117",
+          "title": "Sei Dio",
+          "subtitle": "gen rosso (in Do)",
+          "genRosso": true
+        },
+        {
+          "code": "SP134",
+          "title": "Dio sei l’amore",
+          "subtitle": "gen rosso",
+          "genRosso": true
+        }
+      ],
+      "other": [
+        {
+          "code": "LA42",
+          "title": "BENEDETTO SEI TU SIGNORE DIO",
+          "genRosso": false
+        },
+        {
+          "code": "LA174",
+          "title": "O DIO, TU SEI IL MIO DIO",
+          "genRosso": false
+        }
+      ]
+    },
+    {
+      "title": "Cosa avremo in cambio",
+      "stato": "ok_gen",
+      "gen": [
+        {
+          "code": "LA64",
+          "title": "COSA AVREMO IN CAMBIO",
+          "genRosso": true
+        }
+      ],
+      "other": []
+    },
+    {
+      "title": "Lodate Dio",
+      "stato": "ok_gen",
+      "gen": [
+        {
+          "code": "B5",
+          "title": "Gloria a Dio",
+          "subtitle": "Lodate Dio — tonalità SOL",
+          "genRosso": true
+        },
+        {
+          "code": "B5",
+          "title": "Gloria a Dio",
+          "subtitle": "Lodate Dio — tonalità MI",
+          "genRosso": true
+        },
+        {
+          "code": "SP080",
+          "title": "Lodate Dio",
+          "subtitle": "gen rosso dove tu sei",
+          "genRosso": true
+        }
+      ],
+      "other": []
+    },
+    {
+      "title": "A te vorrei dire",
+      "stato": "ok_gen",
+      "gen": [
+        {
+          "code": "121",
+          "title": "A Te vorrei dire",
+          "genRosso": true
+        }
+      ],
+      "other": []
+    },
+    {
+      "title": "Benedici, o Signore",
+      "stato": "ok_gen",
+      "gen": [
+        {
+          "code": "SP105",
+          "title": "Benedici, o Signore",
+          "subtitle": "gen r. (in La-)",
+          "genRosso": true
+        }
+      ],
+      "other": [
+        {
+          "code": "LA33",
+          "title": "BENEDICI IL SIGNORE",
+          "subtitle": "m. frisina",
+          "genRosso": false
+        },
+        {
+          "code": "062",
+          "title": "Benedici",
+          "genRosso": false
+        }
+      ]
+    },
+    {
+      "title": "Hopes of peace",
+      "stato": "ok_gen",
+      "gen": [
+        {
+          "code": "LA343",
+          "title": "HOPES OF PEACE",
+          "genRosso": true
+        }
+      ],
+      "other": []
+    },
+    {
+      "title": "Guardando lontano",
+      "stato": "ok_gen",
+      "gen": [
+        {
+          "code": "224",
+          "title": "Guardando lontano",
+          "subtitle": "Gen Rosso",
+          "genRosso": true
+        }
+      ],
+      "other": []
+    },
+    {
+      "title": "Nascerà",
+      "stato": "ok_gen",
+      "gen": [
+        {
+          "code": "284",
+          "title": "Nascerà",
+          "subtitle": "Gen Rosso",
+          "genRosso": true
+        }
+      ],
+      "other": []
+    },
+    {
+      "title": "Per me",
+      "stato": "ok_gen",
+      "gen": [
+        {
+          "code": "SP068",
+          "title": "Tutto sei per me",
+          "subtitle": "p. fanelli",
+          "genRosso": true
+        },
+        {
+          "code": "SP107",
+          "title": "Servo per amore",
+          "subtitle": "in Si-",
+          "genRosso": true
+        }
+      ],
+      "other": [
+        {
+          "code": "LA193",
+          "title": "PER SEMPRE RE DELLA GLORIA",
+          "genRosso": false
+        },
+        {
+          "code": "LA277",
+          "title": "OGGI E’ NATO PER NOI",
+          "genRosso": false
+        },
+        {
+          "code": "LA316",
+          "title": "ALLELUIA: E’ LUI PER NOI",
+          "subtitle": "pa. sequeri",
+          "genRosso": false
+        },
+        {
+          "code": "LA317",
+          "title": "PANE PER NOI SPEZZATO",
+          "genRosso": false
+        },
+        {
+          "code": "280",
+          "title": "Creati per Te",
+          "genRosso": false
+        },
+        {
+          "code": "419",
+          "title": "Chiamati per nome ♫",
+          "genRosso": false
+        },
+        {
+          "code": "SP018",
+          "title": "Alleluia - è Lui per noi",
+          "subtitle": "pa. sequeri",
+          "genRosso": false
+        },
+        {
+          "code": "SP169",
+          "title": "Andate per le strade",
+          "subtitle": "a.roncari",
+          "genRosso": false
+        },
+        {
+          "code": "SP185",
+          "title": "Padre per sempre",
+          "subtitle": "rns",
+          "genRosso": false
+        },
+        {
+          "code": "SP205",
+          "title": "È nato per noi",
+          "subtitle": "d. ricci",
+          "genRosso": false
+        },
+        {
+          "code": "DG006",
+          "title": "Alleluia",
+          "subtitle": "Canto per Cristo",
+          "genRosso": false
+        },
+        {
+          "code": "DG072",
+          "title": "Preghiera per la pace",
+          "genRosso": false
+        },
+        {
+          "code": "SM022",
+          "title": "GESÙ PER LE STRADE",
+          "genRosso": false
+        },
+        {
+          "code": "SM042",
+          "title": "VA' PER LE VIE DEL MONDO",
+          "genRosso": false
+        },
+        {
+          "code": "FJ040",
+          "title": "STRADE E PENSIERI PER DOMANI",
+          "genRosso": false
+        },
+        {
+          "code": "FJ075",
+          "title": "CANTERO' AL SIGNORE PER SEMPRE",
+          "genRosso": false
+        }
+      ]
+    },
+    {
+      "title": "Resurrezione",
+      "stato": "ok_gen",
+      "gen": [
+        {
+          "code": "186",
+          "title": "Resurrezione",
+          "genRosso": true
+        }
+      ],
+      "other": []
+    },
+    {
+      "title": "Chi?",
+      "stato": "ok_gen",
+      "gen": [
+        {
+          "code": "LA185",
+          "title": "PADRE MIO TI CHIAMERO’",
+          "genRosso": true
+        }
+      ],
+      "other": [
+        {
+          "code": "A1",
+          "title": "Ti chiedo perdono",
+          "subtitle": "Sequeri",
+          "genRosso": false
+        },
+        {
+          "code": "LA17",
+          "title": "ALZO GLI OCCHI VERSO I MONTI",
+          "genRosso": false
+        },
+        {
+          "code": "LA49",
+          "title": "CHIESA VIVA",
+          "genRosso": false
+        },
+        {
+          "code": "LA50",
+          "title": "CHI E’ MIA MADRE",
+          "subtitle": "D. Machetta",
+          "genRosso": false
+        },
+        {
+          "code": "LA60",
+          "title": "DOLCE LEGNO DOLCI CHIODI",
+          "genRosso": false
+        },
+        {
+          "code": "LA171",
+          "title": "NELLA CHIESA DEL SIGNORE",
+          "genRosso": false
+        },
+        {
+          "code": "LA243",
+          "title": "TU CI CHIAMI ALLA FESTA",
+          "genRosso": false
+        },
+        {
+          "code": "LA297",
+          "title": "BENEDIZIONE DI SANTA CHIARA",
+          "genRosso": false
+        },
+        {
+          "code": "076",
+          "title": "Chiara è la Tua sorgente",
+          "genRosso": false
+        },
+        {
+          "code": "085",
+          "title": "Chi ha sete",
+          "genRosso": false
+        },
+        {
+          "code": "171",
+          "title": "Perdonami mio Signore",
+          "subtitle": "Claudio Chieffo",
+          "genRosso": false
+        },
+        {
+          "code": "227",
+          "title": "Tu chi sei",
+          "subtitle": "s. tommasi) (in Mi- e Si-",
+          "genRosso": false
+        },
+        {
+          "code": "288",
+          "title": "Ho chiesto a Lui",
+          "genRosso": false
+        },
+        {
+          "code": "289",
+          "title": "E chissà",
+          "genRosso": false
+        },
+        {
+          "code": "290",
+          "title": "La tenda",
+          "subtitle": "Claudio Chieffo",
+          "genRosso": false
+        },
+        {
+          "code": "307",
+          "title": "Il seme",
+          "subtitle": "Claudio Chieffo",
+          "genRosso": false
+        },
+        {
+          "code": "334",
+          "title": "Chi",
+          "genRosso": false
+        },
+        {
+          "code": "362",
+          "title": "Rallegriamoci",
+          "subtitle": "Don Paolo Auricchio",
+          "genRosso": false
+        },
+        {
+          "code": "372",
+          "title": "Canzone di Maria Chiara",
+          "genRosso": false
+        },
+        {
+          "code": "419",
+          "title": "Chiamati per nome ♫",
+          "genRosso": false
+        },
+        {
+          "code": "SP004",
+          "title": "Signore nostra pace",
+          "subtitle": "g. tranchida",
+          "genRosso": false
+        },
+        {
+          "code": "SP023",
+          "title": "Alleluia - da chi andremo",
+          "genRosso": false
+        },
+        {
+          "code": "SP026",
+          "title": "Alleluia alleluia",
+          "subtitle": "g. tranchida",
+          "genRosso": false
+        },
+        {
+          "code": "SP046",
+          "title": "Santo il Signore",
+          "subtitle": "g. tranchida",
+          "genRosso": false
+        },
+        {
+          "code": "SP079",
+          "title": "Facciamo festa",
+          "subtitle": "g. tranchida",
+          "genRosso": false
+        },
+        {
+          "code": "SP091",
+          "title": "Io non sono degno",
+          "subtitle": "c. chieffo",
+          "genRosso": false
+        },
+        {
+          "code": "SP092",
+          "title": "Se non ritornerete",
+          "subtitle": "c. chieffo",
+          "genRosso": false
+        },
+        {
+          "code": "SP139",
+          "title": "Quando l’amore chiama",
+          "subtitle": "p. cori",
+          "genRosso": false
+        },
+        {
+          "code": "SP157",
+          "title": "Ora i miei occhi ti vedono",
+          "subtitle": "rns",
+          "genRosso": false
+        },
+        {
+          "code": "SP160",
+          "title": "Pane della vita",
+          "subtitle": "g. tranchida",
+          "genRosso": false
+        },
+        {
+          "code": "SP177",
+          "title": "Annunceremo che Tu",
+          "subtitle": "p. auricchio",
+          "genRosso": false
+        },
+        {
+          "code": "SP267",
+          "title": "Chi confida nel Signore",
+          "subtitle": "sal 124",
+          "genRosso": false
+        },
+        {
+          "code": "SP272",
+          "title": "Chi ci separerà",
+          "subtitle": "rm 8,31-39 - m. frisina chi ci separerà dall’amore di cristo? (in Re)",
+          "genRosso": false
+        },
+        {
+          "code": "DG007",
+          "title": "Alleluia",
+          "subtitle": "Chiama ed io",
+          "genRosso": false
+        },
+        {
+          "code": "DG048",
+          "title": "Invochiamo la tua presenza",
+          "genRosso": false
+        },
+        {
+          "code": "DG089",
+          "title": "Specchio dell'eternità",
+          "genRosso": false
+        },
+        {
+          "code": "SM039",
+          "title": "SIGNORE DA CHI ANDREMO",
+          "genRosso": false
+        },
+        {
+          "code": "FJ048",
+          "title": "APRI GLI OCCHI",
+          "genRosso": false
+        }
+      ]
+    },
+    {
+      "title": "Dio sei l'Amore",
+      "stato": "ok_gen",
+      "gen": [
+        {
+          "code": "SP134",
+          "title": "Dio sei l’amore",
+          "subtitle": "gen rosso",
+          "genRosso": true
+        }
+      ],
+      "other": [
+        {
+          "code": "LA339",
+          "title": "AMO",
+          "genRosso": false
+        },
+        {
+          "code": "107",
+          "title": "L’amore",
+          "genRosso": false
+        }
+      ]
+    },
+    {
+      "title": "Grandi cose",
+      "stato": "ok_gen",
+      "gen": [
+        {
+          "code": "SP073",
+          "title": "Grandi cose",
+          "subtitle": "gen rosso se siamo uniti",
+          "genRosso": true
+        }
+      ],
+      "other": [
+        {
+          "code": "SP242",
+          "title": "in me cose grandi",
+          "subtitle": "rns (in Re)",
+          "genRosso": false
+        }
+      ]
+    },
+    {
+      "title": "La Madre",
+      "stato": "ok_gen",
+      "gen": [
+        {
+          "code": "192",
+          "title": "Madre io vorrei [Pierangelo Sequeri]",
+          "subtitle": "Sequeri",
+          "genRosso": true
+        }
+      ],
+      "other": [
+        {
+          "code": "LA50",
+          "title": "CHI E’ MIA MADRE",
+          "subtitle": "D. Machetta",
+          "genRosso": false
+        },
+        {
+          "code": "LA151",
+          "title": "MADRE DELLA SPERANZA",
+          "genRosso": false
+        },
+        {
+          "code": "LA247",
+          "title": "SIA QUESTA O MADRE",
+          "genRosso": false
+        },
+        {
+          "code": "SP257",
+          "title": "Mia Madre",
+          "subtitle": "g. cento Dio della gente",
+          "genRosso": false
+        }
+      ]
+    },
+    {
+      "title": "Ricominciare",
+      "stato": "ok_gen",
+      "gen": [
+        {
+          "code": "SP180",
+          "title": "Ricominciare",
+          "subtitle": "gen rosso",
+          "genRosso": true
+        }
+      ],
+      "other": []
+    },
+    {
+      "title": "Se siamo uniti",
+      "stato": "ok_gen",
+      "gen": [
+        {
+          "code": "SP073",
+          "title": "Grandi cose",
+          "subtitle": "gen rosso se siamo uniti",
+          "genRosso": true
+        },
+        {
+          "code": "SP280",
+          "title": "Vieni e seguimi",
+          "subtitle": "gen r. se siamo uniti",
+          "genRosso": true
+        }
+      ],
+      "other": [
+        {
+          "code": "LA339",
+          "title": "AMO",
+          "genRosso": false
+        }
+      ]
+    }
+  ],
+  "solo": [
+    {
+      "title": "Dall'aurora",
+      "stato": "solo_altra",
+      "gen": [],
+      "other": [
+        {
+          "code": "SP171",
+          "title": "Dall’aurora al tramonto",
+          "subtitle": "in Si-",
+          "genRosso": false
+        }
+      ]
+    },
+    {
+      "title": "Noi veniamo a Te",
+      "stato": "solo_altra",
+      "gen": [],
+      "other": [
+        {
+          "code": "LA339",
+          "title": "AMO",
+          "genRosso": false
+        }
+      ]
+    },
+    {
+      "title": "Chi è costui",
+      "stato": "solo_altra",
+      "gen": [],
+      "other": [
+        {
+          "code": "334",
+          "title": "Chi",
+          "genRosso": false
+        }
+      ]
+    },
+    {
+      "title": "E' bello",
+      "stato": "solo_altra",
+      "gen": [],
+      "other": [
+        {
+          "code": "LA54",
+          "title": "COME E’ BELLO",
+          "genRosso": false
+        },
+        {
+          "code": "LA92",
+          "title": "E’ BELLO, SIGNORE, RESTARE",
+          "genRosso": false
+        },
+        {
+          "code": "LA133",
+          "title": "INSIEME È PIÙ BELLO",
+          "genRosso": false
+        },
+        {
+          "code": "127",
+          "title": "Com’è bello dar lode",
+          "genRosso": false
+        },
+        {
+          "code": "369",
+          "title": "Come è bello Signor",
+          "genRosso": false
+        },
+        {
+          "code": "392",
+          "title": "Com'è bello, come da gioia",
+          "genRosso": false
+        },
+        {
+          "code": "SP121",
+          "title": "È bello lodarti",
+          "subtitle": "gen verde",
+          "genRosso": false
+        },
+        {
+          "code": "SP235",
+          "title": "Salve Regina",
+          "subtitle": "gen v. è bello lodarti",
+          "genRosso": false
+        },
+        {
+          "code": "SM021",
+          "title": "È BELLO ANDAR",
+          "genRosso": false
+        }
+      ]
+    },
+    {
+      "title": "Ci sarà un domani",
+      "stato": "solo_altra",
+      "gen": [],
+      "other": [
+        {
+          "code": "LA162",
+          "title": "MANI",
+          "genRosso": false
+        }
+      ]
+    },
+    {
+      "title": "Lodate il Signore",
+      "stato": "solo_altra",
+      "gen": [],
+      "other": [
+        {
+          "code": "LA196",
+          "title": "POPOLI TUTTI, LODATE IL SIGNORE",
+          "genRosso": false
+        },
+        {
+          "code": "025",
+          "title": "Alleluia lodate il Signore",
+          "genRosso": false
+        },
+        {
+          "code": "032",
+          "title": "Lodate il Signore",
+          "genRosso": false
+        },
+        {
+          "code": "SP063",
+          "title": "Lodate il Signore dai cieli",
+          "subtitle": "in Do",
+          "genRosso": false
+        }
+      ]
+    },
+    {
+      "title": "Rimani con me",
+      "stato": "solo_altra",
+      "gen": [],
+      "other": [
+        {
+          "code": "LA162",
+          "title": "MANI",
+          "genRosso": false
+        }
+      ]
+    }
+  ],
+  "missing": [
+    {
+      "title": "Making space",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "Al centro del presente",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "Cosa resta di me",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "Boomerang",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "Immagini",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "Tu cosa fai",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "Oltre l'invisibile",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "Secure",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "Infinito",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "Desolata",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "Cronaca bianca",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "Madre dolcissima",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "Davide e Golia",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "Come mai",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "Come un grande fiume",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "Controcorrente",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "La casa",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "La vita di ogni cosa",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "Una storia che cambia",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "Give love",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "HomewardBound",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "World tour",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    },
+    {
+      "title": "In concerto per la pace",
+      "stato": "mancante",
+      "gen": [],
+      "other": []
+    }
+  ],
+  "note": "Doc OLE: estrazione parziale; titoli curati da scan stringhe"
+}

@@ -1,0 +1,315 @@
+{
+  "dryRun": false,
+  "sourceLines": 3655,
+  "parsed": 50,
+  "imported": [
+    {
+      "id": "genrosso-lavori-in-corso",
+      "code": "GR002",
+      "title": "Lavori in corso",
+      "lines": 77
+    },
+    {
+      "id": "genrosso-gennaro",
+      "code": "GR003",
+      "title": "Gennaro",
+      "lines": 43
+    },
+    {
+      "id": "genrosso-mother-earth",
+      "code": "GR004",
+      "title": "Mother Earth",
+      "lines": 91
+    },
+    {
+      "id": "genrosso-noi",
+      "code": "GR005",
+      "title": "Noi",
+      "lines": 64
+    },
+    {
+      "id": "genrosso-sognando",
+      "code": "GR006",
+      "title": "Sognando",
+      "lines": 54
+    },
+    {
+      "id": "genrosso-guardano-lontano",
+      "code": "GR007",
+      "title": "Guardano lontano",
+      "lines": 38
+    },
+    {
+      "id": "genrosso-metropolitana",
+      "code": "GR008",
+      "title": "Metropolitana",
+      "lines": 30
+    },
+    {
+      "id": "genrosso-e-bello",
+      "code": "GR009",
+      "title": "È bello",
+      "lines": 24
+    },
+    {
+      "id": "genrosso-e-sei-rimasto-qui",
+      "code": "GR010",
+      "title": "E sei rimasto qui",
+      "lines": 94
+    },
+    {
+      "id": "genrosso-mondo-senza-muri",
+      "code": "GR011",
+      "title": "Mondo senza muri",
+      "lines": 24
+    }
+  ],
+  "updated": [
+    {
+      "id": "chi",
+      "code": "334",
+      "title": "Chi",
+      "newSubtitle": "Gen Rosso",
+      "score": 0.95,
+      "docTitle": "Chi?"
+    },
+    {
+      "id": "vieni-e-seguimi-gen-r-se-siamo-uniti",
+      "code": "SP280",
+      "title": "Vieni e seguimi",
+      "oldSubtitle": "gen r. se siamo uniti",
+      "newSubtitle": "Gen Rosso — se siamo uniti",
+      "score": 0.95,
+      "docTitle": "Vieni e seguimi"
+    },
+    {
+      "id": "ora-e-tempo-di-gioia",
+      "code": "LA182",
+      "title": "ORA E’ TEMPO DI GIOIA",
+      "newSubtitle": "Gen Rosso",
+      "score": 0.9811320754716981,
+      "docTitle": "Ora è tempo di gioia"
+    },
+    {
+      "id": "grandi-cose-gen-rosso-se-siamo-uniti",
+      "code": "SP073",
+      "title": "Grandi cose",
+      "oldSubtitle": "gen rosso se siamo uniti",
+      "newSubtitle": "Gen Rosso — se siamo uniti",
+      "score": 0.95,
+      "docTitle": "Grandi cose"
+    },
+    {
+      "id": "benedici-o-signore-gen-r-in-la",
+      "code": "SP105",
+      "title": "Benedici, o Signore",
+      "oldSubtitle": "gen r. (in La-)",
+      "newSubtitle": "Gen Rosso (in La-)",
+      "score": 0.95,
+      "docTitle": "Benedici, o Signore"
+    },
+    {
+      "id": "e-pace-intima",
+      "code": "LA91",
+      "title": "E’ PACE INTIMA",
+      "newSubtitle": "Gen Rosso",
+      "score": 0.9615384615384616,
+      "docTitle": "È pace intima"
+    },
+    {
+      "id": "un-giorno-fra-le-mie-mani",
+      "code": "219",
+      "title": "Un giorno fra le mie mani",
+      "newSubtitle": "Gen Rosso",
+      "score": 0.95,
+      "docTitle": "Un giorno fra le mie mani"
+    },
+    {
+      "id": "ricominciare-gen-rosso",
+      "code": "SP180",
+      "title": "Ricominciare",
+      "oldSubtitle": "gen rosso",
+      "newSubtitle": "Gen Rosso",
+      "score": 0.95,
+      "docTitle": "Ricominciare"
+    },
+    {
+      "id": "resta-qui-con-noi-gen-r-in-do",
+      "code": "SP168",
+      "title": "Resta qui con noi",
+      "oldSubtitle": "gen r. (in Do)",
+      "newSubtitle": "Gen Rosso (in Do)",
+      "score": 0.95,
+      "docTitle": "Resta qui con noi"
+    },
+    {
+      "id": "seminario-come-maria",
+      "code": "SM019",
+      "title": "COME MARIA",
+      "newSubtitle": "Gen Rosso",
+      "score": 0.95,
+      "docTitle": "Come Maria"
+    },
+    {
+      "id": "pane-del-cielo-gen-rosso-in-re",
+      "code": "SP138",
+      "title": "Pane del cielo",
+      "oldSubtitle": "gen rosso (in Re)",
+      "newSubtitle": "Gen Rosso (in Re)",
+      "score": 1,
+      "docTitle": "Pane del cielo"
+    },
+    {
+      "id": "padre-mio",
+      "code": "LA192",
+      "title": "PADRE MIO",
+      "newSubtitle": "Gen Rosso",
+      "score": 0.98,
+      "docTitle": "Padre mio"
+    },
+    {
+      "id": "dio-sei-l-amore-gen-rosso",
+      "code": "SP134",
+      "title": "Dio sei l’amore",
+      "oldSubtitle": "gen rosso",
+      "newSubtitle": "Gen Rosso",
+      "score": 0.95,
+      "docTitle": "Dio sei l'Amore"
+    }
+  ],
+  "skipped": [
+    {
+      "title": "Making space",
+      "reason": "already_attributed",
+      "catalogId": "genrosso-making-space"
+    },
+    {
+      "title": "Cosa resta di me",
+      "reason": "already_attributed",
+      "catalogId": "genrosso-cosa-resta-di-me"
+    },
+    {
+      "title": "Costellazioni",
+      "reason": "already_attributed",
+      "catalogId": "costellazioni"
+    },
+    {
+      "title": "Boomerang",
+      "reason": "already_attributed",
+      "catalogId": "genrosso-boomerang"
+    },
+    {
+      "title": "Tutto è ok",
+      "reason": "already_attributed",
+      "catalogId": "genrosso-tutto-e-ok"
+    },
+    {
+      "title": "Al centro del presente",
+      "reason": "already_attributed",
+      "catalogId": "genrosso-al-centro-del-presente"
+    },
+    {
+      "title": "Cerco la tua voce",
+      "reason": "already_attributed",
+      "catalogId": "cerco-la-tua-voce-gen-rosso"
+    },
+    {
+      "title": "Vorrei",
+      "reason": "already_attributed",
+      "catalogId": "genrosso-vorrei"
+    },
+    {
+      "title": "Davide e Golia",
+      "reason": "already_attributed",
+      "catalogId": "genrosso-davide-e-golia"
+    },
+    {
+      "title": "Immagini",
+      "reason": "already_attributed",
+      "catalogId": "genrosso-immagini"
+    },
+    {
+      "title": "Ancora una volta",
+      "reason": "already_attributed",
+      "catalogId": "genrosso-ancora-una-volta"
+    },
+    {
+      "title": "Cronaca bianca",
+      "reason": "already_attributed",
+      "catalogId": "genrosso-cronaca-bianca"
+    },
+    {
+      "title": "Oltre l'invisibile",
+      "reason": "already_attributed",
+      "catalogId": "genrosso-oltre-l-invisibile"
+    },
+    {
+      "title": "Nascerà",
+      "reason": "already_attributed",
+      "catalogId": "nascera-gen-rosso"
+    },
+    {
+      "title": "Infinito",
+      "reason": "already_attributed",
+      "catalogId": "genrosso-infinito"
+    },
+    {
+      "title": "Per me",
+      "reason": "already_attributed",
+      "catalogId": "genrosso-per-me"
+    },
+    {
+      "title": "Hopes of peace",
+      "reason": "already_attributed",
+      "catalogId": "hopes-of-peace"
+    },
+    {
+      "title": "La madre",
+      "reason": "already_attributed",
+      "catalogId": "genrosso-la-madre"
+    },
+    {
+      "title": "Servo per amore",
+      "reason": "already_attributed",
+      "catalogId": "servo-per-amore-in-si"
+    },
+    {
+      "title": "Maria",
+      "reason": "title_match_low_lyrics",
+      "catalogId": "maria",
+      "score": 0.21052631578947367
+    },
+    {
+      "title": "La legge della vita",
+      "reason": "already_attributed",
+      "catalogId": "genrosso-la-legge-della-vita"
+    },
+    {
+      "title": "Lodate Dio",
+      "reason": "missing chords"
+    },
+    {
+      "title": "Ma toute belle",
+      "reason": "already_attributed",
+      "catalogId": "genrosso-ma-toute-belle"
+    },
+    {
+      "title": "A te vorrei dire",
+      "reason": "already_attributed",
+      "catalogId": "a-te-vorrei-dire"
+    },
+    {
+      "title": "Resurrezione",
+      "reason": "already_attributed",
+      "catalogId": "resurrezione"
+    },
+    {
+      "title": "Liberi",
+      "reason": "missing chords"
+    },
+    {
+      "title": "Tutta la vita è un dono",
+      "reason": "missing chords"
+    }
+  ]
+}
