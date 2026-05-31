@@ -3,6 +3,7 @@ import { useRouter } from "expo-router";
 import { useMemo } from "react";
 import { ScrollView, StyleSheet, Text, View } from "react-native";
 import { SafeAreaView } from "react-native-safe-area-context";
+import { ActiveSetlistBanner } from "@/components/ActiveSetlistBanner";
 import { HomeTile } from "@/components/HomeTile";
 import { SongCard } from "@/components/SongCard";
 import { useSongCatalog } from "@/src/SongCatalogContext";
@@ -43,6 +44,8 @@ export default function HomeScreen() {
             />
           </View>
         </View>
+
+        <ActiveSetlistBanner />
 
         <View style={styles.grid}>
           <HomeTile

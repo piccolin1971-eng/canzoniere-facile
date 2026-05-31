@@ -1,50 +1,141 @@
-import { useRouter } from "expo-router";
-import { useMemo } from "react";
-import { Pressable, ScrollView, StyleSheet, Text } from "react-native";
-import { useSongCatalog } from "@/src/SongCatalogContext";
-import { useSettings } from "@/src/SettingsContext";
-import { THEME_DEFINITIONS } from "@/src/themeRules";
-import type { AppColors } from "@/src/themeColors";
-import { spacing } from "@/src/theme";
-
-export default function TemiScreen() {
-  const router = useRouter();
-  const { colors } = useSettings();
-  const { getSongsByTheme } = useSongCatalog();
-  const styles = useMemo(() => makeStyles(colors), [colors]);
-
-  return (
-    <ScrollView contentContainerStyle={styles.scroll}>
-      {THEME_DEFINITIONS.map((theme) => {
-        const count = getSongsByTheme(theme.id).length;
-        return (
-          <Pressable
-            key={theme.id}
-            style={({ pressed }) => [styles.chip, pressed && { opacity: 0.85 }]}
-            onPress={() => router.push(`/tema/${encodeURIComponent(theme.id)}`)}
-          >
-            <Text style={[styles.chipText, { color: theme.color }]}>
-              {theme.label}
-              <Text style={styles.count}> ({count})</Text>
-            </Text>
-          </Pressable>
-        );
-      })}
-    </ScrollView>
-  );
-}
-
-function makeStyles(colors: AppColors) {
-  return StyleSheet.create({
-    scroll: { padding: spacing.md, gap: spacing.sm },
-    chip: {
-      backgroundColor: colors.bgCard,
-      borderRadius: 16,
-      padding: spacing.md,
-      borderWidth: 1,
-      borderColor: colors.border,
-    },
-    chipText: { fontSize: 20, fontWeight: "800" },
-    count: { fontWeight: "600", color: colors.textMuted, fontSize: 18 },
-  });
-}
+import { Ionicons } from "@expo/vector-icons";
+import { useRouter } from "expo-router";
+import { useMemo } from "react";
+import { ScrollView, StyleSheet, Text, View } from "react-native";
+import { HomeTile } from "@/components/HomeTile";
+import { useSongCatalog } from "@/src/SongCatalogContext";
+import { useSettings } from "@/src/SettingsContext";
+import {
+  getLiturgicalMomentThemes,
+  getOtherThemes,
+  type ThemeDef,
+} from "@/src/themeRules";
+import type { AppColors } from "@/src/themeColors";
+import { spacing } from "@/src/theme";
+
+const THEME_ICONS: Record<string, keyof typeof Ionicons.glyphMap> = {
+  inizio: "play-circle-outline",
+  offertorio: "gift-outline",
+  comunione: "heart-outline",
+  fine: "flag-outline",
+  kyrie: "hand-left-outline",
+  gloria: "sparkles-outline",
+  alleluia: "megaphone-outline",
+  "agnello-di-dio": "leaf-outline",
+  mariani: "flower-outline",
+  santo: "sunny-outline",
+  penitenza: "water-outline",
+  "natale-avvento": "snow-outline",
+  pasqua: "rose-outline",
+  adorazione: "flame-outline",
+  "spirito-santo": "airplane-outline",
+  "gen-verde": "musical-notes-outline",
+  "gen-rosso": "musical-note-outline",
+  taize: "moon-outline",
+  missione: "earth-outline",
+  battesimo: "water-outline",
+};
+
+function themeIcon(theme: ThemeDef): keyof typeof Ionicons.glyphMap {
+  return THEME_ICONS[theme.id] ?? "pricetag-outline";
+}
+
+function themeSubtitle(theme: ThemeDef, count: number): string {
+  const countLabel = count === 1 ? "1 canto" : `${count} canti`;
+  if (theme.hint) return `${theme.hint} · ${countLabel}`;
+  return countLabel;
+}
+
+export default function TemiScreen() {
+  const router = useRouter();
+  const { colors } = useSettings();
+  const { getSongsByTheme } = useSongCatalog();
+  const styles = useMemo(() => makeStyles(colors), [colors]);
+
+  const liturgical = getLiturgicalMomentThemes();
+  const other = getOtherThemes();
+
+  const openTheme = (theme: ThemeDef) => {
+    router.push(`/tema/${encodeURIComponent(theme.id)}`);
+  };
+
+  return (
+    <ScrollView contentContainerStyle={styles.scroll}>
+      <View style={styles.liturgicalBox}>
+        <Text style={styles.liturgicalLabel}>Momenti della messa</Text>
+        <View style={styles.grid}>
+          {liturgical.map((theme) => {
+            const count = getSongsByTheme(theme.id).length;
+            return (
+              <HomeTile
+                key={theme.id}
+                title={theme.label}
+                subtitle={themeSubtitle(theme, count)}
+                icon={themeIcon(theme)}
+                color={theme.color}
+                onPress={() => openTheme(theme)}
+              />
+            );
+          })}
+        </View>
+      </View>
+
+      <Text style={styles.sectionTitle}>Altre tematiche</Text>
+      <View style={styles.grid}>
+        {other.map((theme) => {
+          const count = getSongsByTheme(theme.id).length;
+          return (
+            <HomeTile
+              key={theme.id}
+              title={theme.label}
+              subtitle={themeSubtitle(theme, count)}
+              icon={themeIcon(theme)}
+              color={theme.color}
+              onPress={() => openTheme(theme)}
+            />
+          );
+        })}
+      </View>
+    </ScrollView>
+  );
+}
+
+function makeStyles(colors: AppColors) {
+  return StyleSheet.create({
+    scroll: {
+      padding: spacing.md,
+      paddingBottom: spacing.xl,
+    },
+    liturgicalBox: {
+      borderWidth: 2,
+      borderColor: colors.primary + "44",
+      borderRadius: 20,
+      padding: spacing.md,
+      paddingBottom: spacing.sm,
+      backgroundColor: colors.primary + "0A",
+      marginBottom: spacing.lg,
+    },
+    liturgicalLabel: {
+      color: colors.textMuted,
+      fontSize: 13,
+      fontWeight: "800",
+      letterSpacing: 1.2,
+      textTransform: "uppercase",
+      textAlign: "center",
+      marginBottom: spacing.md,
+    },
+    sectionTitle: {
+      color: colors.text,
+      fontSize: 18,
+      fontWeight: "800",
+      marginBottom: spacing.md,
+    },
+    grid: {
+      flexDirection: "row",
+      flexWrap: "wrap",
+      justifyContent: "space-between",
+      rowGap: spacing.sm,
+      columnGap: spacing.sm,
+    },
+  });
+}

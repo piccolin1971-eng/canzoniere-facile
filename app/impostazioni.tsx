@@ -1,8 +1,9 @@
 import { Ionicons } from "@expo/vector-icons";
 import Slider from "@react-native-community/slider";
+import Constants from "expo-constants";
 import { useRouter } from "expo-router";
 import { useMemo } from "react";
-import { Pressable, ScrollView, StyleSheet, Switch, Text, View } from "react-native";
+import { Pressable, ScrollView, StyleSheet, Switch, Text, View, Platform } from "react-native";
 import { SafeAreaView } from "react-native-safe-area-context";
 import { HomeHeaderButton } from "@/components/HomeHeaderButton";
 import {
@@ -19,6 +20,7 @@ import {
 import { FONT_OPTIONS, resolveBodyFont } from "@/src/fontFamily";
 import type { AppColors } from "@/src/themeColors";
 import { spacing } from "@/src/theme";
+import { celebraFacilePreviewUrl, openCelebraFacilePreview } from "@/src/celebraPreviewLink";
 
 const LYRIC_SWATCHES = ["#000000", "#111111", "#2C2C2C", "#1A237E", "#4A148C", "#1B5E20", "#FFFFFF", "#F4F4F8"];
 const CHORD_SWATCHES = ["#FFB74D", "#FF6B4A", "#E65100", "#BF360C", "#4DD0E1", "#00838F", "#7C4DFF", "#00E676"];
@@ -96,6 +98,11 @@ export default function ImpostazioniScreen() {
   } = useSettings();
 
   const styles = useMemo(() => makeStyles(colors), [colors]);
+  const appVersion = Constants.expoConfig?.version ?? "—";
+  const buildNumber =
+    Platform.OS === "android"
+      ? String(Constants.expoConfig?.android?.versionCode ?? "—")
+      : (Constants.nativeBuildVersion ?? "—");
 
   return (
     <SafeAreaView style={styles.safe} edges={["top"]}>
@@ -320,6 +327,48 @@ export default function ImpostazioniScreen() {
             <Text style={styles.sliderLabel}>{AUTO_SCROLL_DELAY_MAX}s</Text>
           </View>
         </View>
+
+        {Platform.OS === "web" || __DEV__ ? (
+          <View style={styles.section} testID="section-celebra-preview">
+            <Text style={styles.sectionTitle}>Celebra Facile (anteprima web)</Text>
+            <Text style={styles.sectionDesc}>
+              Apre il Messale in una nuova scheda del browser (porta {8083}) per provare layout e navigazione
+              affiancati a Canzoniere.
+            </Text>
+            <Pressable
+              style={styles.celebraPreviewBtn}
+              onPress={() => openCelebraFacilePreview("/anteprima")}
+              testID="btn-celebra-preview"
+            >
+              <Ionicons name="open-outline" size={24} color={colors.primary} />
+              <View style={{ flex: 1 }}>
+                <Text style={styles.celebraPreviewTitle}>Apri hub anteprima</Text>
+                <Text style={styles.celebraPreviewUrl}>{celebraFacilePreviewUrl("/anteprima")}</Text>
+              </View>
+            </Pressable>
+            <Pressable
+              style={[styles.celebraPreviewBtn, { marginTop: spacing.sm }]}
+              onPress={() => openCelebraFacilePreview("/celebra")}
+              testID="btn-celebra-preview-celebra"
+            >
+              <Ionicons name="book-outline" size={24} color={colors.primary} />
+              <View style={{ flex: 1 }}>
+                <Text style={styles.celebraPreviewTitle}>Apri Celebra la Messa</Text>
+                <Text style={styles.celebraPreviewUrl}>{celebraFacilePreviewUrl("/celebra")}</Text>
+              </View>
+            </Pressable>
+          </View>
+        ) : null}
+
+        <View style={styles.section}>
+          <Text style={styles.sectionTitle}>Informazioni</Text>
+          <Text style={styles.sectionDesc}>
+            Canzoniere Facile per canti liturgici con accordi, scalette e ricerca rapida.
+          </Text>
+          <Text style={styles.versionInfo} testID="app-version">
+            Versione {appVersion} (build {buildNumber})
+          </Text>
+        </View>
       </ScrollView>
     </SafeAreaView>
   );
@@ -388,6 +437,19 @@ function makeStyles(colors: AppColors) {
       marginTop: spacing.sm,
     },
     switchLabel: { color: colors.text, fontSize: 16, fontWeight: "700" },
+    celebraPreviewBtn: {
+      flexDirection: "row",
+      alignItems: "center",
+      gap: spacing.md,
+      marginTop: spacing.md,
+      padding: spacing.md,
+      borderRadius: 14,
+      borderWidth: 1,
+      borderColor: colors.border,
+      backgroundColor: colors.bgElevated,
+    },
+    celebraPreviewTitle: { color: colors.text, fontSize: 16, fontWeight: "700" },
+    celebraPreviewUrl: { color: colors.textMuted, fontSize: 12, marginTop: 4, fontFamily: Platform.OS === "web" ? "monospace" : undefined },
     fontFamilyList: { gap: 12, marginTop: spacing.md },
     fontFamilyCard: {
       borderWidth: 1.5,
@@ -409,5 +471,11 @@ function makeStyles(colors: AppColors) {
     fontFamilyLabel: { color: colors.text, fontSize: 17, fontWeight: "800", flex: 1 },
     fontFamilySample: { color: colors.text, fontSize: 16, lineHeight: 22, marginBottom: 4 },
     fontFamilyDesc: { color: colors.textMuted, fontSize: 13, lineHeight: 18 },
+    versionInfo: {
+      color: colors.text,
+      fontSize: 15,
+      marginTop: spacing.md,
+      fontWeight: "700",
+    },
   });
 }

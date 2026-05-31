@@ -1,11 +1,27 @@
 import type { Song } from "./types";
+import {
+  LITURGICAL_MOMENT_THEME_IDS,
+  songMatchesLiturgicalMoment,
+  type LiturgicalMomentThemeId,
+} from "./liturgicalMoments";
+
+export type { LiturgicalMomentThemeId };
+export { LITURGICAL_MOMENT_THEME_IDS, songMatchesLiturgicalMoment };
+
+const LITURGICAL_MOMENT_SET = new Set<string>(LITURGICAL_MOMENT_THEME_IDS);
 
 export type ThemeDef = {
   id: string;
   label: string;
   color: string;
+  /** Breve descrizione sotto il titolo (lista tematiche). */
+  hint?: string;
   matches: (ctx: ThemeContext) => boolean;
 };
+
+export function isLiturgicalMomentTheme(id: string): boolean {
+  return LITURGICAL_MOMENT_SET.has(id);
+}
 
 export type ThemeContext = {
   song: Song;
@@ -44,8 +60,15 @@ function genRosso(meta: string): boolean {
   return /\bgen\s*rosso\b|\bgen\s*r\.|\(gen\s*rosso\b|\bgen\s*r\b(?![a-z])/.test(meta);
 }
 
-/** Tematiche in ordine di visualizzazione. */
+/** Tematiche in ordine di visualizzazione (esclusi i momenti liturgici in cima, gestiti a parte). */
 export const THEME_DEFINITIONS: ThemeDef[] = [
+  {
+    id: "inizio",
+    label: "Inizio",
+    hint: "Ingresso, lode, cammino",
+    color: "#5C6BC0",
+    matches: () => false,
+  },
   {
     id: "kyrie",
     label: "Kyrie",
@@ -133,22 +156,16 @@ export const THEME_DEFINITIONS: ThemeDef[] = [
   {
     id: "offertorio",
     label: "Offertorio",
+    hint: "Pane, vino, offerta",
     color: "#AB47BC",
-    matches: ({ song, title, meta, lyrics, full }) =>
-      song.sectionId === "E" ||
-      hasWord(title, /\boffertorio\b|\bofferta\b/) ||
-      hasWord(meta, /\boffertorio\b/) ||
-      hasWord(lyrics, /\boffertorio\b|\bti offriamo\b|\bportiamo all.altare\b|\bpane e vino\b|\bpane del cielo\b|\bcalici\b|\bcalice\b|\bostia\b/) ||
-      (hasWord(full, /\bpane\b/) && hasWord(full, /\bvino\b/) && hasWord(full, /offri|present|altare|eucarist/)),
+    matches: () => false,
   },
   {
     id: "comunione",
     label: "Comunione",
+    hint: "Corpo di Cristo, ostia",
     color: "#26A69A",
-    matches: ({ title, lyrics, full }) =>
-      hasWord(title, /\bcomunione\b/) ||
-      hasWord(lyrics, /\bcomunione\b|\bcorpo di cristo\b|\bsangue di cristo\b|\briceviamo\b|\bpane di vita\b|\bostia\b|\bcorp[oa] del signore\b/) ||
-      hasWord(full, /\bcomunione\b|\bcomunichiamo\b/),
+    matches: () => false,
   },
   {
     id: "adorazione",
@@ -208,10 +225,25 @@ export const THEME_DEFINITIONS: ThemeDef[] = [
       hasWord(title, /\bbattesim/) ||
       hasWord(lyrics, /\bbattesim|\bacqua che scende\b|\brinnovati nell.acqua\b|\bbattizzat/),
   },
+  {
+    id: "fine",
+    label: "Fine",
+    hint: "Pace, mandato, uscita",
+    color: "#78909C",
+    matches: () => false,
+  },
 ];
 
 const themeById = new Map(THEME_DEFINITIONS.map((t) => [t.id, t]));
 const themeByLabel = new Map(THEME_DEFINITIONS.map((t) => [t.label.toLowerCase(), t]));
+
+export function getLiturgicalMomentThemes(): ThemeDef[] {
+  return LITURGICAL_MOMENT_THEME_IDS.map((id) => themeById.get(id)).filter(Boolean) as ThemeDef[];
+}
+
+export function getOtherThemes(): ThemeDef[] {
+  return THEME_DEFINITIONS.filter((t) => !LITURGICAL_MOMENT_SET.has(t.id));
+}
 
 export function resolveTheme(query: string): ThemeDef | undefined {
   const q = query.trim().toLowerCase();
@@ -226,6 +258,9 @@ export function classifySongThemes(song: Song): ThemeDef[] {
 export function songMatchesTheme(song: Song, query: string): boolean {
   const def = resolveTheme(query);
   if (!def) return false;
+  if (isLiturgicalMomentTheme(def.id)) {
+    return songMatchesLiturgicalMoment(song, def.id);
+  }
   return def.matches(buildThemeContext(song));
 }
 

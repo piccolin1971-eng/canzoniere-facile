@@ -20,6 +20,7 @@ import { useSettings } from "@/src/SettingsContext";
 import type { AppColors } from "@/src/themeColors";
 import { spacing } from "@/src/theme";
 import type { Song } from "@/src/types";
+import { getLiturgicalMomentThemes } from "@/src/themeRules";
 
 export default function ScalettaDetailScreen() {
   const params = useLocalSearchParams<{ id: string | string[] }>();
@@ -112,6 +113,34 @@ export default function ScalettaDetailScreen() {
           <Ionicons name="star" size={20} color="#FFC107" />
           <Text style={styles.addFromFavText}>Aggiungi dai preferiti</Text>
         </Pressable>
+
+        <Text style={styles.momentSectionLabel}>Aggiungi per momento</Text>
+        <View style={styles.momentRow}>
+          {getLiturgicalMomentThemes().map((theme) => (
+            <Pressable
+              key={theme.id}
+              style={styles.momentBtn}
+              onPress={() => router.push(`/tema/${theme.id}?setlistId=${setlist?.id ?? ""}`)}
+            >
+              <View style={[styles.momentDot, { backgroundColor: theme.color + "33" }]}>
+                <Ionicons
+                  name={
+                    theme.id === "inizio"
+                      ? "play-circle-outline"
+                      : theme.id === "offertorio"
+                        ? "gift-outline"
+                        : theme.id === "comunione"
+                          ? "heart-outline"
+                          : "flag-outline"
+                  }
+                  size={18}
+                  color={theme.color}
+                />
+              </View>
+              <Text style={styles.momentBtnText}>{theme.label}</Text>
+            </Pressable>
+          ))}
+        </View>
 
         {songs.length > 0 && (
           <Text style={styles.reorderHint}>
@@ -278,6 +307,40 @@ function makeStyles(colors: AppColors) {
       borderColor: colors.border,
     },
     addFromFavText: { color: colors.text, fontWeight: "700" },
+    momentSectionLabel: {
+      color: colors.textMuted,
+      fontSize: 13,
+      fontWeight: "700",
+      marginBottom: spacing.sm,
+      marginTop: spacing.xs,
+    },
+    momentRow: {
+      flexDirection: "row",
+      flexWrap: "wrap",
+      gap: spacing.sm,
+      marginBottom: spacing.md,
+    },
+    momentBtn: {
+      flexDirection: "row",
+      alignItems: "center",
+      gap: 8,
+      backgroundColor: colors.bgCard,
+      borderRadius: 10,
+      paddingVertical: spacing.sm,
+      paddingHorizontal: spacing.md,
+      borderWidth: 1,
+      borderColor: colors.border,
+      minWidth: "47%",
+      flexGrow: 1,
+    },
+    momentDot: {
+      width: 32,
+      height: 32,
+      borderRadius: 8,
+      alignItems: "center",
+      justifyContent: "center",
+    },
+    momentBtnText: { color: colors.text, fontWeight: "700", fontSize: 14 },
     reorderHint: {
       color: colors.textMuted,
       fontSize: 13,

@@ -77,8 +77,9 @@ export default function CantoScreen() {
     autoScrollPxPerSec,
   } = useSettings();
   const { getResolvedSong, isEdited, resetEdit } = useSongEdits();
-  const { getSavedTranspose, saveTranspose, resetTranspose, purgeSong } = useLibrary();
-  const { getAlphabeticalNeighbors, deleteSong } = useSongCatalog();
+  const { getSavedTranspose, saveTranspose, resetTranspose, purgeSong, getActiveSetlist } =
+    useLibrary();
+  const { getAlphabeticalNeighbors, deleteSong, getBaseSong } = useSongCatalog();
   const styles = useMemo(() => makeStyles(colors), [colors]);
   const song = getResolvedSong(id ?? "");
   const savedTranspose = song ? getSavedTranspose(song.id) : 0;
@@ -91,10 +92,24 @@ export default function CantoScreen() {
   const containerHeightRef = useRef(0);
   const autoScrollTimerRef = useRef<ReturnType<typeof setInterval> | null>(null);
   const userScrolledRef = useRef(false);
-  const { prev, next } = useMemo(
-    () => getAlphabeticalNeighbors(id ?? ""),
-    [getAlphabeticalNeighbors, id],
-  );
+  const { prev, next } = useMemo(() => {
+    const songId = id ?? "";
+    const activeSetlist = getActiveSetlist();
+    if (activeSetlist && songId) {
+      const idx = activeSetlist.songIds.indexOf(songId);
+      if (idx >= 0) {
+        const resolve = (sid: string) => getResolvedSong(sid) ?? getBaseSong(sid);
+        const prevId = idx > 0 ? activeSetlist.songIds[idx - 1] : null;
+        const nextId =
+          idx < activeSetlist.songIds.length - 1 ? activeSetlist.songIds[idx + 1] : null;
+        return {
+          prev: prevId ? resolve(prevId) ?? null : null,
+          next: nextId ? resolve(nextId) ?? null : null,
+        };
+      }
+    }
+    return getAlphabeticalNeighbors(songId);
+  }, [getActiveSetlist, getAlphabeticalNeighbors, getBaseSong, getResolvedSong, id]);
   const recentMarked = useRef<string | null>(null);
 
   useEffect(() => {

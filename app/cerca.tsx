@@ -1,6 +1,7 @@
 import { useRouter } from "expo-router";
 import { useMemo, useState } from "react";
 import { FlatList, StyleSheet, Text, TextInput, View } from "react-native";
+import { ActiveSetlistBanner } from "@/components/ActiveSetlistBanner";
 import { SongCard } from "@/components/SongCard";
 import { useSongCatalog } from "@/src/SongCatalogContext";
 import { useSettings } from "@/src/SettingsContext";
@@ -30,6 +31,7 @@ export default function CercaScreen() {
         data={results}
         keyExtractor={(item) => item.id}
         contentContainerStyle={styles.list}
+        ListHeaderComponent={<ActiveSetlistBanner />}
         keyboardShouldPersistTaps="handled"
         ListEmptyComponent={
           <Text style={{ color: colors.textMuted, textAlign: "center", marginTop: 24 }}>

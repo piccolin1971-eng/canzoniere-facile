@@ -14,6 +14,8 @@ type Props = {
   onPress: () => void;
   showMarkers?: boolean;
   showSetlistAction?: boolean;
+  /** When set, shows checkmark (true) or add icon (false) instead of chevron. */
+  inSetlist?: boolean;
 };
 
 export function SongCard({
@@ -21,6 +23,7 @@ export function SongCard({
   onPress,
   showMarkers = true,
   showSetlistAction = true,
+  inSetlist,
 }: Props) {
   const { colors } = useSettings();
   const styles = useMemo(() => makeStyles(colors), [colors]);
@@ -52,7 +55,15 @@ export function SongCard({
         ) : null}
         <Text style={styles.section}>{section?.name ?? song.sectionId}</Text>
       </View>
-      <Ionicons name="chevron-forward" size={22} color={colors.textMuted} />
+      {inSetlist !== undefined ? (
+        <Ionicons
+          name={inSetlist ? "checkmark-circle" : "add-circle-outline"}
+          size={26}
+          color={inSetlist ? colors.primary : colors.textMuted}
+        />
+      ) : (
+        <Ionicons name="chevron-forward" size={22} color={colors.textMuted} />
+      )}
     </Pressable>
   );
 }
