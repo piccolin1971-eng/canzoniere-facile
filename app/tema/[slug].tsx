@@ -26,7 +26,7 @@ export default function TemaScreen() {
   const def = resolveTheme(decodeURIComponent(slug ?? ""));
   const themeKey = def?.id ?? decodeURIComponent(slug ?? "");
   const title = def?.label ?? themeKey;
-  const songs = getSongsByTheme(themeKey);
+  const songs = useMemo(() => getSongsByTheme(themeKey), [getSongsByTheme, themeKey]);
   const pickerMode = Boolean(setlistIdParam);
   const setlist = pickerMode ? setlists.find((sl) => sl.id === setlistIdParam) : undefined;
   const setlistSongIds = useMemo(() => new Set(setlist?.songIds ?? []), [setlist?.songIds]);
@@ -56,6 +56,10 @@ export default function TemaScreen() {
       data={songs}
       keyExtractor={(item) => item.id}
       contentContainerStyle={styles.list}
+      initialNumToRender={14}
+      maxToRenderPerBatch={20}
+      windowSize={8}
+      removeClippedSubviews
       ListHeaderComponent={
         pickerMode ? (
           <View style={styles.pickerHint}>

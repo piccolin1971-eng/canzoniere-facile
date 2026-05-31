@@ -1,7 +1,7 @@
 import { Ionicons } from "@expo/vector-icons";
 import { useRouter } from "expo-router";
 import { useMemo } from "react";
-import { ScrollView, StyleSheet, Text, View } from "react-native";
+import { ActivityIndicator, ScrollView, StyleSheet, Text, View } from "react-native";
 import { HomeTile } from "@/components/HomeTile";
 import { useSongCatalog } from "@/src/SongCatalogContext";
 import { useSettings } from "@/src/SettingsContext";
@@ -12,6 +12,9 @@ import {
 } from "@/src/themeRules";
 import type { AppColors } from "@/src/themeColors";
 import { spacing } from "@/src/theme";
+
+const LITURGICAL_THEMES = getLiturgicalMomentThemes();
+const OTHER_THEMES = getOtherThemes();
 
 const THEME_ICONS: Record<string, keyof typeof Ionicons.glyphMap> = {
   inizio: "play-circle-outline",
@@ -49,23 +52,28 @@ function themeSubtitle(theme: ThemeDef, count: number): string {
 export default function TemiScreen() {
   const router = useRouter();
   const { colors } = useSettings();
-  const { getSongsByTheme } = useSongCatalog();
+  const { themeCounts, loaded } = useSongCatalog();
   const styles = useMemo(() => makeStyles(colors), [colors]);
-
-  const liturgical = getLiturgicalMomentThemes();
-  const other = getOtherThemes();
 
   const openTheme = (theme: ThemeDef) => {
     router.push(`/tema/${encodeURIComponent(theme.id)}`);
   };
+
+  if (!loaded) {
+    return (
+      <View style={styles.loading}>
+        <ActivityIndicator size="large" color={colors.primary} />
+      </View>
+    );
+  }
 
   return (
     <ScrollView contentContainerStyle={styles.scroll}>
       <View style={styles.liturgicalBox}>
         <Text style={styles.liturgicalLabel}>Momenti della messa</Text>
         <View style={styles.grid}>
-          {liturgical.map((theme) => {
-            const count = getSongsByTheme(theme.id).length;
+          {LITURGICAL_THEMES.map((theme) => {
+            const count = themeCounts[theme.id] ?? 0;
             return (
               <HomeTile
                 key={theme.id}
@@ -82,8 +90,8 @@ export default function TemiScreen() {
 
       <Text style={styles.sectionTitle}>Altre tematiche</Text>
       <View style={styles.grid}>
-        {other.map((theme) => {
-          const count = getSongsByTheme(theme.id).length;
+        {OTHER_THEMES.map((theme) => {
+          const count = themeCounts[theme.id] ?? 0;
           return (
             <HomeTile
               key={theme.id}
@@ -102,6 +110,12 @@ export default function TemiScreen() {
 
 function makeStyles(colors: AppColors) {
   return StyleSheet.create({
+    loading: {
+      flex: 1,
+      alignItems: "center",
+      justifyContent: "center",
+      padding: spacing.xl,
+    },
     scroll: {
       padding: spacing.md,
       paddingBottom: spacing.xl,

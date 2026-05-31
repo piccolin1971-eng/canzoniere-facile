@@ -1,5 +1,6 @@
 import { Song, SongLine } from "../types";
-import { getThemeLabels, songMatchesTheme } from "../themeRules";
+import { getThemeLabels } from "../themeRules";
+import { buildThemeIndex } from "../themeIndex";
 import { IMPORTED_SONGS } from "./imported";
 
 const c = (text: string): SongLine => ({ type: "chords", text });
@@ -429,8 +430,17 @@ export function getThemes(): string[] {
   return getThemeLabels();
 }
 
+let builtinThemeIndex: ReturnType<typeof buildThemeIndex> | null = null;
+
+function getBuiltinThemeIndex() {
+  if (!builtinThemeIndex) {
+    builtinThemeIndex = buildThemeIndex(SONGS);
+  }
+  return builtinThemeIndex;
+}
+
 export function getSongsByTheme(theme: string): Song[] {
-  return SONGS.filter((s) => songMatchesTheme(s, theme));
+  return getBuiltinThemeIndex().getSongsByTheme(theme);
 }
 
 export function songsBySection(sectionId: string): Song[] {

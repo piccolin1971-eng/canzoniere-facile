@@ -13,7 +13,7 @@ import {
   getSong as getBuiltinSong,
   SONGS,
 } from "./songs";
-import { songMatchesTheme } from "./themeRules";
+import { buildThemeIndex, type ThemeIndex } from "./themeIndex";
 import { Song } from "./types";
 
 const STORAGE_KEY = "canzoniere_user_songs";
@@ -56,6 +56,9 @@ type SongCatalogState = {
   songsAlphabetical: () => Song[];
   songsBySection: (sectionId: string) => Song[];
   getSongsByTheme: (theme: string) => Song[];
+  getThemeCount: (theme: string) => number;
+  /** Conteggi pre-calcolati per id tematica (lista Tematiche). */
+  themeCounts: Readonly<Record<string, number>>;
   getThemes: () => string[];
   isCustomSong: (id: string) => boolean;
   isHiddenSong: (id: string) => boolean;
@@ -192,9 +195,16 @@ export function SongCatalogProvider({ children }: { children: ReactNode }) {
     [songsBySectionMap],
   );
 
+  const themeIndex = useMemo((): ThemeIndex => buildThemeIndex(allSongs), [allSongs]);
+
   const getSongsByTheme = useCallback(
-    (theme: string) => allSongs.filter((s) => songMatchesTheme(s, theme)),
-    [allSongs],
+    (theme: string) => themeIndex.getSongsByTheme(theme),
+    [themeIndex],
+  );
+
+  const getThemeCount = useCallback(
+    (theme: string) => themeIndex.getThemeCount(theme),
+    [themeIndex],
   );
 
   const getThemes = useCallback(() => getBuiltinThemes(), []);
@@ -269,6 +279,8 @@ export function SongCatalogProvider({ children }: { children: ReactNode }) {
       songsAlphabetical,
       songsBySection,
       getSongsByTheme,
+      getThemeCount,
+      themeCounts: themeIndex.themeCounts,
       getThemes,
       isCustomSong,
       isHiddenSong,
@@ -288,6 +300,8 @@ export function SongCatalogProvider({ children }: { children: ReactNode }) {
       songsAlphabetical,
       songsBySection,
       getSongsByTheme,
+      getThemeCount,
+      themeIndex,
       isCustomSong,
       isHiddenSong,
       addUserSong,
