@@ -1,7 +1,8 @@
 import "react-native-gesture-handler";
-import { ActivityIndicator, View } from "react-native";
+import { useEffect } from "react";
 import { GestureHandlerRootView } from "react-native-gesture-handler";
 import { useFonts } from "expo-font";
+import * as SplashScreen from "expo-splash-screen";
 import {
   AtkinsonHyperlegible_400Regular,
   AtkinsonHyperlegible_700Bold,
@@ -21,8 +22,10 @@ import { SongEditsProvider } from "@/src/SongEditsContext";
 import { LibraryProvider } from "@/src/LibraryContext";
 import { ThemeStack } from "@/components/ThemeStack";
 
+SplashScreen.preventAutoHideAsync().catch(() => {});
+
 export default function RootLayout() {
-  const [loaded] = useFonts({
+  useFonts({
     AtkinsonHyperlegible_400Regular,
     AtkinsonHyperlegible_700Bold,
     Lora_400Regular,
@@ -33,13 +36,9 @@ export default function RootLayout() {
     SourGummy_700Bold,
   });
 
-  if (!loaded) {
-    return (
-      <View style={{ flex: 1, backgroundColor: "#121212", alignItems: "center", justifyContent: "center" }}>
-        <ActivityIndicator size="large" color="#7CB342" />
-      </View>
-    );
-  }
+  useEffect(() => {
+    void SplashScreen.hideAsync();
+  }, []);
 
   return (
     <GestureHandlerRootView style={{ flex: 1 }}>

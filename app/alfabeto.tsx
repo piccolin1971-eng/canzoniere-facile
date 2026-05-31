@@ -1,6 +1,6 @@
 import { useRouter } from "expo-router";
 import { useMemo } from "react";
-import { FlatList, StyleSheet } from "react-native";
+import { ActivityIndicator, FlatList, StyleSheet } from "react-native";
 import { SongCard } from "@/components/SongCard";
 import { useSongCatalog } from "@/src/SongCatalogContext";
 import { useSettings } from "@/src/SettingsContext";
@@ -10,9 +10,19 @@ import { spacing } from "@/src/theme";
 export default function AlfabetoScreen() {
   const router = useRouter();
   const { colors } = useSettings();
-  const { songsAlphabeticalList } = useSongCatalog();
+  const { songsAlphabeticalList, catalogIndexesReady } = useSongCatalog();
   const songs = songsAlphabeticalList;
   const styles = useMemo(() => makeStyles(colors), [colors]);
+
+  if (!catalogIndexesReady) {
+    return (
+      <ActivityIndicator
+        size="large"
+        color={colors.primary}
+        style={{ flex: 1, backgroundColor: colors.bg }}
+      />
+    );
+  }
 
   return (
     <FlatList

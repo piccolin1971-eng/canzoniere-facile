@@ -8,12 +8,19 @@ import React, {
   useMemo,
   useState,
 } from "react";
+import { InteractionManager } from "react-native";
 import {
   getThemes as getBuiltinThemes,
   getSong as getBuiltinSong,
   SONGS,
 } from "./songs";
-import { buildThemeIndex, type ThemeIndex } from "./themeIndex";
+import {
+  buildCatalogIndexes,
+  EMPTY_INDEX_MAP,
+  EMPTY_SECTION_MAP,
+  EMPTY_THEME_INDEX,
+  type CatalogIndexes,
+} from "./catalogIndexes";
 import { Song } from "./types";
 
 const STORAGE_KEY = "canzoniere_user_songs";
@@ -41,6 +48,8 @@ function nextCustomCode(existing: Song[]): string {
 
 type SongCatalogState = {
   loaded: boolean;
+  /** Indici pesanti (A–Z, sezioni, tematiche) pronti dopo il primo frame. */
+  catalogIndexesReady: boolean;
   userSongs: Song[];
   totalCount: number;
   /** Elenco A–Z in cache (stessa istanza finché il catalogo non cambia). */
@@ -74,6 +83,7 @@ export function SongCatalogProvider({ children }: { children: ReactNode }) {
   const [userSongs, setUserSongs] = useState<Song[]>([]);
   const [hiddenSongIds, setHiddenSongIds] = useState<string[]>([]);
   const [loaded, setLoaded] = useState(false);
+  const [indexes, setIndexes] = useState<CatalogIndexes | null>(null);
 
   useEffect(() => {
     (async () => {
@@ -122,6 +132,26 @@ export function SongCatalogProvider({ children }: { children: ReactNode }) {
     [userSongs, visibleBuiltinSongs],
   );
 
+  useEffect(() => {
+    let cancelled = false;
+    const task = InteractionManager.runAfterInteractions(() => {
+      setTimeout(() => {
+        if (cancelled) return;
+        setIndexes(buildCatalogIndexes(allSongs));
+      }, 0);
+    });
+    return () => {
+      cancelled = true;
+      task.cancel();
+    };
+  }, [allSongs]);
+
+  const catalogIndexesReady = indexes !== null;
+  const songsAlphabeticalList = indexes?.songsAlphabeticalList ?? allSongs;
+  const alphabeticalIndexById = indexes?.alphabeticalIndexById ?? EMPTY_INDEX_MAP;
+  const songsBySectionMap = indexes?.songsBySectionMap ?? EMPTY_SECTION_MAP;
+  const themeIndex = indexes?.themeIndex ?? EMPTY_THEME_INDEX;
+
   const getBaseSong = useCallback(
     (id: string) => {
       if (hiddenSet.has(id)) return undefined;
@@ -145,17 +175,6 @@ export function SongCatalogProvider({ children }: { children: ReactNode }) {
     [allSongs],
   );
 
-  const songsAlphabeticalList = useMemo(
-    () => [...allSongs].sort((a, b) => a.title.localeCompare(b.title, "it")),
-    [allSongs],
-  );
-
-  const alphabeticalIndexById = useMemo(() => {
-    const map = new Map<string, number>();
-    songsAlphabeticalList.forEach((s, i) => map.set(s.id, i));
-    return map;
-  }, [songsAlphabeticalList]);
-
   const songsAlphabetical = useCallback(
     () => songsAlphabeticalList,
     [songsAlphabeticalList],
@@ -176,26 +195,10 @@ export function SongCatalogProvider({ children }: { children: ReactNode }) {
     [alphabeticalIndexById, songsAlphabeticalList],
   );
 
-  const songsBySectionMap = useMemo(() => {
-    const map = new Map<string, Song[]>();
-    for (const s of allSongs) {
-      const list = map.get(s.sectionId);
-      if (list) list.push(s);
-      else map.set(s.sectionId, [s]);
-    }
-    for (const [key, list] of map) {
-      list.sort((a, b) => a.code.localeCompare(b.code, undefined, { numeric: true }));
-      map.set(key, list);
-    }
-    return map;
-  }, [allSongs]);
-
   const songsBySection = useCallback(
     (sectionId: string) => songsBySectionMap.get(sectionId) ?? [],
     [songsBySectionMap],
   );
-
-  const themeIndex = useMemo((): ThemeIndex => buildThemeIndex(allSongs), [allSongs]);
 
   const getSongsByTheme = useCallback(
     (theme: string) => themeIndex.getSongsByTheme(theme),
@@ -270,6 +273,7 @@ export function SongCatalogProvider({ children }: { children: ReactNode }) {
   const value = useMemo(
     (): SongCatalogState => ({
       loaded,
+      catalogIndexesReady,
       userSongs,
       totalCount: allSongs.length,
       songsAlphabeticalList,
@@ -291,6 +295,7 @@ export function SongCatalogProvider({ children }: { children: ReactNode }) {
     }),
     [
       loaded,
+      catalogIndexesReady,
       userSongs,
       allSongs.length,
       songsAlphabeticalList,

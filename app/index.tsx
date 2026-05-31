@@ -16,9 +16,12 @@ export default function HomeScreen() {
   const router = useRouter();
   const { recentIds, colors } = useSettings();
   const { getResolvedSong } = useSongEdits();
-  const { totalCount, songsAlphabeticalList } = useSongCatalog();
+  const { totalCount, songsAlphabeticalList, catalogIndexesReady } = useSongCatalog();
   const recentSongs = recentIds.map((id) => getResolvedSong(id)).filter(Boolean);
-  const featuredSongs = useMemo(() => songsAlphabeticalList.slice(0, 4), [songsAlphabeticalList]);
+  const featuredSongs = useMemo(
+    () => (catalogIndexesReady ? songsAlphabeticalList.slice(0, 4) : []),
+    [catalogIndexesReady, songsAlphabeticalList],
+  );
   const styles = useMemo(() => makeStyles(colors), [colors]);
 
   return (

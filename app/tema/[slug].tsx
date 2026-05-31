@@ -1,6 +1,6 @@
 import { useLocalSearchParams, useNavigation, useRouter } from "expo-router";
 import { useCallback, useLayoutEffect, useMemo } from "react";
-import { FlatList, StyleSheet, Text, View } from "react-native";
+import { ActivityIndicator, FlatList, StyleSheet, Text, View } from "react-native";
 
 import { SongCard } from "@/components/SongCard";
 import { useLibrary } from "@/src/LibraryContext";
@@ -20,17 +20,19 @@ export default function TemaScreen() {
   const router = useRouter();
   const navigation = useNavigation();
   const { colors } = useSettings();
-  const { getSongsByTheme } = useSongCatalog();
+  const { getSongsByTheme, catalogIndexesReady } = useSongCatalog();
   const { setlists, addToSetlist } = useLibrary();
 
   const def = resolveTheme(decodeURIComponent(slug ?? ""));
   const themeKey = def?.id ?? decodeURIComponent(slug ?? "");
   const title = def?.label ?? themeKey;
-  const songs = useMemo(() => getSongsByTheme(themeKey), [getSongsByTheme, themeKey]);
+  const songs = useMemo(
+    () => (catalogIndexesReady ? getSongsByTheme(themeKey) : []),
+    [catalogIndexesReady, getSongsByTheme, themeKey],
+  );
   const pickerMode = Boolean(setlistIdParam);
   const setlist = pickerMode ? setlists.find((sl) => sl.id === setlistIdParam) : undefined;
   const setlistSongIds = useMemo(() => new Set(setlist?.songIds ?? []), [setlist?.songIds]);
-
   const styles = useMemo(() => makeStyles(colors), [colors]);
 
   useLayoutEffect(() => {
@@ -50,6 +52,14 @@ export default function TemaScreen() {
     },
     [pickerMode, setlistIdParam, addToSetlist, router],
   );
+
+  if (!catalogIndexesReady) {
+    return (
+      <View style={styles.loading}>
+        <ActivityIndicator size="large" color={colors.primary} />
+      </View>
+    );
+  }
 
   return (
     <FlatList
@@ -84,6 +94,12 @@ export default function TemaScreen() {
 
 function makeStyles(colors: AppColors) {
   return StyleSheet.create({
+    loading: {
+      flex: 1,
+      alignItems: "center",
+      justifyContent: "center",
+      backgroundColor: colors.bg,
+    },
     list: { padding: spacing.md, backgroundColor: colors.bg, flexGrow: 1 },
     pickerHint: {
       backgroundColor: colors.primary + "18",

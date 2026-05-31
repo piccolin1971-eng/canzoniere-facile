@@ -52,14 +52,14 @@ function themeSubtitle(theme: ThemeDef, count: number): string {
 export default function TemiScreen() {
   const router = useRouter();
   const { colors } = useSettings();
-  const { themeCounts, loaded } = useSongCatalog();
+  const { themeCounts, loaded, catalogIndexesReady } = useSongCatalog();
   const styles = useMemo(() => makeStyles(colors), [colors]);
 
   const openTheme = (theme: ThemeDef) => {
     router.push(`/tema/${encodeURIComponent(theme.id)}`);
   };
 
-  if (!loaded) {
+  if (!loaded || !catalogIndexesReady) {
     return (
       <View style={styles.loading}>
         <ActivityIndicator size="large" color={colors.primary} />
