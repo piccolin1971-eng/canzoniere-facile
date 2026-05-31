@@ -17,6 +17,7 @@ import {
   type AppColors,
   type ThemeMode,
 } from "./themeColors";
+import { ensureFontFamilyLoaded } from "./fontLoader";
 import { FontFamilyId, getFontFamilyString } from "./fontFamily";
 
 interface SettingsState {
@@ -216,8 +217,10 @@ export function SettingsProvider({ children }: { children: ReactNode }) {
 
   const setFontFamilyId = useCallback(
     (id: FontFamilyId) => {
-      setFontFamilyIdState(id);
-      persist({ fontFamilyId: id });
+      void ensureFontFamilyLoaded(id).finally(() => {
+        setFontFamilyIdState(id);
+        persist({ fontFamilyId: id });
+      });
     },
     [persist],
   );

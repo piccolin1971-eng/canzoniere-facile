@@ -8,7 +8,6 @@ import React, {
   useMemo,
   useState,
 } from "react";
-import { InteractionManager } from "react-native";
 import {
   getThemes as getBuiltinThemes,
   getSong as getBuiltinSong,
@@ -48,7 +47,7 @@ function nextCustomCode(existing: Song[]): string {
 
 type SongCatalogState = {
   loaded: boolean;
-  /** Indici pesanti (A–Z, sezioni, tematiche) pronti dopo il primo frame. */
+  /** Indici pesanti (A–Z, sezioni, tematiche) pronti dopo la costruzione iniziale. */
   catalogIndexesReady: boolean;
   userSongs: Song[];
   totalCount: number;
@@ -133,17 +132,7 @@ export function SongCatalogProvider({ children }: { children: ReactNode }) {
   );
 
   useEffect(() => {
-    let cancelled = false;
-    const task = InteractionManager.runAfterInteractions(() => {
-      setTimeout(() => {
-        if (cancelled) return;
-        setIndexes(buildCatalogIndexes(allSongs));
-      }, 0);
-    });
-    return () => {
-      cancelled = true;
-      task.cancel();
-    };
+    setIndexes(buildCatalogIndexes(allSongs));
   }, [allSongs]);
 
   const catalogIndexesReady = indexes !== null;

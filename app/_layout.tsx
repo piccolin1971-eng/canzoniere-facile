@@ -1,43 +1,27 @@
 import "react-native-gesture-handler";
-import { useEffect } from "react";
+import { useEffect, useState } from "react";
 import { GestureHandlerRootView } from "react-native-gesture-handler";
-import { useFonts } from "expo-font";
 import * as SplashScreen from "expo-splash-screen";
-import {
-  AtkinsonHyperlegible_400Regular,
-  AtkinsonHyperlegible_700Bold,
-} from "@expo-google-fonts/atkinson-hyperlegible";
-import { Lora_400Regular, Lora_700Bold } from "@expo-google-fonts/lora";
-import {
-  PlaypenSans_400Regular,
-  PlaypenSans_700Bold,
-} from "@expo-google-fonts/playpen-sans";
-import {
-  SourGummy_400Regular,
-  SourGummy_700Bold,
-} from "@expo-google-fonts/sour-gummy";
+import { AppReadyGate } from "@/components/AppReadyGate";
+import { ThemeStack } from "@/components/ThemeStack";
+import { LibraryProvider } from "@/src/LibraryContext";
+import { loadIconFonts } from "@/src/fontLoader";
 import { SettingsProvider } from "@/src/SettingsContext";
 import { SongCatalogProvider } from "@/src/SongCatalogContext";
 import { SongEditsProvider } from "@/src/SongEditsContext";
-import { LibraryProvider } from "@/src/LibraryContext";
-import { ThemeStack } from "@/components/ThemeStack";
 
 SplashScreen.preventAutoHideAsync().catch(() => {});
 
 export default function RootLayout() {
-  useFonts({
-    AtkinsonHyperlegible_400Regular,
-    AtkinsonHyperlegible_700Bold,
-    Lora_400Regular,
-    Lora_700Bold,
-    PlaypenSans_400Regular,
-    PlaypenSans_700Bold,
-    SourGummy_400Regular,
-    SourGummy_700Bold,
-  });
+  const [iconsReady, setIconsReady] = useState(false);
 
   useEffect(() => {
-    void SplashScreen.hideAsync();
+    void loadIconFonts()
+      .then(() => setIconsReady(true))
+      .catch((e) => {
+        console.warn("Font icone non caricati:", e);
+        setIconsReady(true);
+      });
   }, []);
 
   return (
@@ -46,7 +30,9 @@ export default function RootLayout() {
         <SongCatalogProvider>
           <SongEditsProvider>
             <LibraryProvider>
-              <ThemeStack />
+              <AppReadyGate iconsReady={iconsReady}>
+                <ThemeStack />
+              </AppReadyGate>
             </LibraryProvider>
           </SongEditsProvider>
         </SongCatalogProvider>
