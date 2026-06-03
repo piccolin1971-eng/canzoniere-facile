@@ -6,6 +6,7 @@ import { useSettings } from "@/src/SettingsContext";
 import type { AppColors } from "@/src/themeColors";
 import { spacing } from "@/src/theme";
 import type { Song } from "@/src/types";
+import { getSongListDetail } from "@/src/songDisplay";
 import { fixItalianApostropheAccents } from "@/src/textNormalize";
 import { SongMarkers } from "./SongMarkers";
 
@@ -28,6 +29,7 @@ export function SongCard({
   const { colors } = useSettings();
   const styles = useMemo(() => makeStyles(colors), [colors]);
   const section = getSection(song.sectionId);
+  const { variant, meta } = useMemo(() => getSongListDetail(song), [song]);
 
   return (
     <Pressable
@@ -48,12 +50,12 @@ export function SongCard({
             <SongMarkers songId={song.id} size={20} showSetlistAction={showSetlistAction} />
           )}
         </View>
-        {song.subtitle ? (
-          <Text style={styles.subtitle} numberOfLines={1}>
-            {fixItalianApostropheAccents(song.subtitle)}
+        {variant ? (
+          <Text style={styles.variant} numberOfLines={2}>
+            {variant}
           </Text>
         ) : null}
-        <Text style={styles.section}>{section?.name ?? song.sectionId}</Text>
+        <Text style={styles.meta}>{meta}</Text>
       </View>
       {inSetlist !== undefined ? (
         <Ionicons
@@ -98,7 +100,13 @@ function makeStyles(colors: AppColors) {
       gap: 8,
     },
     title: { color: colors.text, fontSize: 18, fontWeight: "700", flex: 1 },
-    subtitle: { color: colors.textMuted, fontSize: 13, marginTop: 2 },
-    section: { color: colors.textMuted, fontSize: 12, marginTop: 6 },
+    variant: {
+      color: colors.chord,
+      fontSize: 14,
+      fontWeight: "700",
+      marginTop: 4,
+      lineHeight: 19,
+    },
+    meta: { color: colors.textMuted, fontSize: 12, marginTop: 4, fontWeight: "600" },
   });
 }

@@ -1,450 +1,175 @@
 {
-  "generatedAt": "2026-05-30T16:40:13.406Z",
-  "totalSongs": 888,
-  "groupsToClean": 20,
-  "songsToHide": 22,
+  "generatedAt": "2026-06-03T15:21:22.938Z",
+  "totalSongs": 229,
+  "liturgicalGroupsSkipped": 4,
+  "groupsToClean": 7,
+  "songsToHide": 9,
   "groups": [
     {
-      "reason": "duplicate_review",
+      "reason": "same_title",
       "keep": {
-        "id": "scusa-signore-biagioli-in-re",
-        "code": "SP086",
-        "title": "Scusa Signore",
-        "subtitle": "biagioli (in Re)",
-        "lines": 35
+        "id": "longarone-ogni-mia-parola",
+        "code": "LG004",
+        "title": "OGNI MIA PAROLA",
+        "lines": 73
       },
       "remove": [
         {
-          "id": "a7",
-          "code": "A7",
-          "title": "Scusa Signore",
-          "subtitle": "biagioli (in Re)",
-          "lines": 13
+          "id": "loreto-ogni-mia-parola",
+          "code": "LR044",
+          "title": "OGNI MIA PAROLA",
+          "lines": 17
         }
       ],
-      "preview": "Scusa Signore",
+      "preview": "ogni mia parola",
       "skippedLiturgical": false
     },
     {
-      "reason": "duplicate_review",
+      "reason": "same_title",
       "keep": {
-        "id": "frate-jacopa-2007-abba-padre",
-        "code": "FJ030",
-        "title": "ABBA' PADRE",
-        "subtitle": "S. Martinez",
-        "lines": 51
-      },
-      "remove": [
-        {
-          "id": "abba-padre",
-          "code": "LA1",
-          "title": "ABBA’ PADRE",
-          "subtitle": "S. Martinez",
-          "lines": 16
-        }
-      ],
-      "preview": "ABBA' PADRE",
-      "skippedLiturgical": false
-    },
-    {
-      "reason": "duplicate_review",
-      "keep": {
-        "id": "frate-jacopa-2007-grande-e-il-signore",
-        "code": "FJ076",
-        "title": "GRANDE E' IL SIGNORE",
-        "lines": 53
-      },
-      "remove": [
-        {
-          "id": "grande-e-il-signore",
-          "code": "LA111",
-          "title": "GRANDE E’ IL SIGNORE",
-          "lines": 22
-        }
-      ],
-      "preview": "GRANDE E' IL SIGNORE",
-      "skippedLiturgical": false
-    },
-    {
-      "reason": "duplicate_review",
-      "keep": {
-        "id": "perche-tu-sei-con-me",
-        "code": "LA199",
-        "title": "PERCHE’ TU SEI CON ME",
-        "lines": 26
-      },
-      "remove": [
-        {
-          "id": "frate-jacopa-2007-perche-tu-sei-con-me",
-          "code": "FJ001",
-          "title": "PERCHE' TU SEI CON ME",
-          "lines": 16
-        }
-      ],
-      "preview": "PERCHE’ TU SEI CON ME",
-      "skippedLiturgical": false
-    },
-    {
-      "reason": "duplicate_review",
-      "keep": {
-        "id": "questa-e-la-mia-fede",
-        "code": "LA225",
-        "title": "QUESTA E’ LA MIA FEDE",
-        "lines": 37
-      },
-      "remove": [
-        {
-          "id": "frate-jacopa-2007-questa-e-la-mia-fede",
-          "code": "FJ006",
-          "title": "QUESTA E' LA MIA FEDE",
-          "lines": 16
-        }
-      ],
-      "preview": "QUESTA E’ LA MIA FEDE",
-      "skippedLiturgical": false
-    },
-    {
-      "reason": "duplicate_review",
-      "keep": {
-        "id": "fa-che-io-creda",
-        "code": "LA291",
-        "title": "FA CHE IO CREDA",
-        "lines": 62
-      },
-      "remove": [
-        {
-          "id": "frate-jacopa-2007-fa-che-io-creda",
-          "code": "FJ067",
-          "title": "FA' CHE IO CREDA",
-          "lines": 44
-        }
-      ],
-      "preview": "FA CHE IO CREDA",
-      "skippedLiturgical": false
-    },
-    {
-      "reason": "duplicate_review",
-      "keep": {
-        "id": "grande-e-la-tua-bonta",
-        "code": "LA299",
-        "title": "GRANDE E’ LA TUA BONTA’",
+        "id": "loreto-padre-nostro-b-tormen",
+        "code": "LR045",
+        "title": "PADRE NOSTRO",
+        "subtitle": "B. Tormen",
         "lines": 18
       },
       "remove": [
         {
-          "id": "frate-jacopa-2007-grande-e-la-tua-bonta",
-          "code": "FJ065",
-          "title": "GRANDE  E' LA TUA BONTA'",
-          "lines": 20
-        }
-      ],
-      "preview": "GRANDE E’ LA TUA BONTA’",
-      "skippedLiturgical": false
-    },
-    {
-      "reason": "duplicate_review",
-      "keep": {
-        "id": "lui-verra-e-ti-salvera",
-        "code": "LA330",
-        "title": "LUI VERRÀ E TI SALVERÀ",
-        "lines": 21
-      },
-      "remove": [
+          "id": "longarone-padre-nostro-di-s-andrea",
+          "code": "LG008",
+          "title": "PADRE NOSTRO",
+          "subtitle": "P. Simon",
+          "lines": 17
+        },
         {
-          "id": "frate-jacopa-2007-lui-verra-e-ti-salvera",
-          "code": "FJ004",
-          "title": "LUI VERRA' E TI SALVERA'",
-          "lines": 9
-        }
-      ],
-      "preview": "LUI VERRÀ E TI SALVERÀ",
-      "skippedLiturgical": false
-    },
-    {
-      "reason": "duplicate_review",
-      "keep": {
-        "id": "abba-misericordia-rns",
-        "code": "SP090",
-        "title": "Abbà misericordia",
-        "subtitle": "rns",
-        "lines": 54
-      },
-      "remove": [
-        {
-          "id": "frate-jacopa-2007-abba-misericordia",
-          "code": "FJ068",
-          "title": "ABBA'  MISERICORDIA",
-          "subtitle": "rns",
-          "lines": 43
-        }
-      ],
-      "preview": "Abbà misericordia",
-      "skippedLiturgical": false
-    },
-    {
-      "reason": "duplicate_review",
-      "keep": {
-        "id": "symbolum-77-pa-sequeri",
-        "code": "SP127",
-        "title": "Symbolum ‘77",
-        "subtitle": "pa. sequeri",
-        "lines": 155
-      },
-      "remove": [
-        {
-          "id": "longarone-symbolum-77",
-          "code": "LG024",
-          "title": "SYMBOLUM '77",
-          "subtitle": "pa. sequeri",
-          "lines": 30
-        }
-      ],
-      "preview": "Symbolum ‘77",
-      "skippedLiturgical": false
-    },
-    {
-      "reason": "duplicate_review",
-      "keep": {
-        "id": "dall-aurora-al-tramonto-in-si",
-        "code": "SP171",
-        "title": "Dall’aurora al tramonto",
-        "subtitle": "in Si-",
-        "lines": 28
-      },
-      "remove": [
-        {
-          "id": "frate-jacopa-2007-dall-aurora-al-tramonto",
-          "code": "FJ022",
-          "title": "DALL'AURORA AL TRAMONTO",
-          "subtitle": "in Si-",
-          "lines": 19
-        }
-      ],
-      "preview": "Dall’aurora al tramonto",
-      "skippedLiturgical": false
-    },
-    {
-      "reason": "duplicate_review",
-      "keep": {
-        "id": "io-saro-con-te-p-cori",
-        "code": "SP183",
-        "title": "Io sarò con te",
-        "subtitle": "p. cori",
-        "lines": 48
-      },
-      "remove": [
-        {
-          "id": "frate-jacopa-2007-io-saro-con-te",
-          "code": "FJ021",
-          "title": "IO SARO' CON TE",
-          "subtitle": "p. cori",
-          "lines": 29
-        }
-      ],
-      "preview": "Io sarò con te",
-      "skippedLiturgical": false
-    },
-    {
-      "reason": "duplicate_review",
-      "keep": {
-        "id": "come-l-aurora-verrai-gen-verde",
-        "code": "SP191",
-        "title": "Come l’aurora verrai",
-        "subtitle": "gen verde",
-        "lines": 452
-      },
-      "remove": [
-        {
-          "id": "frate-jacopa-2007-come-l-aurora-verrai",
-          "code": "FJ026",
-          "title": "COME L'AURORA VERRAI",
-          "subtitle": "gen verde",
-          "lines": 30
-        }
-      ],
-      "preview": "Come l’aurora verrai",
-      "skippedLiturgical": false
-    },
-    {
-      "reason": "duplicate_review",
-      "keep": {
-        "id": "e-risorto-il-signore-in-sol-e-fa",
-        "code": "SP213",
-        "title": "È risorto il Signore",
-        "subtitle": "in Sol e Fa",
-        "lines": 151
-      },
-      "remove": [
-        {
-          "id": "frate-jacopa-2007-e-risorto-il-signore",
-          "code": "FJ063",
-          "title": "E' RISORTO IL SIGNORE",
-          "subtitle": "in Sol e Fa",
+          "id": "seminario-padre-nostro",
+          "code": "SM035",
+          "title": "PADRE NOSTRO",
           "lines": 24
-        },
-        {
-          "id": "non-cercate-tra-i-morti",
-          "code": "323",
-          "title": "Non cercate tra i morti",
-          "lines": 36
         }
       ],
-      "preview": "È risorto il Signore",
+      "preview": "padre nostro",
       "skippedLiturgical": false
     },
     {
-      "reason": "duplicate_review",
+      "reason": "same_title",
       "keep": {
-        "id": "cristo-e-risorto-rns-in-do",
-        "code": "SP214",
-        "title": "Cristo è risorto",
-        "subtitle": "rns (in Do)",
-        "lines": 40
+        "id": "wish-ave-maria-m-balduzzi-c-casucci-verbum-panis",
+        "code": "WL008",
+        "title": "Ave Maria",
+        "subtitle": "m. balduzzi–c. casucci verbum panis",
+        "lines": 188
       },
       "remove": [
         {
-          "id": "frate-jacopa-2007-cristo-e-risorto",
-          "code": "FJ054",
-          "title": "CRISTO E' RISORTO",
-          "subtitle": "rns (in Do)",
+          "id": "longarone-ave-maria",
+          "code": "LG039",
+          "title": "AVE MARIA",
           "lines": 19
+        },
+        {
+          "id": "loreto-ave-maria-verbum-panis",
+          "code": "LR015",
+          "title": "AVE MARIA",
+          "subtitle": "Verbum Panis",
+          "lines": 25
         }
       ],
-      "preview": "Cristo è risorto",
+      "preview": "ave maria",
       "skippedLiturgical": false
     },
     {
-      "reason": "duplicate_review",
+      "reason": "same_title",
       "keep": {
-        "id": "su-ali-d-aquila-m-joncas-in-re7",
-        "code": "SP270",
-        "title": "Su ali d’aquila",
-        "subtitle": "m. joncas)(in Re7+",
-        "lines": 105
+        "id": "wish-verbum-panis-m-balduzzi-c-casucci",
+        "code": "WL003",
+        "title": "Verbum panis",
+        "subtitle": "m. balduzzi-c. casucci",
+        "lines": 161
       },
       "remove": [
         {
-          "id": "longarone-su-ali-d-aquila",
-          "code": "LG023",
-          "title": "SU ALI D'AQUILA",
-          "subtitle": "m. joncas)(in Re7+",
-          "lines": 35
-        },
+          "id": "loreto-verbum-panis-m-balduzzi",
+          "code": "LR062",
+          "title": "VERBUM PANIS",
+          "subtitle": "M. Balduzzi",
+          "lines": 34
+        }
+      ],
+      "preview": "verbum panis",
+      "skippedLiturgical": false
+    },
+    {
+      "reason": "same_title",
+      "keep": {
+        "id": "wish-emmanuel",
+        "code": "WL007",
+        "title": "Emmanuel",
+        "lines": 194
+      },
+      "remove": [
         {
-          "id": "m-joncas-rns-su-ali-d-aquila-in-fa7",
-          "code": "SP269",
-          "title": "m. joncas / rns su ali d’aquila)",
-          "subtitle": "in Fa7+",
+          "id": "loreto-emmanuel-m-mammoli",
+          "code": "LR024",
+          "title": "EMMANUEL",
+          "subtitle": "M. Mammoli",
+          "lines": 33
+        }
+      ],
+      "preview": "emmanuel",
+      "skippedLiturgical": false
+    },
+    {
+      "reason": "same_title",
+      "keep": {
+        "id": "loreto-mani-f-colombo",
+        "code": "LR076",
+        "title": "MANI",
+        "subtitle": "F. Colombo",
+        "lines": 46
+      },
+      "remove": [
+        {
+          "id": "wish-mani",
+          "code": "WL019",
+          "title": "MANI",
+          "lines": 37
+        }
+      ],
+      "preview": "mani",
+      "skippedLiturgical": false
+    },
+    {
+      "reason": "same_title",
+      "keep": {
+        "id": "wish-benedici-o-signore",
+        "code": "WL202",
+        "title": "Benedici, o Signore",
+        "subtitle": "gen r. (in La-)",
+        "lines": 84
+      },
+      "remove": [
+        {
+          "id": "loreto-benedici-o-signore-gen-rosso",
+          "code": "LR017",
+          "title": "BENEDICI, O SIGNORE",
+          "subtitle": "Gen Rosso",
           "lines": 38
         }
       ],
-      "preview": "Su ali d’aquila",
-      "skippedLiturgical": false
-    },
-    {
-      "reason": "duplicate_review",
-      "keep": {
-        "id": "chi-ci-separera-rm-8-31-39-m-frisina-chi-ci-sepa",
-        "code": "SP272",
-        "title": "Chi ci separerà",
-        "subtitle": "rm 8,31-39 - m. frisina chi ci separerà dall’amore di cristo? (in Re)",
-        "lines": 183
-      },
-      "remove": [
-        {
-          "id": "frate-jacopa-2007-chi-ci-separera",
-          "code": "FJ036",
-          "title": "CHI CI SEPARERA'",
-          "subtitle": "rm 8,31-39 - m. frisina chi ci separerà dall’amore di cristo? (in Re)",
-          "lines": 16
-        }
-      ],
-      "preview": "Chi ci separerà",
-      "skippedLiturgical": false
-    },
-    {
-      "reason": "duplicate_review",
-      "keep": {
-        "id": "madre-io-vorrei-pierangelo-sequeri",
-        "code": "192",
-        "title": "Madre io vorrei [Pierangelo Sequeri]",
-        "subtitle": "Sequeri",
-        "lines": 34
-      },
-      "remove": [
-        {
-          "id": "madre-io-vorrei",
-          "code": "LA163",
-          "title": "MADRE IO VORREI",
-          "lines": 20
-        }
-      ],
-      "preview": "Madre io vorrei [Pierangelo Sequeri]",
-      "skippedLiturgical": false
-    },
-    {
-      "reason": "duplicate_review",
-      "keep": {
-        "id": "servire-e-regnare-gen-verde",
-        "code": "418",
-        "title": "Servire è regnare (Gen Verde) ♫",
-        "subtitle": "Gen Verde",
-        "lines": 39
-      },
-      "remove": [
-        {
-          "id": "servire-e-regnare",
-          "code": "DG087",
-          "title": "Servire e’ regnare",
-          "lines": 21
-        }
-      ],
-      "preview": "Servire è regnare (Gen Verde) ♫",
-      "skippedLiturgical": false
-    },
-    {
-      "reason": "duplicate_review",
-      "keep": {
-        "id": "maria-tu-sei-gen-rosso",
-        "code": "SP258",
-        "title": "Maria tu sei",
-        "subtitle": "gen rosso",
-        "lines": 32
-      },
-      "remove": [
-        {
-          "id": "rimani-con-me",
-          "code": "364",
-          "title": "Rimani con me",
-          "lines": 27
-        }
-      ],
-      "preview": "Maria tu sei",
+      "preview": "benedici o signore",
       "skippedLiturgical": false
     }
   ],
   "hideIds": [
-    "a7",
-    "abba-padre",
-    "frate-jacopa-2007-abba-misericordia",
-    "frate-jacopa-2007-chi-ci-separera",
-    "frate-jacopa-2007-come-l-aurora-verrai",
-    "frate-jacopa-2007-cristo-e-risorto",
-    "frate-jacopa-2007-dall-aurora-al-tramonto",
-    "frate-jacopa-2007-e-risorto-il-signore",
-    "frate-jacopa-2007-fa-che-io-creda",
-    "frate-jacopa-2007-grande-e-la-tua-bonta",
-    "frate-jacopa-2007-io-saro-con-te",
-    "frate-jacopa-2007-lui-verra-e-ti-salvera",
-    "frate-jacopa-2007-perche-tu-sei-con-me",
-    "frate-jacopa-2007-questa-e-la-mia-fede",
-    "grande-e-il-signore",
-    "longarone-su-ali-d-aquila",
-    "longarone-symbolum-77",
-    "m-joncas-rns-su-ali-d-aquila-in-fa7",
-    "madre-io-vorrei",
-    "non-cercate-tra-i-morti",
-    "rimani-con-me",
-    "servire-e-regnare"
+    "longarone-ave-maria",
+    "longarone-padre-nostro-di-s-andrea",
+    "loreto-ave-maria-verbum-panis",
+    "loreto-benedici-o-signore-gen-rosso",
+    "loreto-emmanuel-m-mammoli",
+    "loreto-ogni-mia-parola",
+    "loreto-verbum-panis-m-balduzzi",
+    "seminario-padre-nostro",
+    "wish-mani"
   ]
 }

@@ -10,6 +10,7 @@ import {
   Text,
   View,
   Alert,
+  Linking,
   type NativeScrollEvent,
   type NativeSyntheticEvent,
 } from "react-native";
@@ -28,6 +29,7 @@ import {
   useSettings,
 } from "@/src/SettingsContext";
 import { formatTransposeLabel } from "@/src/transpose";
+import { formatSongNavLabel, getSongVariantLabel } from "@/src/songDisplay";
 import { fixItalianApostropheAccents } from "@/src/textNormalize";
 import type { AppColors } from "@/src/themeColors";
 import { spacing } from "@/src/theme";
@@ -299,11 +301,15 @@ export default function CantoScreen() {
   return (
     <View style={styles.root}>
       <View style={styles.fixedToolbar}>
-        {(song.subtitle || isEdited(song.id) || song.isCustom) && (
+        {(getSongVariantLabel(song) ||
+          isEdited(song.id) ||
+          song.isCustom ||
+          song.audioUrl ||
+          song.scoreUrl) && (
           <View style={styles.metaRow}>
-            {song.subtitle ? (
+            {getSongVariantLabel(song) ? (
               <Text style={styles.authorLine} numberOfLines={2}>
-                {fixItalianApostropheAccents(song.subtitle)}
+                {getSongVariantLabel(song)}
               </Text>
             ) : null}
             {isEdited(song.id) || song.isCustom ? (
@@ -311,6 +317,29 @@ export default function CantoScreen() {
                 {isEdited(song.id) ? <Text style={styles.editedTag}>modificato</Text> : null}
                 {song.isCustom ? <Text style={styles.customTag}>mio</Text> : null}
               </View>
+            ) : null}
+          </View>
+        )}
+
+        {(song.audioUrl || song.scoreUrl) && (
+          <View style={styles.mediaLinkRow}>
+            {song.audioUrl ? (
+              <Pressable
+                style={styles.mediaLinkBtn}
+                onPress={() => Linking.openURL(song.audioUrl!)}
+              >
+                <Ionicons name="play-circle-outline" size={20} color={colors.primary} />
+                <Text style={styles.mediaLinkText}>Ascolta</Text>
+              </Pressable>
+            ) : null}
+            {song.scoreUrl ? (
+              <Pressable
+                style={styles.mediaLinkBtn}
+                onPress={() => Linking.openURL(song.scoreUrl!)}
+              >
+                <Ionicons name="document-text-outline" size={20} color={colors.primary} />
+                <Text style={styles.mediaLinkText}>Spartito</Text>
+              </Pressable>
             ) : null}
           </View>
         )}
@@ -421,8 +450,8 @@ export default function CantoScreen() {
           onPress={() => prev && router.replace(`/canto/${prev.id}`)}
         >
           <Ionicons name="chevron-back" size={24} color={colors.text} />
-          <Text style={styles.navText} numberOfLines={1}>
-            {prev?.title ?? "—"}
+          <Text style={styles.navText} numberOfLines={2}>
+            {prev ? formatSongNavLabel(prev) : "—"}
           </Text>
         </Pressable>
         <Pressable
@@ -430,8 +459,8 @@ export default function CantoScreen() {
           disabled={!next}
           onPress={() => next && router.replace(`/canto/${next.id}`)}
         >
-          <Text style={[styles.navText, styles.navTextRight]} numberOfLines={1}>
-            {next?.title ?? "—"}
+          <Text style={[styles.navText, styles.navTextRight]} numberOfLines={2}>
+            {next ? formatSongNavLabel(next) : "—"}
           </Text>
           <Ionicons name="chevron-forward" size={24} color={colors.text} />
         </Pressable>
@@ -484,6 +513,27 @@ function makeStyles(colors: AppColors) {
       alignItems: "center",
       gap: 8,
       marginBottom: spacing.sm,
+    },
+    mediaLinkRow: {
+      flexDirection: "row",
+      flexWrap: "wrap",
+      gap: spacing.md,
+      marginBottom: spacing.sm,
+    },
+    mediaLinkBtn: {
+      flexDirection: "row",
+      alignItems: "center",
+      gap: 6,
+      paddingVertical: 6,
+      paddingHorizontal: 10,
+      borderRadius: 8,
+      borderWidth: 1,
+      borderColor: colors.border,
+    },
+    mediaLinkText: {
+      fontSize: 15,
+      fontWeight: "600",
+      color: colors.primary,
     },
     toolbarRow: {
       flexDirection: "row",

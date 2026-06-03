@@ -13,6 +13,10 @@ export interface Song {
   themes?: string[];
   subtitle?: string;
   lines: SongLine[];
+  /** Link audio (es. YouTube da QR Loreto). */
+  audioUrl?: string;
+  /** Link spartito (es. Drive da QR Loreto). */
+  scoreUrl?: string;
   /** Canto aggiunto dall'utente sul tablet. */
   isCustom?: boolean;
 }

@@ -19,8 +19,7 @@ import { useSongEdits } from "@/src/SongEditsContext";
 import { useSettings } from "@/src/SettingsContext";
 import type { AppColors } from "@/src/themeColors";
 import { spacing } from "@/src/theme";
-import type { Song } from "@/src/types";
-import { getLiturgicalMomentThemes } from "@/src/themeRules";
+import { formatSongNavLabel, getSongListDetail } from "@/src/songDisplay";
 
 export default function ScalettaDetailScreen() {
   const params = useLocalSearchParams<{ id: string | string[] }>();
@@ -200,11 +199,21 @@ export default function ScalettaDetailScreen() {
                 <Text style={styles.rowTitle} numberOfLines={2}>
                   {song.title}
                 </Text>
-                {song.subtitle ? (
-                  <Text style={styles.rowSub} numberOfLines={1}>
-                    {song.subtitle}
-                  </Text>
-                ) : null}
+                {(() => {
+                  const { variant, meta } = getSongListDetail(song);
+                  return (
+                    <>
+                      {variant ? (
+                        <Text style={styles.rowVariant} numberOfLines={2}>
+                          {variant}
+                        </Text>
+                      ) : null}
+                      <Text style={styles.rowMeta} numberOfLines={1}>
+                        {meta}
+                      </Text>
+                    </>
+                  );
+                })()}
               </View>
               <SongMarkers songId={song.id} size={18} showSetlistAction={false} />
             </Pressable>
@@ -375,6 +384,7 @@ function makeStyles(colors: AppColors) {
     rowIndex: { color: colors.textMuted, fontWeight: "700", width: 24 },
     rowText: { flex: 1 },
     rowTitle: { color: colors.text, fontSize: 16, fontWeight: "700" },
-    rowSub: { color: colors.textMuted, fontSize: 12, marginTop: 2 },
+    rowVariant: { color: colors.chord, fontSize: 13, fontWeight: "700", marginTop: 2, lineHeight: 17 },
+    rowMeta: { color: colors.textMuted, fontSize: 11, marginTop: 2, fontWeight: "600" },
   });
 }

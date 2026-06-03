@@ -96,8 +96,9 @@ export function isFixedLiturgicalPart(song: Song): boolean {
 }
 
 export function isMarianExcluded(song: Song): boolean {
-  if (song.sectionId === "M") return true;
   const { title, meta, lyrics } = buildSongText(song);
+  if (title === "come maria") return false;
+  if (song.sectionId === "M") return true;
   if (/\bmaria\b|ave maria|magnificat|salve regina|marian|regina del cielo|madre di dio/.test(title)) {
     return true;
   }
@@ -140,8 +141,9 @@ const RULES: Record<LiturgicalMomentThemeId, MomentRules> = {
   offertorio: {
     strong: [
       /\boffertorio\b|\bti offriamo\b|\bportiamo all.altare\b|\bpresentiamo.*(altare|doni|mani)/,
-      /\bfrutto della terra\b|\blavoro umano\b|\baccett.*(doni|mani|offerta)/,
+      /\boffrirti\b|\boffriamo\b|\bfrutto della terra\b|\blavoro umano\b|\baccett.*(doni|mani|offerta)/,
       /\bcome maria\b|\bvogliamo vivere signore.*(pane|vino|offrendo)/,
+      /\baccolgi i nostri doni\b|\bmani alzate\b|\bper offrirti\b/,
     ],
     weak: [
       /\bpane\b.*\bvino\b|\bvino\b.*\bpane\b|\bcalice\b|\bostia\b|\baltar|\bofferta\b|\bdono\b|\bdoniamo\b/,
@@ -240,10 +242,17 @@ export function classifyLiturgicalMoments(song: Song): LiturgicalMomentThemeId[]
   if (song.sectionId === "E" && scores.offertorio >= 1) scores.offertorio += 2;
   if (song.sectionId === "H" && scores.fine >= 1) scores.fine += 2;
 
+  const titleNorm = text.title;
+  if (/\boffertorio\b/.test(titleNorm)) scores.offertorio += 5;
+
   const picked = MOMENTS.filter((m) => scores[m] >= THRESHOLD);
 
   if (picked.length === 0 && (universalPraise || universalJourney)) {
     return ["inizio", "comunione", "fine"];
+  }
+
+  if (song.sectionId === "E" && !picked.includes("offertorio")) {
+    return [...picked, "offertorio"];
   }
 
   return picked;

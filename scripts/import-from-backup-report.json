@@ -1,0 +1,216 @@
+{
+  "addedCount": 5,
+  "updatedCount": 1,
+  "skippedCount": 8,
+  "finalCount": 229,
+  "added": [
+    {
+      "id": "camminiamo-sulla-strada",
+      "code": "LA45",
+      "title": "CAMMINIAMO SULLA STRADA"
+    },
+    {
+      "id": "evenu-shalom-alejem",
+      "code": "LA71",
+      "title": "EVENU SHALOM ALEJEM"
+    },
+    {
+      "id": "shalom-beny-conte-g-ferrante",
+      "code": "LA074",
+      "title": "Shalom"
+    },
+    {
+      "id": "madonna-nera",
+      "code": "LA146",
+      "title": "MADONNA NERA"
+    },
+    {
+      "id": "le-mani-alzate",
+      "code": "LA145",
+      "title": "LE MANI ALZATE"
+    }
+  ],
+  "updated": [
+    {
+      "id": "longarone-resta-qui-con-noi",
+      "code": "LG012",
+      "title": "RESTA QUI CON NOI",
+      "reason": "appended strada section from SP168"
+    }
+  ],
+  "skipped": [
+    {
+      "query": "che gioia ci hai dato",
+      "action": "skipped",
+      "id": "seminario-risurrezione",
+      "code": "SM036",
+      "title": "RESURREZIONE",
+      "reason": "already in catalogo-sl with matching text"
+    },
+    {
+      "query": "con il mio canto dolce signore",
+      "action": "skipped",
+      "id": "seminario-come-maria",
+      "code": "SM019",
+      "title": "COME MARIA",
+      "reason": "already in catalogo-sl with matching text"
+    },
+    {
+      "query": "dove due o tre",
+      "action": "skipped",
+      "id": "loreto-la-preghiera-di-gesu-e-la-nostra-g-castiglia",
+      "code": "LR036",
+      "title": "LA PREGHIERA DI GESU’ E’ LA NOSTRA",
+      "reason": "present in catalogo-sl"
+    },
+    {
+      "query": "ma il vostro posto è là",
+      "action": "skipped",
+      "id": "seminario-ma-il-vostro-posto",
+      "code": "SM032",
+      "title": "MA IL VOSTRO POSTO",
+      "reason": "already in catalogo-sl with matching text"
+    },
+    {
+      "query": "madre io vorrei",
+      "action": "skipped",
+      "id": "wish-madre-io-vorrei-pierangelo-sequeri-sequeri",
+      "code": "WL018",
+      "title": "Madre io vorrei [Pierangelo Sequeri]",
+      "reason": "already in catalogo-sl with matching text"
+    },
+    {
+      "query": "quanto amore chiede questa lunga attesa",
+      "action": "skipped",
+      "id": "longarone-symbolum-80",
+      "code": "LG025",
+      "title": "SYMBOLUM '80",
+      "reason": "already in catalogo-sl with matching text"
+    },
+    {
+      "query": "segni nuovi oggi nascono già",
+      "action": "skipped",
+      "id": "longarone-segni-nuovi",
+      "code": "LG018",
+      "title": "SEGNI NUOVI",
+      "reason": "already in catalogo-sl with matching text"
+    },
+    {
+      "query": "stasera sono a mani vuote",
+      "action": "skipped",
+      "id": "loreto-offertorio-stasera-sono-a-mani-vuote",
+      "code": "LR042",
+      "title": "OFFERTORIO - Stasera sono a mani vuote",
+      "reason": "present in catalogo-sl"
+    }
+  ],
+  "entries": [
+    {
+      "query": "che gioia ci hai dato",
+      "action": "skipped",
+      "id": "seminario-risurrezione",
+      "code": "SM036",
+      "title": "RESURREZIONE",
+      "reason": "already in catalogo-sl with matching text"
+    },
+    {
+      "query": "con il mio canto dolce signore",
+      "action": "skipped",
+      "id": "seminario-come-maria",
+      "code": "SM019",
+      "title": "COME MARIA",
+      "reason": "already in catalogo-sl with matching text"
+    },
+    {
+      "query": "dove due o tre",
+      "action": "skipped",
+      "id": "loreto-la-preghiera-di-gesu-e-la-nostra-g-castiglia",
+      "code": "LR036",
+      "title": "LA PREGHIERA DI GESU’ E’ LA NOSTRA",
+      "reason": "present in catalogo-sl"
+    },
+    {
+      "query": "ma il vostro posto è là",
+      "action": "skipped",
+      "id": "seminario-ma-il-vostro-posto",
+      "code": "SM032",
+      "title": "MA IL VOSTRO POSTO",
+      "reason": "already in catalogo-sl with matching text"
+    },
+    {
+      "query": "madre io vorrei",
+      "action": "skipped",
+      "id": "wish-madre-io-vorrei-pierangelo-sequeri-sequeri",
+      "code": "WL018",
+      "title": "Madre io vorrei [Pierangelo Sequeri]",
+      "reason": "already in catalogo-sl with matching text"
+    },
+    {
+      "query": "quanto amore chiede questa lunga attesa",
+      "action": "skipped",
+      "id": "longarone-symbolum-80",
+      "code": "LG025",
+      "title": "SYMBOLUM '80",
+      "reason": "already in catalogo-sl with matching text"
+    },
+    {
+      "query": "segni nuovi oggi nascono già",
+      "action": "skipped",
+      "id": "longarone-segni-nuovi",
+      "code": "LG018",
+      "title": "SEGNI NUOVI",
+      "reason": "already in catalogo-sl with matching text"
+    },
+    {
+      "query": "stasera sono a mani vuote",
+      "action": "skipped",
+      "id": "loreto-offertorio-stasera-sono-a-mani-vuote",
+      "code": "LR042",
+      "title": "OFFERTORIO - Stasera sono a mani vuote",
+      "reason": "present in catalogo-sl"
+    },
+    {
+      "query": "camminiamo sulla strada",
+      "action": "added",
+      "id": "camminiamo-sulla-strada",
+      "code": "LA45",
+      "title": "CAMMINIAMO SULLA STRADA"
+    },
+    {
+      "query": "evenu shalom",
+      "action": "added",
+      "id": "evenu-shalom-alejem",
+      "code": "LA71",
+      "title": "EVENU SHALOM ALEJEM"
+    },
+    {
+      "query": "shalom beny conte",
+      "action": "added",
+      "id": "shalom-beny-conte-g-ferrante",
+      "code": "LA074",
+      "title": "Shalom"
+    },
+    {
+      "query": "madonna nera",
+      "action": "added",
+      "id": "madonna-nera",
+      "code": "LA146",
+      "title": "MADONNA NERA"
+    },
+    {
+      "query": "guardaci tu signore siamo tuoi",
+      "action": "added",
+      "id": "le-mani-alzate",
+      "code": "LA145",
+      "title": "LE MANI ALZATE"
+    },
+    {
+      "query": "è la tua strada che porta a te (resta qui con noi)",
+      "action": "updated",
+      "id": "longarone-resta-qui-con-noi",
+      "code": "LG012",
+      "title": "RESTA QUI CON NOI",
+      "reason": "appended strada section from SP168"
+    }
+  ]
+}
