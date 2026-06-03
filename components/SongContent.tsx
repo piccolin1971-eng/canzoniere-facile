@@ -52,9 +52,8 @@ function SongContentInner({ song, fontSize, transposeSemis = 0, viewMode = "both
 
   const blocks = useMemo(() => {
     const all = buildDisplayBlocks(song.lines, transposeSemis);
-    if (viewMode === "both") return all;
     if (viewMode === "lyrics") return all.filter((b) => b.type === "lyrics" || b.type === "note");
-    return all.filter((b) => b.type === "chords");
+    return all;
   }, [song.lines, transposeSemis, viewMode]);
 
   return (

@@ -1,4 +1,3 @@
-import { getSection } from "./sections";
 import { fixItalianApostropheAccents } from "./textNormalize";
 import type { Song } from "./types";
 
@@ -45,11 +44,8 @@ export type SongListDetail = {
 };
 
 export function getSongListDetail(song: Song): SongListDetail {
-  const section = getSection(song.sectionId);
   const variant = getSongVariantLabel(song);
-  const metaParts: string[] = [song.code];
-  if (section?.name) metaParts.push(section.name);
-  return { variant, meta: metaParts.join(" · ") };
+  return { variant, meta: song.code };
 }
 
 /** Titolo compatto per prev/next e scalette (disambigua omonimi). */

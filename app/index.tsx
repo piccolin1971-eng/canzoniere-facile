@@ -16,12 +16,8 @@ export default function HomeScreen() {
   const router = useRouter();
   const { recentIds, colors } = useSettings();
   const { getResolvedSong } = useSongEdits();
-  const { totalCount, songsAlphabeticalList, catalogIndexesReady } = useSongCatalog();
+  const { totalCount } = useSongCatalog();
   const recentSongs = recentIds.map((id) => getResolvedSong(id)).filter(Boolean);
-  const featuredSongs = useMemo(
-    () => (catalogIndexesReady ? songsAlphabeticalList.slice(0, 4) : []),
-    [catalogIndexesReady, songsAlphabeticalList],
-  );
   const styles = useMemo(() => makeStyles(colors), [colors]);
 
   return (
@@ -57,13 +53,6 @@ export default function HomeScreen() {
             icon="search"
             color={colors.accent}
             onPress={() => router.push("/cerca")}
-          />
-          <HomeTile
-            title="Sezioni"
-            subtitle="Atto penitenziale, Gloria…"
-            icon="albums"
-            color={colors.primary}
-            onPress={() => router.push("/sezioni")}
           />
           <HomeTile
             title="A – Z"
@@ -123,17 +112,6 @@ export default function HomeScreen() {
             )}
           </View>
         )}
-
-        <View style={styles.section}>
-          <Text style={styles.sectionTitle}>In evidenza</Text>
-          {featuredSongs.map((song) => (
-            <SongCard
-              key={song.id}
-              song={song}
-              onPress={() => router.push(`/canto/${song.id}`)}
-            />
-          ))}
-        </View>
       </ScrollView>
     </SafeAreaView>
   );

@@ -1,6 +1,9 @@
 import type { Song } from "./types";
+import { normForMatch } from "./textNormalize";
 import {
   LITURGICAL_MOMENT_THEME_IDS,
+  isFixedLiturgicalPart,
+  isMarianExcluded,
   songMatchesLiturgicalMoment,
   type LiturgicalMomentThemeId,
 } from "./liturgicalMoments";
@@ -32,19 +35,22 @@ export type ThemeContext = {
 };
 
 export function buildThemeContext(song: Song): ThemeContext {
-  const title = song.title.toLowerCase();
-  const meta = [song.title, song.subtitle ?? "", ...(song.themes ?? [])].join(" ").toLowerCase();
-  const lyrics = song.lines
-    .filter((l) => l.type === "lyrics")
-    .map((l) => l.text)
-    .join("\n")
-    .toLowerCase();
-  const full = [
-    meta,
-    ...song.lines.filter((l) => l.type !== "chords").map((l) => l.text),
-  ]
-    .join("\n")
-    .toLowerCase();
+  const title = normForMatch(song.title);
+  const meta = normForMatch([song.title, song.subtitle ?? "", ...(song.themes ?? [])].join(" "));
+  const lyrics = normForMatch(
+    song.lines
+      .filter((l) => l.type === "lyrics")
+      .map((l) => l.text)
+      .join("\n"),
+  );
+  const full = normForMatch(
+    [
+      song.title,
+      song.subtitle ?? "",
+      ...(song.themes ?? []),
+      ...song.lines.filter((l) => l.type !== "chords").map((l) => l.text),
+    ].join("\n"),
+  );
   return { song, title, meta, lyrics, full };
 }
 
@@ -58,6 +64,31 @@ function genVerde(meta: string): boolean {
 
 function genRosso(meta: string): boolean {
   return /\bgen\s*rosso\b|\bgen\s*r\.|\(gen\s*rosso\b|\bgen\s*r\b(?![a-z])/.test(meta);
+}
+
+function isTaizeSong(song: Song, meta: string, title: string): boolean {
+  return (
+    song.sectionId === "TZ" ||
+    /^taize-/.test(song.id) ||
+    /^tz\d/i.test(song.code) ||
+    /\btaize\b/.test(meta) ||
+    /\btaize\b/.test(title)
+  );
+}
+
+function isGenericDevotional(ctx: ThemeContext): boolean {
+  const { song, title, lyrics, full } = ctx;
+  if (isFixedLiturgicalPart(song) || isMarianExcluded(song) || isTaizeSong(song, ctx.meta, title)) {
+    return false;
+  }
+  if (hasWord(title, /\b(salmo|cantico|preghiera|lode|loda|inno)\b/)) return true;
+  if (hasWord(lyrics, /\b(salmo|cantico di|beati i|beato chi|lode al|il signore e il mio pastore)\b/)) {
+    return true;
+  }
+  return (
+    hasWord(full, /\b(signore|dio|gesu|cristo)\b/) &&
+    hasWord(full, /\b(cant|lod|pregh|grazie|gioia|amen|parola|unit)\b/)
+  );
 }
 
 /** Tematiche in ordine di visualizzazione (esclusi i momenti liturgici in cima, gestiti a parte). */
@@ -100,10 +131,11 @@ export const THEME_DEFINITIONS: ThemeDef[] = [
     id: "agnello-di-dio",
     label: "Agnello di Dio",
     color: "#EF5350",
-    matches: ({ song, title, meta }) =>
+    matches: ({ song, title, meta, lyrics }) =>
       song.sectionId === "L" ||
-      hasWord(title, /\bagnello\b/) ||
-      hasWord(meta, /\bagnello di dio\b/),
+      hasWord(title, /\bagnello\b|agnus dei/) ||
+      hasWord(meta, /\bagnello di dio\b/) ||
+      hasWord(lyrics, /\bagnello di dio\b|\bagnus dei\b/),
   },
   {
     id: "mariani",
@@ -128,9 +160,9 @@ export const THEME_DEFINITIONS: ThemeDef[] = [
     id: "penitenza",
     label: "Penitenza",
     color: "#FF6B4A",
-    matches: ({ song, title, lyrics }) =>
+    matches: ({ song, title, meta, lyrics }) =>
       song.sectionId === "A" ||
-      hasWord(title, /penitenz|confesso|mi accuso/) ||
+      hasWord(title, /penitenz|confesso|mi accuso|misericord/) ||
       hasWord(lyrics, /atto penitenz|confesso a dio|mi accuso/),
   },
   {
@@ -139,9 +171,9 @@ export const THEME_DEFINITIONS: ThemeDef[] = [
     color: "#29B6F6",
     matches: ({ song, title, meta, lyrics }) =>
       song.sectionId === "N" ||
-      hasWord(title, /\bavvento\b|\bnatale\b|\bbambino\b|\bbetlem/) ||
+      hasWord(title, /\bavvento\b|\bnatale\b|\bbambino\b|\bbetlem|\bstella\b|\bpastore\b/) ||
       hasWord(meta, /\bavvento\b|\bnatale\b/) ||
-      hasWord(lyrics, /\bvieni emmanuele\b|\bin terra pace\b|\bbuon pastore\b/),
+      hasWord(lyrics, /\bvieni emmanuele\b|\bin terra pace\b|\bbuon pastore\b|\bnotte santa\b|\bnatale\b/),
   },
   {
     id: "pasqua",
@@ -149,9 +181,9 @@ export const THEME_DEFINITIONS: ThemeDef[] = [
     color: "#8D6E63",
     matches: ({ song, title, meta, lyrics }) =>
       song.sectionId === "P" ||
-      hasWord(title, /\bpasqua\b|\brisort|\bpasquale\b/) ||
+      hasWord(title, /\bpasqua\b|\brisort|\bpasquale\b|\bcroce\b/) ||
       hasWord(meta, /\bpasqua\b|\bmistero pasquale\b/) ||
-      hasWord(lyrics, /\bcristo risort|\bvittoria sulla morte\b|\bsepolcro\b/),
+      hasWord(lyrics, /\bcristo risort|\bvittoria sulla morte\b|\bsepolcro\b|\btrionfo\b|\balleluia\b.*\b(mort|vita)\b/),
   },
   {
     id: "offertorio",
@@ -206,8 +238,16 @@ export const THEME_DEFINITIONS: ThemeDef[] = [
     id: "taize",
     label: "Taizé",
     color: "#8D6E63",
-    matches: ({ meta, lyrics }) =>
-      hasWord(meta, /\btaiz[eé]\b|\bcom\.?\s*taiz/) || hasWord(lyrics, /\btaiz[eé]\b|\bconfitemini domino\b/),
+    matches: ({ song, meta, title, lyrics }) =>
+      isTaizeSong(song, meta, title) ||
+      hasWord(lyrics, /\bconfitemini domino\b|\bubi caritas\b|\bvieni e vedrai\b/),
+  },
+  {
+    id: "lode-salmi",
+    label: "Lode e salmi",
+    hint: "Cantici, preghiere, lodi",
+    color: "#42A5F5",
+    matches: (ctx) => isGenericDevotional(ctx),
   },
   {
     id: "missione",

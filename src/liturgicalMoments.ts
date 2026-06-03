@@ -1,4 +1,5 @@
 import type { Song } from "./types";
+import { normForMatch } from "./textNormalize";
 
 export const LITURGICAL_MOMENT_THEME_IDS = ["inizio", "offertorio", "comunione", "fine"] as const;
 
@@ -51,14 +52,7 @@ type SongText = {
 };
 
 function norm(s: string): string {
-  return s
-    .normalize("NFD")
-    .replace(/\p{M}/gu, "")
-    .toLowerCase()
-    .replace(/[''`´']/g, "'")
-    .replace(/[^\w\s']/g, " ")
-    .replace(/\s+/g, " ")
-    .trim();
+  return normForMatch(s);
 }
 
 function buildSongText(song: Song): SongText {
@@ -226,16 +220,14 @@ export function classifyLiturgicalMoments(song: Song): LiturgicalMomentThemeId[]
   const universalJourney = hasAny(text.full, UNIVERSAL_JOURNEY);
 
   if (universalPraise) {
-    scores.inizio += 2;
-    scores.comunione += 2;
-    scores.fine += 2;
+    scores.inizio += 1;
+    scores.fine += 1;
     if (!hasAny(text.full, RULES.offertorio.strong)) scores.offertorio -= 2;
   }
 
   if (universalJourney) {
-    scores.inizio += 2;
-    scores.comunione += 2;
-    scores.fine += 2;
+    scores.inizio += 1;
+    scores.fine += 1;
     scores.offertorio -= 3;
   }
 
@@ -245,10 +237,16 @@ export function classifyLiturgicalMoments(song: Song): LiturgicalMomentThemeId[]
   const titleNorm = text.title;
   if (/\boffertorio\b/.test(titleNorm)) scores.offertorio += 5;
 
-  const picked = MOMENTS.filter((m) => scores[m] >= THRESHOLD);
+  let picked = MOMENTS.filter((m) => scores[m] >= THRESHOLD);
 
   if (picked.length === 0 && (universalPraise || universalJourney)) {
-    return ["inizio", "comunione", "fine"];
+    const candidates: LiturgicalMomentThemeId[] = ["inizio", "comunione", "fine"];
+    const best = candidates.reduce((a, b) => (scores[a] >= scores[b] ? a : b));
+    if (scores[best] >= 1) picked = [best];
+  }
+
+  if (picked.length > 2) {
+    picked = [...picked].sort((a, b) => scores[b] - scores[a]).slice(0, 2);
   }
 
   if (song.sectionId === "E" && !picked.includes("offertorio")) {

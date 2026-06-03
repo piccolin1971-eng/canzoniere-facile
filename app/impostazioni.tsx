@@ -291,8 +291,7 @@ export default function ImpostazioniScreen() {
             {(
               [
                 { mode: "both" as SongViewMode, label: "Tutto" },
-                { mode: "lyrics" as SongViewMode, label: "Solo testo" },
-                { mode: "chords" as SongViewMode, label: "Solo accordi" },
+                { mode: "lyrics" as SongViewMode, label: "Testo" },
               ] as const
             ).map(({ mode, label }) => (
               <Pressable

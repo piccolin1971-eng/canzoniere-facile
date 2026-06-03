@@ -29,7 +29,8 @@
     "estimate-liturgico-new-songs": "tsx scripts/estimate-liturgico-new-songs.ts",
     "export-liturgico-new-html": "tsx scripts/export-liturgico-new-html.ts",
     "apply-loreto-manual-decisions": "tsx scripts/apply-loreto-manual-decisions.ts",
-    "strip-loreto-import": "tsx scripts/strip-loreto-import.ts"
+    "strip-loreto-import": "tsx scripts/strip-loreto-import.ts",
+    "theme-report": "tsx scripts/theme-report.ts"
   },
   "dependencies": {
     "@expo-google-fonts/atkinson-hyperlegible": "^0.4.1",

@@ -34,7 +34,8 @@ const THEME_ICONS: Record<string, keyof typeof Ionicons.glyphMap> = {
   "spirito-santo": "airplane-outline",
   "gen-verde": "musical-notes-outline",
   "gen-rosso": "musical-note-outline",
-  taize: "moon-outline",
+  "taize": "moon-outline",
+  "lode-salmi": "book-outline",
   missione: "earth-outline",
   battesimo: "water-outline",
 };
@@ -72,7 +73,7 @@ export default function TemiScreen() {
       <View style={styles.liturgicalBox}>
         <Text style={styles.liturgicalLabel}>Momenti della messa</Text>
         <View style={styles.grid}>
-          {LITURGICAL_THEMES.map((theme) => {
+          {LITURGICAL_THEMES.filter((theme) => (themeCounts[theme.id] ?? 0) > 0).map((theme) => {
             const count = themeCounts[theme.id] ?? 0;
             return (
               <HomeTile
@@ -90,7 +91,7 @@ export default function TemiScreen() {
 
       <Text style={styles.sectionTitle}>Altre tematiche</Text>
       <View style={styles.grid}>
-        {OTHER_THEMES.map((theme) => {
+        {OTHER_THEMES.filter((theme) => (themeCounts[theme.id] ?? 0) > 0).map((theme) => {
           const count = themeCounts[theme.id] ?? 0;
           return (
             <HomeTile

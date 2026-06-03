@@ -20,7 +20,7 @@ import {
 import { ensureFontFamilyLoaded } from "./fontLoader";
 import { FontFamilyId, getFontFamilyString } from "./fontFamily";
 
-export type SongViewMode = "both" | "lyrics" | "chords";
+export type SongViewMode = "both" | "lyrics";
 
 interface SettingsState {
   theme: ThemeMode;
@@ -175,8 +175,10 @@ export function SettingsProvider({ children }: { children: ReactNode }) {
           if (typeof s.keepScreenAwake === "boolean") {
             setKeepScreenAwakeState(s.keepScreenAwake);
           }
-          if (s.songViewMode === "both" || s.songViewMode === "lyrics" || s.songViewMode === "chords") {
+          if (s.songViewMode === "both" || s.songViewMode === "lyrics") {
             setSongViewModeState(s.songViewMode);
+          } else if (s.songViewMode === "chords") {
+            setSongViewModeState("both");
           }
           if (Array.isArray(s.recentIds)) setRecentIds(s.recentIds.slice(0, 12));
         }

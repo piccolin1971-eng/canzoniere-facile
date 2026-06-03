@@ -20,3 +20,15 @@ export function fixItalianApostropheAccents(text: string): string {
     APOSTROPHE_ACCENT[vowel] ?? vowel,
   );
 }
+
+/** Testo normalizzato per matching keyword (accenti, punteggiatura). */
+export function normForMatch(s: string): string {
+  return s
+    .normalize("NFD")
+    .replace(/\p{M}/gu, "")
+    .toLowerCase()
+    .replace(/[''`´']/g, "'")
+    .replace(/[^\w\s']/g, " ")
+    .replace(/\s+/g, " ")
+    .trim();
+}

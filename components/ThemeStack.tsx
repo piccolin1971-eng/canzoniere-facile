@@ -21,8 +21,6 @@ export function ThemeStack() {
         }}
       >
         <Stack.Screen name="index" options={{ headerShown: false }} />
-        <Stack.Screen name="sezioni" options={{ title: "Per sezione" }} />
-        <Stack.Screen name="sezione/[id]" options={{ title: "" }} />
         <Stack.Screen name="alfabeto" options={{ title: "A – Z" }} />
         <Stack.Screen name="temi" options={{ title: "Per tematica" }} />
         <Stack.Screen name="tema/[slug]" options={{ title: "" }} />

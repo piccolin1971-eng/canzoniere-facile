@@ -10,14 +10,12 @@ import {
   Text,
   View,
   Alert,
-  Linking,
   type NativeScrollEvent,
   type NativeSyntheticEvent,
 } from "react-native";
 import { SongContent } from "@/components/SongContent";
 import { SongMarkers } from "@/components/SongMarkers";
 import { StackHeaderRight } from "@/components/StackHeaderRight";
-import { getSection } from "@/src/sections";
 import { useSongCatalog } from "@/src/SongCatalogContext";
 import { useSongEdits } from "@/src/SongEditsContext";
 import { useLibrary } from "@/src/LibraryContext";
@@ -211,8 +209,7 @@ export default function CantoScreen() {
     );
   };
 
-  const section = song ? getSection(song.sectionId) : undefined;
-  const sectionAccent = section?.color ?? colors.primary;
+  const headerAccent = colors.primary;
 
   useLayoutEffect(() => {
     if (!song) return;
@@ -220,8 +217,8 @@ export default function CantoScreen() {
       title: fixItalianApostropheAccents(song.title),
       headerTitle: () => (
         <View style={styles.headerTitleRow}>
-          <View style={[styles.headerBadge, { backgroundColor: sectionAccent + "33" }]}>
-            <Text style={[styles.headerBadgeText, { color: section?.color ?? colors.chord }]}>
+          <View style={[styles.headerBadge, { backgroundColor: headerAccent + "33" }]}>
+            <Text style={[styles.headerBadgeText, { color: colors.chord }]}>
               {song.code}
             </Text>
           </View>
@@ -275,9 +272,9 @@ export default function CantoScreen() {
     song?.id,
     song?.title,
     song?.code,
-    sectionAccent,
-    section?.color,
+    headerAccent,
     colors.chord,
+    colors.primary,
     colors.headerTint,
     colors.accent,
     router,
@@ -304,29 +301,6 @@ export default function CantoScreen() {
   return (
     <View style={styles.root}>
       <View style={styles.fixedToolbar}>
-        {(song.audioUrl || song.scoreUrl) ? (
-          <View style={styles.mediaBanner}>
-            {song.audioUrl ? (
-              <Pressable
-                style={[styles.mediaBannerBtn, styles.mediaBannerBtnListen]}
-                onPress={() => Linking.openURL(song.audioUrl!)}
-              >
-                <Ionicons name="play-circle" size={32} color="#FFF" />
-                <Text style={styles.mediaBannerLabel}>Ascolta</Text>
-              </Pressable>
-            ) : null}
-            {song.scoreUrl ? (
-              <Pressable
-                style={[styles.mediaBannerBtn, styles.mediaBannerBtnScore]}
-                onPress={() => Linking.openURL(song.scoreUrl!)}
-              >
-                <Ionicons name="document-text" size={28} color="#FFF" />
-                <Text style={styles.mediaBannerLabel}>Spartito</Text>
-              </Pressable>
-            ) : null}
-          </View>
-        ) : null}
-
         {(getSongVariantLabel(song) || isEdited(song.id) || song.isCustom) && (
           <View style={styles.metaRow}>
             {getSongVariantLabel(song) ? (
@@ -342,28 +316,6 @@ export default function CantoScreen() {
             ) : null}
           </View>
         )}
-
-        <View style={styles.viewModeRow}>
-          {(
-            [
-              { mode: "both" as SongViewMode, label: "Tutto" },
-              { mode: "lyrics" as SongViewMode, label: "Testo" },
-              { mode: "chords" as SongViewMode, label: "Accordi" },
-            ] as const
-          ).map(({ mode, label }) => (
-            <Pressable
-              key={mode}
-              style={[styles.viewModeBtn, songViewMode === mode && styles.viewModeBtnActive]}
-              onPress={() => setSongViewMode(mode)}
-            >
-              <Text
-                style={[styles.viewModeBtnText, songViewMode === mode && styles.viewModeBtnTextActive]}
-              >
-                {label}
-              </Text>
-            </Pressable>
-          ))}
-        </View>
 
         <View style={styles.toolbarRow}>
           <View style={styles.transposeInline}>
@@ -407,43 +359,68 @@ export default function CantoScreen() {
         </View>
 
         <View style={styles.autoScrollRow}>
-          <Text style={styles.autoScrollLabel}>Auto-scroll</Text>
-          <Switch
-            value={sessionAutoOn}
-            onValueChange={onToggleSessionAuto}
-            trackColor={{ false: colors.border, true: colors.primary }}
-            thumbColor="#FFFFFF"
-            style={styles.autoScrollSwitch}
-          />
-          <Slider
-            style={styles.autoScrollSlider}
-            minimumValue={AUTO_SCROLL_SPEED_MIN}
-            maximumValue={AUTO_SCROLL_SPEED_MAX}
-            step={1}
-            value={sessionSpeed}
-            onValueChange={(v) => {
-              userScrolledRef.current = false;
-              setSessionSpeed(Math.round(v));
-            }}
-            minimumTrackTintColor={colors.primary}
-            maximumTrackTintColor={colors.border}
-            thumbTintColor={colors.primary}
-          />
-          <Pressable
-            style={styles.speedStepBtn}
-            onPress={() => bumpSessionSpeed(-1)}
-            disabled={sessionSpeed <= AUTO_SCROLL_SPEED_MIN}
-          >
-            <Ionicons name="remove" size={18} color={colors.text} />
-          </Pressable>
-          <Text style={styles.speedValue}>{sessionSpeed}</Text>
-          <Pressable
-            style={styles.speedStepBtn}
-            onPress={() => bumpSessionSpeed(1)}
-            disabled={sessionSpeed >= AUTO_SCROLL_SPEED_MAX}
-          >
-            <Ionicons name="add" size={18} color={colors.text} />
-          </Pressable>
+          <View style={styles.viewModeGroup}>
+            {(
+              [
+                { mode: "both" as SongViewMode, label: "Tutto" },
+                { mode: "lyrics" as SongViewMode, label: "Testo" },
+              ] as const
+            ).map(({ mode, label }) => (
+              <Pressable
+                key={mode}
+                style={[styles.viewModeBtn, songViewMode === mode && styles.viewModeBtnActive]}
+                onPress={() => setSongViewMode(mode)}
+              >
+                <Text
+                  style={[
+                    styles.viewModeBtnText,
+                    songViewMode === mode && styles.viewModeBtnTextActive,
+                  ]}
+                >
+                  {label}
+                </Text>
+              </Pressable>
+            ))}
+          </View>
+          <View style={styles.autoScrollControls}>
+            <Text style={styles.autoScrollLabel}>Auto-scroll</Text>
+            <Switch
+              value={sessionAutoOn}
+              onValueChange={onToggleSessionAuto}
+              trackColor={{ false: colors.border, true: colors.primary }}
+              thumbColor="#FFFFFF"
+              style={styles.autoScrollSwitch}
+            />
+            <Slider
+              style={styles.autoScrollSlider}
+              minimumValue={AUTO_SCROLL_SPEED_MIN}
+              maximumValue={AUTO_SCROLL_SPEED_MAX}
+              step={1}
+              value={sessionSpeed}
+              onValueChange={(v) => {
+                userScrolledRef.current = false;
+                setSessionSpeed(Math.round(v));
+              }}
+              minimumTrackTintColor={colors.primary}
+              maximumTrackTintColor={colors.border}
+              thumbTintColor={colors.primary}
+            />
+            <Pressable
+              style={styles.speedStepBtn}
+              onPress={() => bumpSessionSpeed(-1)}
+              disabled={sessionSpeed <= AUTO_SCROLL_SPEED_MIN}
+            >
+              <Ionicons name="remove" size={16} color={colors.text} />
+            </Pressable>
+            <Text style={styles.speedValue}>{sessionSpeed}</Text>
+            <Pressable
+              style={styles.speedStepBtn}
+              onPress={() => bumpSessionSpeed(1)}
+              disabled={sessionSpeed >= AUTO_SCROLL_SPEED_MAX}
+            >
+              <Ionicons name="add" size={16} color={colors.text} />
+            </Pressable>
+          </View>
         </View>
       </View>
 
@@ -540,41 +517,15 @@ function makeStyles(colors: AppColors) {
       gap: 8,
       marginBottom: spacing.sm,
     },
-    mediaBanner: {
+    viewModeGroup: {
       flexDirection: "row",
-      gap: spacing.sm,
-      marginBottom: spacing.sm,
-    },
-    mediaBannerBtn: {
-      flex: 1,
-      flexDirection: "row",
-      alignItems: "center",
-      justifyContent: "center",
-      gap: 10,
-      paddingVertical: 14,
-      paddingHorizontal: spacing.md,
-      borderRadius: 14,
-    },
-    mediaBannerBtnListen: {
-      backgroundColor: colors.primary,
-    },
-    mediaBannerBtnScore: {
-      backgroundColor: colors.chordAlt,
-    },
-    mediaBannerLabel: {
-      color: "#FFF",
-      fontSize: 17,
-      fontWeight: "800",
-    },
-    viewModeRow: {
-      flexDirection: "row",
-      gap: 6,
-      marginBottom: spacing.sm,
+      gap: 4,
+      flexShrink: 0,
     },
     viewModeBtn: {
-      flex: 1,
-      paddingVertical: 8,
-      borderRadius: 10,
+      paddingVertical: 4,
+      paddingHorizontal: 10,
+      borderRadius: 8,
       borderWidth: 1,
       borderColor: colors.border,
       backgroundColor: colors.bgElevated,
@@ -587,7 +538,7 @@ function makeStyles(colors: AppColors) {
     viewModeBtnText: {
       color: colors.textMuted,
       fontWeight: "700",
-      fontSize: 13,
+      fontSize: 11,
     },
     viewModeBtnTextActive: {
       color: colors.primary,
@@ -666,35 +617,53 @@ function makeStyles(colors: AppColors) {
     autoScrollRow: {
       flexDirection: "row",
       alignItems: "center",
-      gap: 6,
+      justifyContent: "space-between",
+      gap: 8,
       backgroundColor: colors.bgCard,
-      borderRadius: 12,
+      borderRadius: 10,
       borderWidth: 1,
       borderColor: colors.border,
-      paddingVertical: 6,
+      paddingVertical: 5,
       paddingHorizontal: spacing.sm,
+    },
+    autoScrollControls: {
+      flex: 1,
+      flexDirection: "row",
+      alignItems: "center",
+      justifyContent: "flex-end",
+      gap: 10,
+      minWidth: 0,
+      marginLeft: 4,
     },
     autoScrollLabel: {
       color: colors.textMuted,
       fontWeight: "700",
-      fontSize: 13,
+      fontSize: 11,
       flexShrink: 0,
     },
     autoScrollSwitch: {
-      transform: [{ scaleX: 0.95 }, { scaleY: 0.95 }],
+      transform: [{ scaleX: 0.82 }, { scaleY: 0.82 }],
     },
-    autoScrollSlider: { flex: 1, height: 32, minWidth: 80 },
+    autoScrollSlider: {
+      flex: 1,
+      height: 22,
+      minWidth: 48,
+      maxWidth: 120,
+      marginHorizontal: 4,
+    },
     speedStepBtn: {
       backgroundColor: colors.bgElevated,
-      borderRadius: 8,
-      padding: 6,
+      borderRadius: 6,
+      padding: 4,
+      marginHorizontal: 2,
     },
     speedValue: {
       color: colors.text,
       fontWeight: "800",
-      fontSize: 14,
+      fontSize: 12,
       minWidth: 22,
       textAlign: "center",
+      marginHorizontal: 2,
     },
     fontRow: { flexDirection: "row", gap: 16, flexShrink: 0 },
     fontBtn: {
