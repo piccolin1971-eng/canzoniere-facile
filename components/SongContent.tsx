@@ -1,6 +1,6 @@
 import { Platform, StyleSheet, Text, View } from "react-native";
 import { memo, useMemo } from "react";
-import { useSettings } from "@/src/SettingsContext";
+import { useSettings, type SongViewMode } from "@/src/SettingsContext";
 import { resolveBodyFont } from "@/src/fontFamily";
 import type { AppColors } from "@/src/themeColors";
 import { spacing } from "@/src/theme";
@@ -12,6 +12,7 @@ type Props = {
   song: Song;
   fontSize: number;
   transposeSemis?: number;
+  viewMode?: SongViewMode;
 };
 
 type DisplayBlock = { type: LineType; text: string };
@@ -37,7 +38,7 @@ function buildDisplayBlocks(lines: SongLine[], transposeSemis: number): DisplayB
   return blocks;
 }
 
-function SongContentInner({ song, fontSize, transposeSemis = 0 }: Props) {
+function SongContentInner({ song, fontSize, transposeSemis = 0, viewMode = "both" }: Props) {
   const { colors, fontFamilyId, isBold } = useSettings();
   const bodyFont = resolveBodyFont(fontFamilyId, isBold);
   const styles = useMemo(() => makeStyles(colors), [colors]);
@@ -49,10 +50,12 @@ function SongContentInner({ song, fontSize, transposeSemis = 0 }: Props) {
     fontWeight: bodyFont.fontWeight,
   } as const;
 
-  const blocks = useMemo(
-    () => buildDisplayBlocks(song.lines, transposeSemis),
-    [song.lines, transposeSemis],
-  );
+  const blocks = useMemo(() => {
+    const all = buildDisplayBlocks(song.lines, transposeSemis);
+    if (viewMode === "both") return all;
+    if (viewMode === "lyrics") return all.filter((b) => b.type === "lyrics" || b.type === "note");
+    return all.filter((b) => b.type === "chords");
+  }, [song.lines, transposeSemis, viewMode]);
 
   return (
     <View style={styles.wrap}>

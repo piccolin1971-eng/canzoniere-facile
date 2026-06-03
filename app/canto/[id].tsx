@@ -27,6 +27,7 @@ import {
   FONT_MAX,
   FONT_MIN,
   useSettings,
+  type SongViewMode,
 } from "@/src/SettingsContext";
 import { formatTransposeLabel } from "@/src/transpose";
 import { formatSongNavLabel, getSongVariantLabel } from "@/src/songDisplay";
@@ -77,6 +78,8 @@ export default function CantoScreen() {
     autoScrollEnabled,
     autoScrollDelaySec,
     autoScrollPxPerSec,
+    songViewMode,
+    setSongViewMode,
   } = useSettings();
   const { getResolvedSong, isEdited, resetEdit } = useSongEdits();
   const { getSavedTranspose, saveTranspose, resetTranspose, purgeSong, getActiveSetlist } =
@@ -301,11 +304,30 @@ export default function CantoScreen() {
   return (
     <View style={styles.root}>
       <View style={styles.fixedToolbar}>
-        {(getSongVariantLabel(song) ||
-          isEdited(song.id) ||
-          song.isCustom ||
-          song.audioUrl ||
-          song.scoreUrl) && (
+        {(song.audioUrl || song.scoreUrl) ? (
+          <View style={styles.mediaBanner}>
+            {song.audioUrl ? (
+              <Pressable
+                style={[styles.mediaBannerBtn, styles.mediaBannerBtnListen]}
+                onPress={() => Linking.openURL(song.audioUrl!)}
+              >
+                <Ionicons name="play-circle" size={32} color="#FFF" />
+                <Text style={styles.mediaBannerLabel}>Ascolta</Text>
+              </Pressable>
+            ) : null}
+            {song.scoreUrl ? (
+              <Pressable
+                style={[styles.mediaBannerBtn, styles.mediaBannerBtnScore]}
+                onPress={() => Linking.openURL(song.scoreUrl!)}
+              >
+                <Ionicons name="document-text" size={28} color="#FFF" />
+                <Text style={styles.mediaBannerLabel}>Spartito</Text>
+              </Pressable>
+            ) : null}
+          </View>
+        ) : null}
+
+        {(getSongVariantLabel(song) || isEdited(song.id) || song.isCustom) && (
           <View style={styles.metaRow}>
             {getSongVariantLabel(song) ? (
               <Text style={styles.authorLine} numberOfLines={2}>
@@ -321,28 +343,27 @@ export default function CantoScreen() {
           </View>
         )}
 
-        {(song.audioUrl || song.scoreUrl) && (
-          <View style={styles.mediaLinkRow}>
-            {song.audioUrl ? (
-              <Pressable
-                style={styles.mediaLinkBtn}
-                onPress={() => Linking.openURL(song.audioUrl!)}
+        <View style={styles.viewModeRow}>
+          {(
+            [
+              { mode: "both" as SongViewMode, label: "Tutto" },
+              { mode: "lyrics" as SongViewMode, label: "Testo" },
+              { mode: "chords" as SongViewMode, label: "Accordi" },
+            ] as const
+          ).map(({ mode, label }) => (
+            <Pressable
+              key={mode}
+              style={[styles.viewModeBtn, songViewMode === mode && styles.viewModeBtnActive]}
+              onPress={() => setSongViewMode(mode)}
+            >
+              <Text
+                style={[styles.viewModeBtnText, songViewMode === mode && styles.viewModeBtnTextActive]}
               >
-                <Ionicons name="play-circle-outline" size={20} color={colors.primary} />
-                <Text style={styles.mediaLinkText}>Ascolta</Text>
-              </Pressable>
-            ) : null}
-            {song.scoreUrl ? (
-              <Pressable
-                style={styles.mediaLinkBtn}
-                onPress={() => Linking.openURL(song.scoreUrl!)}
-              >
-                <Ionicons name="document-text-outline" size={20} color={colors.primary} />
-                <Text style={styles.mediaLinkText}>Spartito</Text>
-              </Pressable>
-            ) : null}
-          </View>
-        )}
+                {label}
+              </Text>
+            </Pressable>
+          ))}
+        </View>
 
         <View style={styles.toolbarRow}>
           <View style={styles.transposeInline}>
@@ -441,7 +462,12 @@ export default function CantoScreen() {
           containerHeightRef.current = e.nativeEvent.layout.height;
         }}
       >
-        <SongContent song={song} fontSize={fontSize} transposeSemis={previewTranspose} />
+        <SongContent
+          song={song}
+          fontSize={fontSize}
+          transposeSemis={previewTranspose}
+          viewMode={songViewMode}
+        />
       </ScrollView>
       <View style={styles.nav}>
         <Pressable
@@ -514,25 +540,56 @@ function makeStyles(colors: AppColors) {
       gap: 8,
       marginBottom: spacing.sm,
     },
-    mediaLinkRow: {
+    mediaBanner: {
       flexDirection: "row",
-      flexWrap: "wrap",
-      gap: spacing.md,
+      gap: spacing.sm,
       marginBottom: spacing.sm,
     },
-    mediaLinkBtn: {
+    mediaBannerBtn: {
+      flex: 1,
       flexDirection: "row",
       alignItems: "center",
+      justifyContent: "center",
+      gap: 10,
+      paddingVertical: 14,
+      paddingHorizontal: spacing.md,
+      borderRadius: 14,
+    },
+    mediaBannerBtnListen: {
+      backgroundColor: colors.primary,
+    },
+    mediaBannerBtnScore: {
+      backgroundColor: colors.chordAlt,
+    },
+    mediaBannerLabel: {
+      color: "#FFF",
+      fontSize: 17,
+      fontWeight: "800",
+    },
+    viewModeRow: {
+      flexDirection: "row",
       gap: 6,
-      paddingVertical: 6,
-      paddingHorizontal: 10,
-      borderRadius: 8,
+      marginBottom: spacing.sm,
+    },
+    viewModeBtn: {
+      flex: 1,
+      paddingVertical: 8,
+      borderRadius: 10,
       borderWidth: 1,
       borderColor: colors.border,
+      backgroundColor: colors.bgElevated,
+      alignItems: "center",
     },
-    mediaLinkText: {
-      fontSize: 15,
-      fontWeight: "600",
+    viewModeBtnActive: {
+      borderColor: colors.primary,
+      backgroundColor: colors.primary + "22",
+    },
+    viewModeBtnText: {
+      color: colors.textMuted,
+      fontWeight: "700",
+      fontSize: 13,
+    },
+    viewModeBtnTextActive: {
       color: colors.primary,
     },
     toolbarRow: {

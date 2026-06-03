@@ -6,6 +6,7 @@ import { AppReadyGate } from "@/components/AppReadyGate";
 import { ThemeStack } from "@/components/ThemeStack";
 import { LibraryProvider } from "@/src/LibraryContext";
 import { loadIconFonts } from "@/src/fontLoader";
+import { KeepAwakeGate } from "@/components/KeepAwakeGate";
 import { SettingsProvider } from "@/src/SettingsContext";
 import { SongCatalogProvider } from "@/src/SongCatalogContext";
 import { SongEditsProvider } from "@/src/SongEditsContext";
@@ -27,6 +28,7 @@ export default function RootLayout() {
   return (
     <GestureHandlerRootView style={{ flex: 1 }}>
       <SettingsProvider>
+        <KeepAwakeGate />
         <SongCatalogProvider>
           <SongEditsProvider>
             <LibraryProvider>

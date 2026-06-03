@@ -2,7 +2,7 @@
   "expo": {
     "name": "Canzoniere Facile",
     "slug": "canzoniere-act",
-    "version": "1.0.5",
+    "version": "1.0.6",
     "orientation": "portrait",
     "icon": "./assets/images/icon.png",
     "scheme": "canzoniereact",
@@ -12,7 +12,7 @@
     },
     "android": {
       "package": "com.act.canzonierefacile",
-      "versionCode": 6,
+      "versionCode": 7,
       "adaptiveIcon": {
         "backgroundColor": "#E6F4FE",
         "foregroundImage": "./assets/images/android-icon-foreground.png",

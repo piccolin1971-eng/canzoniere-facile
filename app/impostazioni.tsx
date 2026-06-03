@@ -16,11 +16,14 @@ import {
   PARCHMENT_TONE_MAX,
   PARCHMENT_TONE_MIN,
   useSettings,
+  type SongViewMode,
 } from "@/src/SettingsContext";
 import { FONT_OPTIONS, resolveBodyFont } from "@/src/fontFamily";
 import type { AppColors } from "@/src/themeColors";
 import { spacing } from "@/src/theme";
 import { celebraFacilePreviewUrl, openCelebraFacilePreview } from "@/src/celebraPreviewLink";
+import { SONGS } from "@/src/songs/index";
+import { useSongCatalog } from "@/src/SongCatalogContext";
 
 const LYRIC_SWATCHES = ["#000000", "#111111", "#2C2C2C", "#1A237E", "#4A148C", "#1B5E20", "#FFFFFF", "#F4F4F8"];
 const CHORD_SWATCHES = ["#FFB74D", "#FF6B4A", "#E65100", "#BF360C", "#4DD0E1", "#00838F", "#7C4DFF", "#00E676"];
@@ -94,8 +97,13 @@ export default function ImpostazioniScreen() {
     setAutoScrollDelaySec,
     autoScrollPxPerSec,
     setAutoScrollPxPerSec,
+    keepScreenAwake,
+    setKeepScreenAwake,
+    songViewMode,
+    setSongViewMode,
     colors,
   } = useSettings();
+  const { totalCount } = useSongCatalog();
 
   const styles = useMemo(() => makeStyles(colors), [colors]);
   const appVersion = Constants.expoConfig?.version ?? "—";
@@ -275,6 +283,54 @@ export default function ImpostazioniScreen() {
         </View>
 
         <View style={styles.section}>
+          <Text style={styles.sectionTitle}>Visualizzazione canto</Text>
+          <Text style={styles.sectionDesc}>
+            Cosa mostrare di default nella schermata del canto (puoi cambiarlo anche lì).
+          </Text>
+          <View style={styles.viewModeRow}>
+            {(
+              [
+                { mode: "both" as SongViewMode, label: "Tutto" },
+                { mode: "lyrics" as SongViewMode, label: "Solo testo" },
+                { mode: "chords" as SongViewMode, label: "Solo accordi" },
+              ] as const
+            ).map(({ mode, label }) => (
+              <Pressable
+                key={mode}
+                style={[styles.viewModeBtn, songViewMode === mode && styles.viewModeBtnActive]}
+                onPress={() => setSongViewMode(mode)}
+              >
+                <Text
+                  style={[
+                    styles.viewModeBtnText,
+                    songViewMode === mode && styles.viewModeBtnTextActive,
+                  ]}
+                >
+                  {label}
+                </Text>
+              </Pressable>
+            ))}
+          </View>
+        </View>
+
+        <View style={styles.section}>
+          <View style={styles.switchRow}>
+            <View style={{ flex: 1 }}>
+              <Text style={styles.sectionTitle}>Schermo sempre acceso</Text>
+              <Text style={styles.sectionDesc}>
+                Evita che il tablet si spenga mentre l&apos;app è aperta (utile in messa o prova).
+              </Text>
+            </View>
+            <Switch
+              value={keepScreenAwake}
+              onValueChange={setKeepScreenAwake}
+              trackColor={{ false: colors.border, true: colors.primary }}
+              thumbColor="#FFFFFF"
+            />
+          </View>
+        </View>
+
+        <View style={styles.section}>
           <View style={styles.switchRow}>
             <View style={{ flex: 1 }}>
               <Text style={styles.sectionTitle}>Auto-scroll</Text>
@@ -367,6 +423,9 @@ export default function ImpostazioniScreen() {
           </Text>
           <Text style={styles.versionInfo} testID="app-version">
             Versione {appVersion} (build {buildNumber})
+          </Text>
+          <Text style={styles.catalogInfo} testID="catalog-info">
+            Catalogo: {SONGS.length} canti{totalCount > SONGS.length ? ` (+${totalCount - SONGS.length} tuoi)` : ""}
           </Text>
         </View>
       </ScrollView>
@@ -477,5 +536,27 @@ function makeStyles(colors: AppColors) {
       marginTop: spacing.md,
       fontWeight: "700",
     },
+    catalogInfo: {
+      color: colors.textMuted,
+      fontSize: 14,
+      marginTop: 6,
+      fontWeight: "600",
+    },
+    viewModeRow: { flexDirection: "row", gap: 8, marginTop: spacing.md },
+    viewModeBtn: {
+      flex: 1,
+      paddingVertical: 10,
+      borderRadius: 10,
+      borderWidth: 1,
+      borderColor: colors.border,
+      backgroundColor: colors.bgElevated,
+      alignItems: "center",
+    },
+    viewModeBtnActive: {
+      borderColor: colors.primary,
+      backgroundColor: colors.primary + "22",
+    },
+    viewModeBtnText: { color: colors.textMuted, fontWeight: "700", fontSize: 13 },
+    viewModeBtnTextActive: { color: colors.primary },
   });
 }

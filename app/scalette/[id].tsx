@@ -19,7 +19,13 @@ import { useSongEdits } from "@/src/SongEditsContext";
 import { useSettings } from "@/src/SettingsContext";
 import type { AppColors } from "@/src/themeColors";
 import { spacing } from "@/src/theme";
-import { formatSongNavLabel, getSongListDetail } from "@/src/songDisplay";
+import { getSongListDetail } from "@/src/songDisplay";
+import { getLiturgicalMomentThemes } from "@/src/themeRules";
+import type { Song } from "@/src/types";
+
+type SetlistRow =
+  | { type: "song"; id: string; song: Song }
+  | { type: "missing"; id: string; songId: string };
 
 export default function ScalettaDetailScreen() {
   const params = useLocalSearchParams<{ id: string | string[] }>();
@@ -55,12 +61,25 @@ export default function ScalettaDetailScreen() {
     }
   }, [setlist?.id, activeSetlistId, setActiveSetlistId]);
 
-  const songs = useMemo(() => {
+  const rows = useMemo((): SetlistRow[] => {
     if (!setlist) return [];
-    return setlist.songIds
-      .map((sid) => getResolvedSong(sid) ?? getBaseSong(sid))
-      .filter((song): song is Song => Boolean(song));
+    return setlist.songIds.map((songId) => {
+      const song = getResolvedSong(songId) ?? getBaseSong(songId);
+      return song
+        ? { type: "song", id: songId, song }
+        : { type: "missing", id: songId, songId };
+    });
   }, [setlist, getResolvedSong, getBaseSong]);
+
+  const missingCount = useMemo(
+    () => rows.filter((r) => r.type === "missing").length,
+    [rows],
+  );
+
+  const songs = useMemo(
+    () => rows.filter((r): r is Extract<SetlistRow, { type: "song" }> => r.type === "song").map((r) => r.song),
+    [rows],
+  );
 
   const saveName = useCallback(async () => {
     if (!setlist) return;
@@ -141,6 +160,17 @@ export default function ScalettaDetailScreen() {
           ))}
         </View>
 
+        {missingCount > 0 && (
+          <View style={styles.missingBanner}>
+            <Ionicons name="warning-outline" size={20} color={colors.accent} />
+            <Text style={styles.missingBannerText}>
+              {missingCount === 1
+                ? "1 canto non più disponibile nel catalogo"
+                : `${missingCount} canti non più disponibili nel catalogo`}
+            </Text>
+          </View>
+        )}
+
         {songs.length > 0 && (
           <Text style={styles.reorderHint}>
             Tieni premuto ≡ e trascina, oppure usa le frecce
@@ -156,15 +186,37 @@ export default function ScalettaDetailScreen() {
       songs.length,
       styles,
       colors.textMuted,
+      missingCount,
       saveName,
       router,
     ],
   );
 
   const renderSongRow = useCallback(
-    ({ item: song, drag, isActive, getIndex }: RenderItemParams<Song>) => {
+    ({ item, drag, isActive, getIndex }: RenderItemParams<SetlistRow>) => {
       if (!setlist) return null;
       const index = getIndex() ?? 0;
+
+      if (item.type === "missing") {
+        return (
+          <View style={styles.missingRow}>
+            <View style={styles.missingRowBody}>
+              <Text style={styles.missingRowTitle}>Canto non più disponibile</Text>
+              <Text style={styles.missingRowId} numberOfLines={1}>
+                {item.songId}
+              </Text>
+            </View>
+            <Pressable
+              style={styles.missingRemoveBtn}
+              onPress={() => removeFromSetlist(setlist.id, item.songId)}
+            >
+              <Text style={styles.missingRemoveText}>Rimuovi</Text>
+            </Pressable>
+          </View>
+        );
+      }
+
+      const song = item.song;
       return (
         <ScaleDecorator>
           <View style={[styles.row, isActive && styles.rowDragging]}>
@@ -186,9 +238,9 @@ export default function ScalettaDetailScreen() {
                 <Ionicons name="chevron-up" size={22} color={colors.text} />
               </Pressable>
               <Pressable
-                disabled={index === songs.length - 1}
+                disabled={index === rows.length - 1}
                 onPress={() => moveInSetlist(setlist.id, song.id, "down")}
-                style={index === songs.length - 1 && styles.orderDisabled}
+                style={index === rows.length - 1 && styles.orderDisabled}
               >
                 <Ionicons name="chevron-down" size={22} color={colors.text} />
               </Pressable>
@@ -227,7 +279,7 @@ export default function ScalettaDetailScreen() {
         </ScaleDecorator>
       );
     },
-    [styles, colors, setlist, songs.length, moveInSetlist, removeFromSetlist, router],
+    [styles, colors, setlist, rows.length, moveInSetlist, removeFromSetlist, router],
   );
 
   if (!setlist) {
@@ -241,12 +293,12 @@ export default function ScalettaDetailScreen() {
   return (
     <View style={styles.root}>
       <DraggableFlatList
-        data={songs}
-        keyExtractor={(song) => song.id}
+        data={rows}
+        keyExtractor={(row) => row.id}
         onDragEnd={({ data }) => {
           void reorderSetlist(
             setlist.id,
-            data.map((song) => song.id),
+            data.map((row) => (row.type === "song" ? row.song.id : row.songId)),
           );
         }}
         renderItem={renderSongRow}
@@ -386,5 +438,40 @@ function makeStyles(colors: AppColors) {
     rowTitle: { color: colors.text, fontSize: 16, fontWeight: "700" },
     rowVariant: { color: colors.chord, fontSize: 13, fontWeight: "700", marginTop: 2, lineHeight: 17 },
     rowMeta: { color: colors.textMuted, fontSize: 11, marginTop: 2, fontWeight: "600" },
+    missingBanner: {
+      flexDirection: "row",
+      alignItems: "center",
+      gap: 8,
+      backgroundColor: colors.accent + "18",
+      borderRadius: 10,
+      padding: spacing.sm,
+      marginBottom: spacing.md,
+      borderWidth: 1,
+      borderColor: colors.accent + "44",
+    },
+    missingBannerText: { flex: 1, color: colors.text, fontSize: 13, fontWeight: "600", lineHeight: 18 },
+    missingRow: {
+      flexDirection: "row",
+      alignItems: "center",
+      backgroundColor: colors.accent + "12",
+      borderRadius: 12,
+      padding: spacing.sm,
+      marginBottom: spacing.sm,
+      borderWidth: 1,
+      borderColor: colors.accent + "55",
+      gap: spacing.sm,
+    },
+    missingRowBody: { flex: 1 },
+    missingRowTitle: { color: colors.accent, fontWeight: "800", fontSize: 14 },
+    missingRowId: { color: colors.textMuted, fontSize: 11, marginTop: 2 },
+    missingRemoveBtn: {
+      backgroundColor: colors.bgElevated,
+      paddingHorizontal: 12,
+      paddingVertical: 8,
+      borderRadius: 8,
+      borderWidth: 1,
+      borderColor: colors.border,
+    },
+    missingRemoveText: { color: colors.text, fontWeight: "700", fontSize: 13 },
   });
 }

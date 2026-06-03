@@ -20,6 +20,8 @@ import {
 import { ensureFontFamilyLoaded } from "./fontLoader";
 import { FontFamilyId, getFontFamilyString } from "./fontFamily";
 
+export type SongViewMode = "both" | "lyrics" | "chords";
+
 interface SettingsState {
   theme: ThemeMode;
   parchmentTone: number;
@@ -32,6 +34,8 @@ interface SettingsState {
   autoScrollEnabled: boolean;
   autoScrollDelaySec: number;
   autoScrollPxPerSec: number;
+  keepScreenAwake: boolean;
+  songViewMode: SongViewMode;
   setTheme: (t: ThemeMode) => void;
   setParchmentTone: (n: number) => void;
   setCustomLyricColor: (c: string | null) => void;
@@ -42,6 +46,8 @@ interface SettingsState {
   setAutoScrollEnabled: (v: boolean) => void;
   setAutoScrollDelaySec: (n: number) => void;
   setAutoScrollPxPerSec: (n: number) => void;
+  setKeepScreenAwake: (v: boolean) => void;
+  setSongViewMode: (m: SongViewMode) => void;
   recentIds: string[];
   pushRecent: (id: string) => void;
   colors: AppColors;
@@ -74,6 +80,8 @@ type PersistedSettings = {
   autoScrollEnabled: boolean;
   autoScrollDelaySec: number;
   autoScrollPxPerSec: number;
+  keepScreenAwake: boolean;
+  songViewMode: SongViewMode;
   recentIds: string[];
 };
 
@@ -88,6 +96,8 @@ export function SettingsProvider({ children }: { children: ReactNode }) {
   const [autoScrollEnabled, setAutoScrollEnabledState] = useState(false);
   const [autoScrollDelaySec, setAutoScrollDelaySecState] = useState(AUTO_SCROLL_DELAY_DEFAULT);
   const [autoScrollPxPerSec, setAutoScrollPxPerSecState] = useState(AUTO_SCROLL_SPEED_DEFAULT);
+  const [keepScreenAwake, setKeepScreenAwakeState] = useState(false);
+  const [songViewMode, setSongViewModeState] = useState<SongViewMode>("both");
   const [recentIds, setRecentIds] = useState<string[]>([]);
   const [loaded, setLoaded] = useState(false);
 
@@ -102,6 +112,8 @@ export function SettingsProvider({ children }: { children: ReactNode }) {
     autoScrollEnabled,
     autoScrollDelaySec,
     autoScrollPxPerSec,
+    keepScreenAwake,
+    songViewMode,
     recentIds,
   });
   stateRef.current = {
@@ -115,6 +127,8 @@ export function SettingsProvider({ children }: { children: ReactNode }) {
     autoScrollEnabled,
     autoScrollDelaySec,
     autoScrollPxPerSec,
+    keepScreenAwake,
+    songViewMode,
     recentIds,
   };
 
@@ -157,6 +171,12 @@ export function SettingsProvider({ children }: { children: ReactNode }) {
             setAutoScrollPxPerSecState(
               clamp(Math.round(s.autoScrollPxPerSec), AUTO_SCROLL_SPEED_MIN, AUTO_SCROLL_SPEED_MAX),
             );
+          }
+          if (typeof s.keepScreenAwake === "boolean") {
+            setKeepScreenAwakeState(s.keepScreenAwake);
+          }
+          if (s.songViewMode === "both" || s.songViewMode === "lyrics" || s.songViewMode === "chords") {
+            setSongViewModeState(s.songViewMode);
           }
           if (Array.isArray(s.recentIds)) setRecentIds(s.recentIds.slice(0, 12));
         }
@@ -259,6 +279,22 @@ export function SettingsProvider({ children }: { children: ReactNode }) {
     [persist],
   );
 
+  const setKeepScreenAwake = useCallback(
+    (v: boolean) => {
+      setKeepScreenAwakeState(v);
+      persist({ keepScreenAwake: v });
+    },
+    [persist],
+  );
+
+  const setSongViewMode = useCallback(
+    (m: SongViewMode) => {
+      setSongViewModeState(m);
+      persist({ songViewMode: m });
+    },
+    [persist],
+  );
+
   const pushRecent = useCallback(
     (id: string) => {
       setRecentIds((prev) => {
@@ -293,6 +329,8 @@ export function SettingsProvider({ children }: { children: ReactNode }) {
         autoScrollEnabled,
         autoScrollDelaySec,
         autoScrollPxPerSec,
+        keepScreenAwake,
+        songViewMode,
         setTheme,
         setParchmentTone,
         setCustomLyricColor,
@@ -303,6 +341,8 @@ export function SettingsProvider({ children }: { children: ReactNode }) {
         setAutoScrollEnabled,
         setAutoScrollDelaySec,
         setAutoScrollPxPerSec,
+        setKeepScreenAwake,
+        setSongViewMode,
         recentIds,
         pushRecent,
         colors,
