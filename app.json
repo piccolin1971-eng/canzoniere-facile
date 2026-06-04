@@ -2,7 +2,7 @@
   "expo": {
     "name": "Canzoniere Facile",
     "slug": "canzoniere-act",
-    "version": "1.0.7",
+    "version": "1.0.8",
     "orientation": "portrait",
     "icon": "./assets/images/icon.png",
     "scheme": "canzoniereact",
@@ -12,7 +12,7 @@
     },
     "android": {
       "package": "com.act.canzonierefacile",
-      "versionCode": 8,
+      "versionCode": 9,
       "adaptiveIcon": {
         "backgroundColor": "#E6F4FE",
         "foregroundImage": "./assets/images/android-icon-foreground.png",
@@ -36,7 +36,14 @@
           "backgroundColor": "#0C0C12"
         }
       ],
-      "expo-font"
+      "expo-font",
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Consenti l'accesso alle foto per archiviare canti fotografati.",
+          "cameraPermission": "Consenti la fotocamera per acquisire canti con accordi."
+        }
+      ]
     ],
     "experiments": {
       "typedRoutes": true

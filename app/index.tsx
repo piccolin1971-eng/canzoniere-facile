@@ -1,9 +1,10 @@
-import { Ionicons, MaterialCommunityIcons } from "@expo/vector-icons";
 import { useRouter } from "expo-router";
 import { useMemo } from "react";
 import { ScrollView, StyleSheet, Text, View } from "react-native";
 import { SafeAreaView } from "react-native-safe-area-context";
 import { ActiveSetlistBanner } from "@/components/ActiveSetlistBanner";
+import { HomeHeroHeader } from "@/components/HomeHeroHeader";
+import { HomeUiZoomButtons } from "@/components/HomeUiZoomButtons";
 import { HomeTile } from "@/components/HomeTile";
 import { SongCard } from "@/components/SongCard";
 import { useSongCatalog } from "@/src/SongCatalogContext";
@@ -11,47 +12,40 @@ import { useSongEdits } from "@/src/SongEditsContext";
 import { useSettings } from "@/src/SettingsContext";
 import type { AppColors } from "@/src/themeColors";
 import { spacing } from "@/src/theme";
+import { scaledSize } from "@/src/uiScale";
 
 export default function HomeScreen() {
   const router = useRouter();
-  const { recentIds, colors } = useSettings();
+  const { recentIds, colors, homeUiScale } = useSettings();
   const { getResolvedSong } = useSongEdits();
   const { totalCount } = useSongCatalog();
   const recentSongs = recentIds.map((id) => getResolvedSong(id)).filter(Boolean);
-  const styles = useMemo(() => makeStyles(colors), [colors]);
+  const styles = useMemo(() => makeStyles(colors, homeUiScale), [colors, homeUiScale]);
 
   return (
     <SafeAreaView style={styles.safe} edges={["top"]}>
       <ScrollView contentContainerStyle={styles.scroll}>
         <View style={styles.hero}>
-          <View style={styles.heroTitleRow}>
-            <MaterialCommunityIcons
-              name="guitar-acoustic"
-              size={44}
-              color={colors.primary}
-              style={styles.heroGuitar}
-            />
-            <View style={styles.heroTextCol}>
-              <Text style={styles.heroTitle}>Canzoniere Facile</Text>
-              <Text style={styles.heroSub}>{totalCount} canti</Text>
-            </View>
-            <MaterialCommunityIcons
-              name="guitar-electric"
-              size={44}
-              color={colors.accent}
-              style={styles.heroGuitar}
-            />
-          </View>
+          <HomeHeroHeader
+            colors={colors}
+            uiScale={homeUiScale}
+            title="Canzoniere Facile"
+            songCount={totalCount}
+          />
         </View>
 
-        <ActiveSetlistBanner />
+        <View style={styles.setlistRow}>
+          <ActiveSetlistBanner compact uiScale={homeUiScale} />
+          <HomeUiZoomButtons />
+        </View>
 
         <View style={styles.grid}>
           <HomeTile
             title="Cerca"
-            subtitle="Titolo o codice"
+            subtitle="Titolo o testo"
             icon="search"
             color={colors.accent}
+            uiScale={homeUiScale}
             onPress={() => router.push("/cerca")}
           />
           <HomeTile
@@ -59,6 +53,7 @@ export default function HomeScreen() {
             subtitle="Ordine alfabetico"
             icon="text"
             color={colors.chordAlt}
+            uiScale={homeUiScale}
             onPress={() => router.push("/alfabeto")}
           />
           <HomeTile
@@ -66,6 +61,7 @@ export default function HomeScreen() {
             subtitle="Kyrie, Gloria, Penitenza"
             icon="pricetags"
             color="#FF8A65"
+            uiScale={homeUiScale}
             onPress={() => router.push("/temi")}
           />
           <HomeTile
@@ -73,6 +69,7 @@ export default function HomeScreen() {
             subtitle="Canti a portata di mano"
             icon="star"
             color="#FFC107"
+            uiScale={homeUiScale}
             onPress={() => router.push("/preferiti")}
           />
           <HomeTile
@@ -80,6 +77,7 @@ export default function HomeScreen() {
             subtitle="Domenica, feriale…"
             icon="list"
             color={colors.primary}
+            uiScale={homeUiScale}
             onPress={() => router.push("/scalette")}
           />
           <HomeTile
@@ -87,6 +85,7 @@ export default function HomeScreen() {
             subtitle="Incolla o importa file"
             icon="add-circle-outline"
             color={colors.success}
+            uiScale={homeUiScale}
             onPress={() => router.push("/aggiungi-canto")}
           />
           <HomeTile
@@ -94,6 +93,7 @@ export default function HomeScreen() {
             subtitle="Tema, colori, testo"
             icon="settings-outline"
             color={colors.success}
+            uiScale={homeUiScale}
             onPress={() => router.push("/impostazioni")}
           />
         </View>
@@ -106,6 +106,7 @@ export default function HomeScreen() {
                 <SongCard
                   key={song.id}
                   song={song}
+                  uiScale={homeUiScale}
                   onPress={() => router.push(`/canto/${song.id}`)}
                 />
               ) : null,
@@ -117,46 +118,36 @@ export default function HomeScreen() {
   );
 }
 
-function makeStyles(colors: AppColors) {
+function makeStyles(colors: AppColors, uiScale: number) {
+  const s = (n: number) => scaledSize(n, uiScale);
   return StyleSheet.create({
     safe: { flex: 1, backgroundColor: colors.bg },
-    scroll: { padding: spacing.md, paddingBottom: spacing.xl },
+    scroll: { padding: s(spacing.md), paddingBottom: s(spacing.xl) },
     hero: {
       alignItems: "center",
-      paddingVertical: spacing.lg,
-      marginBottom: spacing.md,
+      paddingVertical: s(spacing.lg),
+      marginBottom: s(spacing.md),
     },
-    heroTitleRow: {
+    setlistRow: {
       flexDirection: "row",
-      alignItems: "center",
-      justifyContent: "center",
-      gap: spacing.md,
-      width: "100%",
+      alignItems: "stretch",
+      gap: s(spacing.sm),
+      marginBottom: s(spacing.md),
     },
-    heroGuitar: { flexShrink: 0 },
-    heroTextCol: { flex: 1, alignItems: "center", minWidth: 0 },
-    heroTitle: {
-      color: colors.text,
-      fontSize: 30,
-      fontWeight: "900",
-      letterSpacing: -0.5,
-      textAlign: "center",
-    },
-    heroSub: { color: colors.textMuted, fontSize: 15, marginTop: 6, textAlign: "center" },
     grid: {
       flexDirection: "row",
       flexWrap: "wrap",
       justifyContent: "space-between",
-      rowGap: spacing.sm,
-      columnGap: spacing.sm,
-      marginBottom: spacing.lg,
+      rowGap: s(spacing.sm),
+      columnGap: s(spacing.sm),
+      marginBottom: s(spacing.lg),
     },
-    section: { marginTop: spacing.sm },
+    section: { marginTop: s(spacing.sm) },
     sectionTitle: {
       color: colors.text,
-      fontSize: 20,
+      fontSize: s(20),
       fontWeight: "800",
-      marginBottom: spacing.md,
+      marginBottom: s(spacing.md),
     },
   });
 }

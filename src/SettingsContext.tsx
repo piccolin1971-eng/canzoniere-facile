@@ -28,6 +28,7 @@ interface SettingsState {
   customLyricColor: string | null;
   customChordColor: string | null;
   fontSize: number;
+  homeUiScale: number;
   fontFamilyId: FontFamilyId;
   fontFamily: string | undefined;
   isBold: boolean;
@@ -35,18 +36,21 @@ interface SettingsState {
   autoScrollDelaySec: number;
   autoScrollPxPerSec: number;
   keepScreenAwake: boolean;
+  photoAutoOptimize: boolean;
   songViewMode: SongViewMode;
   setTheme: (t: ThemeMode) => void;
   setParchmentTone: (n: number) => void;
   setCustomLyricColor: (c: string | null) => void;
   setCustomChordColor: (c: string | null) => void;
   setFontSize: (n: number) => void;
+  setHomeUiScale: (n: number) => void;
   setFontFamilyId: (id: FontFamilyId) => void;
   setIsBold: (v: boolean) => void;
   setAutoScrollEnabled: (v: boolean) => void;
   setAutoScrollDelaySec: (n: number) => void;
   setAutoScrollPxPerSec: (n: number) => void;
   setKeepScreenAwake: (v: boolean) => void;
+  setPhotoAutoOptimize: (v: boolean) => void;
   setSongViewMode: (m: SongViewMode) => void;
   recentIds: string[];
   pushRecent: (id: string) => void;
@@ -55,6 +59,10 @@ interface SettingsState {
 
 const FONT_MIN = 16;
 const FONT_MAX = 40;
+const HOME_UI_SCALE_MIN = 0.78;
+const HOME_UI_SCALE_MAX = 1;
+const HOME_UI_SCALE_DEFAULT = 1;
+const HOME_UI_SCALE_STEP = 0.04;
 const AUTO_SCROLL_DELAY_MIN = 3;
 const AUTO_SCROLL_DELAY_MAX = 10;
 const AUTO_SCROLL_DELAY_DEFAULT = 7;
@@ -75,12 +83,14 @@ type PersistedSettings = {
   customLyricColor: string | null;
   customChordColor: string | null;
   fontSize: number;
+  homeUiScale: number;
   fontFamilyId: FontFamilyId;
   isBold: boolean;
   autoScrollEnabled: boolean;
   autoScrollDelaySec: number;
   autoScrollPxPerSec: number;
   keepScreenAwake: boolean;
+  photoAutoOptimize: boolean;
   songViewMode: SongViewMode;
   recentIds: string[];
 };
@@ -91,12 +101,14 @@ export function SettingsProvider({ children }: { children: ReactNode }) {
   const [customLyricColor, setCustomLyricColorState] = useState<string | null>(null);
   const [customChordColor, setCustomChordColorState] = useState<string | null>(null);
   const [fontSize, setFontSizeState] = useState(22);
+  const [homeUiScale, setHomeUiScaleState] = useState(HOME_UI_SCALE_DEFAULT);
   const [fontFamilyId, setFontFamilyIdState] = useState<FontFamilyId>("system");
   const [isBold, setIsBoldState] = useState(false);
   const [autoScrollEnabled, setAutoScrollEnabledState] = useState(false);
   const [autoScrollDelaySec, setAutoScrollDelaySecState] = useState(AUTO_SCROLL_DELAY_DEFAULT);
   const [autoScrollPxPerSec, setAutoScrollPxPerSecState] = useState(AUTO_SCROLL_SPEED_DEFAULT);
-  const [keepScreenAwake, setKeepScreenAwakeState] = useState(false);
+  const [keepScreenAwake, setKeepScreenAwakeState] = useState(true);
+  const [photoAutoOptimize, setPhotoAutoOptimizeState] = useState(true);
   const [songViewMode, setSongViewModeState] = useState<SongViewMode>("both");
   const [recentIds, setRecentIds] = useState<string[]>([]);
   const [loaded, setLoaded] = useState(false);
@@ -107,12 +119,14 @@ export function SettingsProvider({ children }: { children: ReactNode }) {
     customLyricColor,
     customChordColor,
     fontSize,
+    homeUiScale,
     fontFamilyId,
     isBold,
     autoScrollEnabled,
     autoScrollDelaySec,
     autoScrollPxPerSec,
     keepScreenAwake,
+    photoAutoOptimize,
     songViewMode,
     recentIds,
   });
@@ -122,12 +136,14 @@ export function SettingsProvider({ children }: { children: ReactNode }) {
     customLyricColor,
     customChordColor,
     fontSize,
+    homeUiScale,
     fontFamilyId,
     isBold,
     autoScrollEnabled,
     autoScrollDelaySec,
     autoScrollPxPerSec,
     keepScreenAwake,
+    photoAutoOptimize,
     songViewMode,
     recentIds,
   };
@@ -153,6 +169,9 @@ export function SettingsProvider({ children }: { children: ReactNode }) {
           if (typeof s.fontSize === "number") {
             setFontSizeState(clamp(s.fontSize, FONT_MIN, FONT_MAX));
           }
+          if (typeof s.homeUiScale === "number") {
+            setHomeUiScaleState(clamp(s.homeUiScale, HOME_UI_SCALE_MIN, HOME_UI_SCALE_MAX));
+          }
           if (FONT_FAMILY_IDS.includes(s.fontFamilyId)) {
             setFontFamilyIdState(s.fontFamilyId);
           }
@@ -174,6 +193,9 @@ export function SettingsProvider({ children }: { children: ReactNode }) {
           }
           if (typeof s.keepScreenAwake === "boolean") {
             setKeepScreenAwakeState(s.keepScreenAwake);
+          }
+          if (typeof s.photoAutoOptimize === "boolean") {
+            setPhotoAutoOptimizeState(s.photoAutoOptimize);
           }
           if (s.songViewMode === "both" || s.songViewMode === "lyrics") {
             setSongViewModeState(s.songViewMode);
@@ -237,6 +259,15 @@ export function SettingsProvider({ children }: { children: ReactNode }) {
     [persist],
   );
 
+  const setHomeUiScale = useCallback(
+    (n: number) => {
+      const v = clamp(Math.round(n * 100) / 100, HOME_UI_SCALE_MIN, HOME_UI_SCALE_MAX);
+      setHomeUiScaleState(v);
+      persist({ homeUiScale: v });
+    },
+    [persist],
+  );
+
   const setFontFamilyId = useCallback(
     (id: FontFamilyId) => {
       void ensureFontFamilyLoaded(id).finally(() => {
@@ -289,6 +320,14 @@ export function SettingsProvider({ children }: { children: ReactNode }) {
     [persist],
   );
 
+  const setPhotoAutoOptimize = useCallback(
+    (v: boolean) => {
+      setPhotoAutoOptimizeState(v);
+      persist({ photoAutoOptimize: v });
+    },
+    [persist],
+  );
+
   const setSongViewMode = useCallback(
     (m: SongViewMode) => {
       setSongViewModeState(m);
@@ -325,6 +364,7 @@ export function SettingsProvider({ children }: { children: ReactNode }) {
         customLyricColor,
         customChordColor,
         fontSize,
+        homeUiScale,
         fontFamilyId,
         fontFamily,
         isBold,
@@ -332,18 +372,21 @@ export function SettingsProvider({ children }: { children: ReactNode }) {
         autoScrollDelaySec,
         autoScrollPxPerSec,
         keepScreenAwake,
+        photoAutoOptimize,
         songViewMode,
         setTheme,
         setParchmentTone,
         setCustomLyricColor,
         setCustomChordColor,
         setFontSize,
+        setHomeUiScale,
         setFontFamilyId,
         setIsBold,
         setAutoScrollEnabled,
         setAutoScrollDelaySec,
         setAutoScrollPxPerSec,
         setKeepScreenAwake,
+        setPhotoAutoOptimize,
         setSongViewMode,
         recentIds,
         pushRecent,
@@ -364,6 +407,9 @@ export function useSettings() {
 export {
   FONT_MIN,
   FONT_MAX,
+  HOME_UI_SCALE_MIN,
+  HOME_UI_SCALE_MAX,
+  HOME_UI_SCALE_STEP,
   PARCHMENT_TONE_MIN,
   PARCHMENT_TONE_MAX,
   PARCHMENT_TONE_DEFAULT,

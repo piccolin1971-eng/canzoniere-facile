@@ -82,6 +82,6 @@ export function transposeChordLine(line: string, semitones: number): string {
 }
 
 export function formatTransposeLabel(semitones: number): string {
-  if (semitones === 0) return "Originale";
+  if (semitones === 0) return "0";
   return semitones > 0 ? `+${semitones}` : `${semitones}`;
 }

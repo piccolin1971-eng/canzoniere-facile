@@ -9,6 +9,8 @@ export type AppColors = {
   bgCard: string;
   bgElevated: string;
   border: string;
+  /** Bordo più marcato per pulsanti e controlli tattili. */
+  borderStrong: string;
   text: string;
   textMuted: string;
   accent: string;
@@ -83,7 +85,8 @@ function getDarkColors(): AppColors {
     bg: "#0C0C12",
     bgCard: "#16161F",
     bgElevated: "#1E1E2A",
-    border: "#2A2A3A",
+    border: "#3A3A50",
+    borderStrong: "#686884",
     text: "#F4F4F8",
     textMuted: "#9A9AB0",
     accent: "#FF6B4A",
@@ -102,6 +105,7 @@ function getLightColors(): AppColors {
     bgCard: "#FFFFFF",
     bgElevated: "#F2F0E9",
     border: "#D7D3C8",
+    borderStrong: "#B8B3A8",
     text: "#111111",
     textMuted: "#5C5C6A",
     accent: "#E64A19",
@@ -120,11 +124,13 @@ function getParchmentColors(tone: number): AppColors {
   const bgCard = shiftParchmentHex("#F2E6D0", delta, 80, 94);
   const bgElevated = shiftParchmentHex("#D8C8A8", delta, 68, 82);
   const border = shiftParchmentHex("#C8B89C", delta, 62, 76);
+  const borderStrong = shiftParchmentHex("#A89878", delta, 52, 66);
   return {
     bg,
     bgCard,
     bgElevated,
     border,
+    borderStrong,
     text: "#000000",
     textMuted: "#2C2C2C",
     accent: "#8B4513",

@@ -32,8 +32,8 @@ export function HomeHeaderButton({ size = 22, color }: Props) {
 
 const styles = StyleSheet.create({
   btn: {
-    paddingHorizontal: 8,
-    paddingVertical: 6,
+    paddingHorizontal: 4,
+    paddingVertical: 4,
     alignItems: "center",
     justifyContent: "center",
   },

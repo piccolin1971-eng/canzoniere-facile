@@ -53,7 +53,7 @@ function ColorSwatches({
             borderRadius: 20,
             backgroundColor: c,
             borderWidth: selected === c ? 3 : 1,
-            borderColor: selected === c ? colors.primary : colors.border,
+            borderColor: selected === c ? colors.primary : colors.borderStrong,
           }}
         />
       ))}
@@ -64,7 +64,7 @@ function ColorSwatches({
           paddingVertical: 10,
           borderRadius: 20,
           borderWidth: 1,
-          borderColor: colors.border,
+          borderColor: colors.borderStrong,
           backgroundColor: colors.bgElevated,
         }}
       >
@@ -421,7 +421,8 @@ export default function ImpostazioniScreen() {
             Canzoniere Facile per canti liturgici con accordi, scalette e ricerca rapida.
           </Text>
           <Text style={styles.versionInfo} testID="app-version">
-            Versione {appVersion} (build {buildNumber})
+            Versione {appVersion} (build {buildNumber}) ·{" "}
+            <Text style={styles.versionBy}>by AP</Text>
           </Text>
           <Text style={styles.catalogInfo} testID="catalog-info">
             Catalogo: {SONGS.length} canti{totalCount > SONGS.length ? ` (+${totalCount - SONGS.length} tuoi)` : ""}
@@ -465,11 +466,11 @@ function makeStyles(colors: AppColors) {
       paddingVertical: spacing.md,
       borderRadius: 14,
       borderWidth: 1.5,
-      borderColor: colors.border,
+      borderColor: colors.borderStrong,
       backgroundColor: colors.bgElevated,
       gap: 6,
     },
-    themeCardActive: { borderColor: colors.primary, backgroundColor: colors.primary + "18" },
+    themeCardActive: { borderColor: colors.primary, borderWidth: 2, backgroundColor: colors.primary + "18" },
     themeCardText: { color: colors.textMuted, fontSize: 13, fontWeight: "700" },
     sliderRow: { flexDirection: "row", alignItems: "center", marginTop: spacing.sm },
     sliderLabel: { color: colors.textMuted, width: 36, textAlign: "center", fontWeight: "700" },
@@ -482,7 +483,7 @@ function makeStyles(colors: AppColors) {
       paddingVertical: 10,
       borderRadius: 10,
       borderWidth: 1,
-      borderColor: colors.border,
+      borderColor: colors.borderStrong,
     },
     fontBtnDisabled: { opacity: 0.4 },
     fontBtnText: { color: colors.text, fontWeight: "800", fontSize: 18 },
@@ -503,7 +504,7 @@ function makeStyles(colors: AppColors) {
       padding: spacing.md,
       borderRadius: 14,
       borderWidth: 1,
-      borderColor: colors.border,
+      borderColor: colors.borderStrong,
       backgroundColor: colors.bgElevated,
     },
     celebraPreviewTitle: { color: colors.text, fontSize: 16, fontWeight: "700" },
@@ -511,13 +512,14 @@ function makeStyles(colors: AppColors) {
     fontFamilyList: { gap: 12, marginTop: spacing.md },
     fontFamilyCard: {
       borderWidth: 1.5,
-      borderColor: colors.border,
+      borderColor: colors.borderStrong,
       borderRadius: 14,
       padding: spacing.md,
       backgroundColor: colors.bgElevated,
     },
     fontFamilyCardActive: {
       borderColor: colors.primary,
+      borderWidth: 2,
       backgroundColor: colors.primary + "14",
     },
     fontFamilyHeader: {
@@ -535,6 +537,10 @@ function makeStyles(colors: AppColors) {
       marginTop: spacing.md,
       fontWeight: "700",
     },
+    versionBy: {
+      color: colors.primary,
+      fontWeight: "800",
+    },
     catalogInfo: {
       color: colors.textMuted,
       fontSize: 14,
@@ -547,12 +553,13 @@ function makeStyles(colors: AppColors) {
       paddingVertical: 10,
       borderRadius: 10,
       borderWidth: 1,
-      borderColor: colors.border,
+      borderColor: colors.borderStrong,
       backgroundColor: colors.bgElevated,
       alignItems: "center",
     },
     viewModeBtnActive: {
       borderColor: colors.primary,
+      borderWidth: 2,
       backgroundColor: colors.primary + "22",
     },
     viewModeBtnText: { color: colors.textMuted, fontWeight: "700", fontSize: 13 },

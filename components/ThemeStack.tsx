@@ -27,6 +27,7 @@ export function ThemeStack() {
         <Stack.Screen name="cerca" options={{ title: "Cerca" }} />
         <Stack.Screen name="preferiti" options={{ title: "Preferiti" }} />
         <Stack.Screen name="aggiungi-canto" options={{ title: "Aggiungi canto" }} />
+        <Stack.Screen name="foto-canto/[id]" options={{ title: "Foto canto" }} />
         <Stack.Screen name="scalette" options={{ headerShown: false }} />
         <Stack.Screen name="canto/[id]" options={{ title: "" }} />
         <Stack.Screen name="canto/modifica/[id]" options={{ title: "Modifica canto" }} />

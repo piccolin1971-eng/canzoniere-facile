@@ -1,0 +1,497 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Titolo ondulato arcobaleno</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@700;800&family=Chewy&family=Playpen+Sans:wght@700;800&family=Sour+Gummy:wght@700;800&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #0c0c12;
+      --bg-card: #16161f;
+      --bg-elevated: #1e1e2a;
+      --border: #3a3a50;
+      --text: #f4f4f8;
+      --muted: #9a9ab0;
+      --primary: #7c4dff;
+      --accent: #ff6b4a;
+      --chord: #ffb74d;
+      --chord-alt: #4dd0e1;
+      --success: #00e676;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: system-ui, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      padding: 22px 12px 44px;
+    }
+    h1 { text-align: center; font-size: 1.18rem; font-weight: 900; margin: 0 0 6px; }
+    .intro {
+      text-align: center;
+      color: var(--muted);
+      max-width: 660px;
+      margin: 0 auto 18px;
+      font-size: 0.84rem;
+      line-height: 1.5;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+      gap: 14px;
+      max-width: 980px;
+      margin: 0 auto;
+    }
+    .card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      overflow: hidden;
+    }
+    .card-head {
+      padding: 9px 12px;
+      border-bottom: 1px solid var(--border);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .card-head strong { font-size: 0.84rem; }
+    .card-head span { color: var(--muted); font-size: 0.7rem; }
+    .preview {
+      padding: 20px 10px;
+      background: linear-gradient(180deg, var(--bg-elevated), var(--bg-card));
+      min-height: 118px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .note {
+      padding: 9px 12px 12px;
+      color: var(--muted);
+      font-size: 0.72rem;
+      line-height: 1.45;
+    }
+    .tag {
+      font-size: 0.56rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      padding: 2px 6px;
+      border-radius: 5px;
+      background: #7c4dff28;
+      color: var(--primary);
+    }
+
+    /* C4 hero */
+    .hero {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      width: 100%;
+      max-width: 410px;
+    }
+    .ring {
+      width: 52px;
+      height: 52px;
+      border-radius: 50%;
+      padding: 2px;
+      flex-shrink: 0;
+    }
+    .ring-p { background: conic-gradient(from 200deg, var(--primary), var(--chord-alt), var(--accent), var(--chord), var(--primary)); }
+    .ring-c { background: conic-gradient(from 160deg, var(--chord), var(--accent), var(--success), var(--chord)); }
+    .inner {
+      width: 100%;
+      height: 100%;
+      border-radius: 50%;
+      background: var(--bg-card);
+      display: grid;
+      place-items: center;
+    }
+    .notes {
+      font-size: 30px;
+      line-height: 1;
+      letter-spacing: -0.16em;
+      transform: translate(2px, 1px);
+    }
+    .notes .a { color: var(--primary); }
+    .notes .b { color: var(--chord-alt); }
+    .count { text-align: center; line-height: 1; color: var(--chord); font-weight: 900; }
+    .count .n { font-size: 1rem; }
+    .count .l { font-size: 0.46rem; color: var(--muted); font-weight: 700; display: block; margin-top: 1px; }
+    .title-wrap { flex: 1; min-width: 0; display: flex; align-items: center; justify-content: center; overflow: hidden; }
+
+    /* arcobaleno palette cerchio */
+    .rainbow-text {
+      background: linear-gradient(
+        90deg,
+        var(--primary) 0%,
+        var(--chord-alt) 22%,
+        var(--accent) 44%,
+        var(--chord) 66%,
+        var(--success) 88%,
+        var(--primary) 100%
+      );
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+    }
+    .rainbow-text-anim {
+      background: linear-gradient(
+        90deg,
+        var(--primary),
+        var(--chord-alt),
+        var(--accent),
+        var(--chord),
+        var(--success),
+        var(--primary)
+      );
+      background-size: 200% auto;
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+      animation: shift 4s linear infinite;
+    }
+    @keyframes shift {
+      to { background-position: 200% center; }
+    }
+
+    /* onda per lettera */
+    .wave {
+      display: inline-flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      align-items: flex-end;
+      gap: 0;
+      max-width: 100%;
+    }
+    .wave span {
+      display: inline-block;
+      line-height: 1;
+    }
+
+    /* F1 — Playpen ondulato arcobaleno */
+    .f1 .wave {
+      font-family: "Playpen Sans", cursive;
+      font-weight: 800;
+      font-size: 1.15rem;
+    }
+    .f1 .wave span { animation: bob 2.4s ease-in-out infinite; }
+    .f1 .wave span:nth-child(5n+1) { color: var(--primary); animation-delay: 0s; }
+    .f1 .wave span:nth-child(5n+2) { color: var(--chord-alt); animation-delay: 0.1s; }
+    .f1 .wave span:nth-child(5n+3) { color: var(--accent); animation-delay: 0.2s; }
+    .f1 .wave span:nth-child(5n+4) { color: var(--chord); animation-delay: 0.3s; }
+    .f1 .wave span:nth-child(5n) { color: var(--success); animation-delay: 0.4s; }
+    .f1 .wave span:nth-child(odd) { transform: translateY(-3px); }
+    .f1 .wave span:nth-child(even) { transform: translateY(2px); }
+    @keyframes bob {
+      0%, 100% { transform: translateY(var(--y, 0)); }
+      50% { transform: translateY(calc(var(--y, 0) - 2px)); }
+    }
+
+    /* F2 — Sour Gummy gradient animato ondulato */
+    .f2 .wave {
+      font-family: "Sour Gummy", system-ui, sans-serif;
+      font-weight: 800;
+      font-size: 1.22rem;
+    }
+    .f2 .wave span {
+      background: inherit;
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+      background-image: linear-gradient(180deg, var(--c1), var(--c2));
+    }
+    .f2 .wave span:nth-child(odd) { transform: translateY(-4px) rotate(-4deg); }
+    .f2 .wave span:nth-child(even) { transform: translateY(3px) rotate(3deg); }
+    .f2 .wave span:nth-child(1) { --c1: #7c4dff; --c2: #4dd0e1; }
+    .f2 .wave span:nth-child(2) { --c1: #4dd0e1; --c2: #ff6b4a; }
+    .f2 .wave span:nth-child(3) { --c1: #ff6b4a; --c2: #ffb74d; }
+    .f2 .wave span:nth-child(4) { --c1: #ffb74d; --c2: #00e676; }
+    .f2 .wave span:nth-child(5) { --c1: #00e676; --c2: #7c4dff; }
+    .f2 .wave span:nth-child(n+6) { --c1: #7c4dff; --c2: #ffb74d; }
+
+    /* F3 — SVG curva */
+    .f3 svg { width: 100%; max-width: 220px; height: 56px; display: block; }
+    .f3 text {
+      font-family: "Baloo 2", cursive;
+      font-weight: 800;
+      font-size: 17px;
+      fill: url(#rg);
+    }
+
+    /* F4 — due righe onde */
+    .f4 { text-align: center; width: 100%; }
+    .f4 .row {
+      font-family: "Chewy", cursive;
+      font-size: 1.05rem;
+      display: flex;
+      justify-content: center;
+      gap: 1px;
+    }
+    .f4 .row1 span:nth-child(odd) { transform: translateY(-5px); }
+    .f4 .row1 span:nth-child(even) { transform: translateY(2px); }
+    .f4 .row2 { margin-top: -2px; font-size: 1.28rem; }
+    .f4 .row2 span:nth-child(odd) { transform: translateY(3px); }
+    .f4 .row2 span:nth-child(even) { transform: translateY(-4px); }
+    .f4 .row span { display: inline-block; }
+    .f4 .row1 .rainbow-text-anim { font-size: 0.92rem; letter-spacing: 0.06em; }
+    .f4 .row2 .rainbow-text { font-size: 1.35rem; font-weight: 800; font-family: "Sour Gummy", sans-serif; }
+
+    /* F5 — Baloo arcobaleno + bounce statico */
+    .f5 .wave {
+      font-family: "Baloo 2", cursive;
+      font-weight: 800;
+      font-size: 1.18rem;
+    }
+    .f5 .wave span.rainbow-text-anim {
+      background-size: 300% auto;
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+    }
+    .f5 .wave span:nth-child(1) { transform: translateY(-2px) rotate(-6deg); }
+    .f5 .wave span:nth-child(2) { transform: translateY(1px) rotate(4deg); }
+    .f5 .wave span:nth-child(3) { transform: translateY(-4px) rotate(-3deg); }
+    .f5 .wave span:nth-child(4) { transform: translateY(2px) rotate(5deg); }
+    .f5 .wave span:nth-child(5) { transform: translateY(-1px); }
+    .f5 .wave span:nth-child(6) { transform: translateY(3px) rotate(-4deg); }
+    .f5 .wave span:nth-child(7) { transform: translateY(-3px); }
+    .f5 .wave span:nth-child(8) { transform: translateY(1px) rotate(3deg); }
+    .f5 .wave span:nth-child(9) { transform: translateY(-2px); }
+    .f5 .wave span:nth-child(10) { transform: translateY(2px) rotate(-2deg); }
+    .f5 .wave span:nth-child(11) { transform: translateY(-4px); }
+    .f5 .wave span:nth-child(12) { transform: translateY(0) rotate(4deg); }
+    .f5 .wave span:nth-child(13) { transform: translateY(3px); }
+    .f5 .wave span:nth-child(14) { transform: translateY(-2px) rotate(-3deg); }
+    .f5 .wave span:nth-child(15) { transform: translateY(1px); }
+    .f5 .wave span:nth-child(16) { transform: translateY(-3px) rotate(2deg); }
+    .f5 .wave span:nth-child(17) { transform: translateY(2px); }
+
+    /* F6 — alone/glow arcobaleno */
+    .f6 {
+      font-family: "Playpen Sans", cursive;
+      font-weight: 800;
+      font-size: 1.2rem;
+      text-align: center;
+      filter: drop-shadow(0 0 8px #7c4dff55) drop-shadow(0 0 14px #ffb74d33);
+    }
+    .f6 .rainbow-text-anim { font-size: 1.25rem; }
+
+    /* F7 — piccola onda sopra, titolo sotto (stack) */
+    .f7 { width: 100%; text-align: center; }
+    .f7 .squiggle {
+      height: 14px;
+      margin: 0 auto 4px;
+      max-width: 180px;
+    }
+    .f7 .title {
+      font-family: "Sour Gummy", sans-serif;
+      font-weight: 800;
+      font-size: 1.3rem;
+      line-height: 1.05;
+    }
+    .f7 .title .fac {
+      display: inline-block;
+      transform: rotate(-3deg) translateY(2px);
+    }
+
+    .frame {
+      max-width: 480px;
+      margin: 22px auto 0;
+      padding: 12px;
+      border: 1px dashed var(--border);
+      border-radius: 16px;
+    }
+    .frame h2 { margin: 0 0 8px; text-align: center; font-size: 0.76rem; color: var(--muted); }
+  </style>
+</head>
+<body>
+  <h1>Titolo ondulato · arcobaleno · stile cerchio</h1>
+  <p class="intro">
+    Header C4 invariato. Note centrate con <code>translate(2px,1px)</code>. Titolo più
+    <strong>fantasia</strong>: onde, lettere ballerine, gradienti arcobaleno (stessi colori degli anelli conici).
+  </p>
+
+  <div class="grid">
+    <article class="card">
+      <div class="card-head"><strong>F1 — Lettere onde colorate</strong><span>Playpen</span></div>
+      <div class="preview">
+        <div class="hero">
+          <div class="ring ring-p"><div class="inner"><span class="notes"><span class="a">♪</span><span class="b">♪</span></span></div></div>
+          <div class="title-wrap f1">
+            <div class="wave" id="w1"></div>
+          </div>
+          <div class="ring ring-c"><div class="inner"><div class="count"><span class="n">220</span><span class="l">canti</span></div></div></div>
+        </div>
+      </div>
+      <p class="note">Ogni lettera colore diverso + su/giù alternato. Leggero bob animato (solo anteprima HTML).</p>
+    </article>
+
+    <article class="card">
+      <div class="card-head"><strong>F2 — Ondulato + inclinato</strong><span>Sour Gummy</span></div>
+      <div class="preview">
+        <div class="hero">
+          <div class="ring ring-p"><div class="inner"><span class="notes"><span class="a">♪</span><span class="b">♪</span></span></div></div>
+          <div class="title-wrap f2">
+            <div class="wave" id="w2"></div>
+          </div>
+          <div class="ring ring-c"><div class="inner"><div class="count"><span class="n">220</span><span class="l">canti</span></div></div></div>
+        </div>
+      </div>
+      <p class="note">Lettere inclinate e sfasate; mini-gradiente verticale per lettera. Molto “festa”.</p>
+    </article>
+
+    <article class="card">
+      <div class="card-head"><strong>F3 — Curva SVG</strong><span class="tag">consigliata</span></div>
+      <div class="preview">
+        <div class="hero">
+          <div class="ring ring-p"><div class="inner"><span class="notes"><span class="a">♪</span><span class="b">♪</span></span></div></div>
+          <div class="title-wrap f3">
+            <svg viewBox="0 0 220 56" aria-label="Canzoniere Facile">
+              <defs>
+                <linearGradient id="rg" x1="0%" y1="0%" x2="100%" y2="0%">
+                  <stop offset="0%" stop-color="#7C4DFF"/>
+                  <stop offset="25%" stop-color="#4DD0E1"/>
+                  <stop offset="50%" stop-color="#FF6B4A"/>
+                  <stop offset="75%" stop-color="#FFB74D"/>
+                  <stop offset="100%" stop-color="#00E676"/>
+                </linearGradient>
+                <path id="curve" d="M 8 38 Q 110 8 212 38" fill="none"/>
+              </defs>
+              <text><textPath href="#curve" startOffset="50%" text-anchor="middle">Canzoniere Facile</textPath></text>
+            </svg>
+          </div>
+          <div class="ring ring-c"><div class="inner"><div class="count"><span class="n">220</span><span class="l">canti</span></div></div></div>
+        </div>
+      </div>
+      <p class="note">Testo lungo un arco — richiama lo spartito. Gradient arcobaleno continuo. Implementabile con SVG in app.</p>
+    </article>
+
+    <article class="card">
+      <div class="card-head"><strong>F4 — Due onde</strong><span>Chewy + Sour</span></div>
+      <div class="preview">
+        <div class="hero">
+          <div class="ring ring-p"><div class="inner"><span class="notes"><span class="a">♪</span><span class="b">♪</span></span></div></div>
+          <div class="title-wrap f4">
+            <div class="row row1" id="w4a"></div>
+            <div class="row row2" id="w4b"></div>
+          </div>
+          <div class="ring ring-c"><div class="inner"><div class="count"><span class="n">220</span><span class="l">canti</span></div></div></div>
+        </div>
+      </div>
+      <p class="note">CANZONIERE piccolo ondulato animato + FACILE grande arcobaleno sotto. Due livelli = più ritmo.</p>
+    </article>
+
+    <article class="card">
+      <div class="card-head"><strong>F5 — Bounce arcobaleno</strong><span>Baloo 2</span></div>
+      <div class="preview">
+        <div class="hero">
+          <div class="ring ring-p"><div class="inner"><span class="notes"><span class="a">♪</span><span class="b">♪</span></span></div></div>
+          <div class="title-wrap f5">
+            <div class="wave" id="w5"></div>
+          </div>
+          <div class="ring ring-c"><div class="inner"><div class="count"><span class="n">220</span><span class="l">canti</span></div></div></div>
+        </div>
+      </div>
+      <p class="note">Tutte le lettere con lo stesso gradiente che scorre + rotazioni diverse. Massima fantasia, ancora leggibile.</p>
+    </article>
+
+    <article class="card">
+      <div class="card-head"><strong>F6 — Glow arcobaleno</strong><span>morbido</span></div>
+      <div class="preview">
+        <div class="hero">
+          <div class="ring ring-p"><div class="inner"><span class="notes"><span class="a">♪</span><span class="b">♪</span></span></div></div>
+          <div class="title-wrap f6">
+            <span class="rainbow-text-anim">Canzoniere Facile</span>
+          </div>
+          <div class="ring ring-c"><div class="inner"><div class="count"><span class="n">220</span><span class="l">canti</span></div></div></div>
+        </div>
+      </div>
+      <p class="note">Riga dritta ma gradiente animato + alone viola/arancio. Meno onda, più “luce” come l’anello conico.</p>
+    </article>
+
+    <article class="card">
+      <div class="card-head"><strong>F7 — Squiggle + titolo</strong><span>decorativo</span></div>
+      <div class="preview">
+        <div class="hero">
+          <div class="ring ring-p"><div class="inner"><span class="notes"><span class="a">♪</span><span class="b">♪</span></span></div></div>
+          <div class="title-wrap f7">
+            <svg class="squiggle" viewBox="0 0 180 14" aria-hidden="true">
+              <path d="M0 7 Q15 0 30 7 T60 7 T90 7 T120 7 T150 7 T180 7" fill="none" stroke="url(#sq)" stroke-width="2.5" stroke-linecap="round"/>
+              <defs>
+                <linearGradient id="sq" x1="0" x2="1">
+                  <stop stop-color="#7C4DFF"/><stop offset=".5" stop-color="#FFB74D"/><stop offset="1" stop-color="#4DD0E1"/>
+                </linearGradient>
+              </defs>
+            </svg>
+            <div class="title rainbow-text">Canzoniere <span class="fac">Facile</span></div>
+          </div>
+          <div class="ring ring-c"><div class="inner"><div class="count"><span class="n">220</span><span class="l">canti</span></div></div></div>
+        </div>
+      </div>
+      <p class="note">Onda decorativa sopra + titolo arcobaleno; “Facile” leggermente ruotato. Equilibrio fantasia/leggibilità.</p>
+    </article>
+  </div>
+
+  <div class="frame">
+    <h2>Tablet — F3 curva SVG (suggerita)</h2>
+    <div class="preview" style="background: var(--bg-elevated); border-radius: 10px;">
+      <div class="hero">
+        <div class="ring ring-p"><div class="inner"><span class="notes"><span class="a">♪</span><span class="b">♪</span></span></div></div>
+        <div class="title-wrap f3">
+          <svg viewBox="0 0 220 56" style="max-width:200px;height:52px">
+            <defs>
+              <linearGradient id="rg2" x1="0%" x2="100%">
+                <stop offset="0%" stop-color="#7C4DFF"/>
+                <stop offset="25%" stop-color="#4DD0E1"/>
+                <stop offset="50%" stop-color="#FF6B4A"/>
+                <stop offset="75%" stop-color="#FFB74D"/>
+                <stop offset="100%" stop-color="#00E676"/>
+              </linearGradient>
+              <path id="c2" d="M 8 38 Q 110 8 212 38" fill="none"/>
+            </defs>
+            <text fill="url(#rg2)" font-family="Baloo 2, cursive" font-weight="800" font-size="17">
+              <textPath href="#c2" startOffset="50%" text-anchor="middle">Canzoniere Facile</textPath>
+            </text>
+          </svg>
+        </div>
+        <div class="ring ring-c"><div class="inner"><div class="count"><span class="n">220</span><span class="l">canti</span></div></div></div>
+      </div>
+    </div>
+  </div>
+
+  <p class="intro" style="margin-top:16px;font-size:0.76rem">
+    <code>scripts/home-hero-proposals.html</code> — Dimmi F1–F7 (es. <strong>F3</strong> curva, <strong>F4</strong> doppia onda, <strong>F5+F6</strong> mix).
+  </p>
+
+  <script>
+    const title = "Canzoniere Facile";
+    function letters(id, cls) {
+      const el = document.getElementById(id);
+      if (!el) return;
+      [...title].forEach((ch) => {
+        const s = document.createElement("span");
+        s.textContent = ch === " " ? "\u00a0" : ch;
+        if (cls) s.className = cls;
+        el.appendChild(s);
+      });
+    }
+    letters("w1");
+    letters("w2");
+    letters("w5", "rainbow-text-anim");
+    letters("w4a", "rainbow-text-anim");
+    const b = document.getElementById("w4b");
+    if (b) {
+      [...("Facile")].forEach((ch) => {
+        const s = document.createElement("span");
+        s.textContent = ch;
+        s.className = "rainbow-text";
+        b.appendChild(s);
+      });
+    }
+  </script>
+</body>
+</html>

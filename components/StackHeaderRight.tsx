@@ -7,49 +7,29 @@ import { HomeHeaderButton } from "./HomeHeaderButton";
 
 
 type Props = {
-
   before?: ReactNode;
-
   children?: ReactNode;
-
   iconGap?: number;
-
   beforeGap?: number;
-
+  homeSize?: number;
 };
 
-
-
 export function StackHeaderRight({
-
   before,
-
   children,
-
   iconGap = 16,
-
   beforeGap = 12,
-
+  homeSize,
 }: Props) {
-
   return (
-
     <View style={[styles.row, { gap: beforeGap }]}>
-
       {before}
-
       <View style={[styles.iconGroup, { gap: iconGap }]}>
-
         {children}
-
-        <HomeHeaderButton />
-
+        <HomeHeaderButton size={homeSize} />
       </View>
-
     </View>
-
   );
-
 }
 
 

@@ -1,24 +1,33 @@
 import { Ionicons } from "@expo/vector-icons";
 import * as DocumentPicker from "expo-document-picker";
 import * as FileSystem from "expo-file-system";
+import * as ImagePicker from "expo-image-picker";
 import { useRouter } from "expo-router";
 import { useMemo, useState } from "react";
 import {
+  ActivityIndicator,
   Alert,
+  Image,
   KeyboardAvoidingView,
   Platform,
   Pressable,
   ScrollView,
   StyleSheet,
+  Switch,
   Text,
   TextInput,
   View,
 } from "react-native";
 import { SongCard } from "@/components/SongCard";
+import { ShareActionButton } from "@/components/ShareActionButton";
+import { useAcquiredPhotos } from "@/src/AcquiredPhotosContext";
+import { songExportFilename, songToJson, songToPlainText, photoExportFilename } from "@/src/exportSong";
 import { parsePastedSong, parseSongJson } from "@/src/parsePastedSong";
+import { promptShareSongFormat, sharePhotoFile, shareTextFile } from "@/src/shareFile";
 import { cycleLineType, lineTypeLabel } from "@/src/songEdits";
 import { SECTIONS } from "@/src/sections";
 import { useSongCatalog } from "@/src/SongCatalogContext";
+import { useSongEdits } from "@/src/SongEditsContext";
 import { useSettings } from "@/src/SettingsContext";
 import type { AppColors } from "@/src/themeColors";
 import { spacing } from "@/src/theme";
@@ -26,8 +35,10 @@ import type { SongLine } from "@/src/types";
 
 export default function AggiungiCantoScreen() {
   const router = useRouter();
-  const { colors } = useSettings();
+  const { colors, photoAutoOptimize, setPhotoAutoOptimize } = useSettings();
   const { addUserSong, userSongs, deleteSong } = useSongCatalog();
+  const { getResolvedSong } = useSongEdits();
+  const { photos, addPhoto, removePhoto, getPhotoUri } = useAcquiredPhotos();
   const styles = useMemo(() => makeStyles(colors), [colors]);
 
   const [title, setTitle] = useState("");
@@ -36,6 +47,8 @@ export default function AggiungiCantoScreen() {
   const [pasteText, setPasteText] = useState("");
   const [lines, setLines] = useState<SongLine[]>([]);
   const [analyzed, setAnalyzed] = useState(false);
+  const [photoTitle, setPhotoTitle] = useState("");
+  const [photoBusy, setPhotoBusy] = useState(false);
 
   const onAnalyze = () => {
     const parsed = parsePastedSong(pasteText, title);
@@ -95,6 +108,82 @@ export default function AggiungiCantoScreen() {
     router.replace(`/canto/${song.id}`);
   };
 
+  const savePickedPhoto = async (uri: string) => {
+    setPhotoBusy(true);
+    try {
+      const label = photoTitle.trim() || title.trim() || "Foto canto";
+      const entry = await addPhoto(uri, label, photoAutoOptimize);
+      setPhotoTitle("");
+      router.push({ pathname: "/foto-canto/[id]", params: { id: entry.id } });
+    } catch {
+      Alert.alert("Errore foto", "Impossibile salvare la foto. Riprova.");
+    } finally {
+      setPhotoBusy(false);
+    }
+  };
+
+  const onCameraPhoto = async () => {
+    if (photoBusy) return;
+    const perm = await ImagePicker.requestCameraPermissionsAsync();
+    if (!perm.granted) {
+      Alert.alert("Fotocamera", "Serve il permesso fotocamera per scattare il canto.");
+      return;
+    }
+    const result = await ImagePicker.launchCameraAsync({
+      mediaTypes: ["images"],
+      quality: 1,
+    });
+    if (result.canceled || !result.assets?.[0]?.uri) return;
+    await savePickedPhoto(result.assets[0].uri);
+  };
+
+  const onGalleryPhoto = async () => {
+    if (photoBusy) return;
+    const perm = await ImagePicker.requestMediaLibraryPermissionsAsync();
+    if (!perm.granted) {
+      Alert.alert("Galleria", "Serve l'accesso alle foto per importare il canto.");
+      return;
+    }
+    const result = await ImagePicker.launchImageLibraryAsync({
+      mediaTypes: ["images"],
+      quality: 1,
+    });
+    if (result.canceled || !result.assets?.[0]?.uri) return;
+    await savePickedPhoto(result.assets[0].uri);
+  };
+
+  const shareSavedSong = (songId: string) => {
+    const song = getResolvedSong(songId);
+    if (!song) return;
+    promptShareSongFormat(
+      () => {
+        const text = songToPlainText(song);
+        void shareTextFile(songExportFilename(song, "txt"), text, {
+          mimeType: "text/plain",
+          dialogTitle: `Condividi: ${song.title}`,
+          textFallback: text,
+        });
+      },
+      () => {
+        const json = songToJson(song);
+        void shareTextFile(songExportFilename(song, "json"), json, {
+          mimeType: "application/json",
+          dialogTitle: `Condividi: ${song.title}`,
+          textFallback: json,
+        });
+      },
+    );
+  };
+
+  const shareAcquiredPhoto = async (photoId: string, photoTitleLabel: string) => {
+    const uri = getPhotoUri(photoId);
+    if (!uri) {
+      Alert.alert("Errore", "File foto non trovato.");
+      return;
+    }
+    await sharePhotoFile(uri, `Condividi: ${photoTitleLabel}`, photoExportFilename(photoTitleLabel));
+  };
+
   return (
     <KeyboardAvoidingView
       style={styles.root}
@@ -105,32 +194,40 @@ export default function AggiungiCantoScreen() {
           <>
             <Text style={styles.sectionHeading}>Canti salvati</Text>
             <Text style={styles.hint}>
-              Canti creati o importati da te. Restano solo su questo tablet.
+              Canti creati o importati da te. Restano sul tablet; puoi inviarli ad altri con
+              l&apos;icona condividi (mail, WhatsApp, Drive…).
             </Text>
             {userSongs.map((song) => (
-              <View key={song.id} style={styles.savedRow}>
-                <View style={styles.savedCard}>
-                  <SongCard
-                    song={song}
-                    onPress={() => router.push(`/canto/${song.id}`)}
-                    showSetlistAction={false}
+              <View key={song.id} style={styles.savedBlock}>
+                <SongCard
+                  song={song}
+                  onPress={() => router.push(`/canto/${song.id}`)}
+                  showSetlistAction={false}
+                />
+                <View style={styles.savedActionsRow}>
+                  <ShareActionButton
+                    colors={colors}
+                    label="Invia"
+                    onPress={() => shareSavedSong(song.id)}
+                    accessibilityLabel="Condividi canto"
+                  />
+                  <ShareActionButton
+                    colors={colors}
+                    label="Elimina"
+                    variant="danger"
+                    onPress={() =>
+                      Alert.alert("Elimina canto", `Rimuovere "${song.title}"?`, [
+                        { text: "Annulla", style: "cancel" },
+                        {
+                          text: "Elimina",
+                          style: "destructive",
+                          onPress: () => deleteSong(song.id),
+                        },
+                      ])
+                    }
+                    accessibilityLabel="Elimina canto"
                   />
                 </View>
-                <Pressable
-                  style={styles.deleteBtn}
-                  onPress={() =>
-                    Alert.alert("Elimina canto", `Rimuovere "${song.title}"?`, [
-                      { text: "Annulla", style: "cancel" },
-                      {
-                        text: "Elimina",
-                        style: "destructive",
-                        onPress: () => deleteSong(song.id),
-                      },
-                    ])
-                  }
-                >
-                  <Ionicons name="trash-outline" size={22} color={colors.accent} />
-                </Pressable>
               </View>
             ))}
           </>
@@ -230,6 +327,122 @@ export default function AggiungiCantoScreen() {
               </View>
             ))}
           </>
+        )}
+
+        <Text style={[styles.sectionHeading, { marginTop: spacing.lg }]}>③ Foto canti acquisiti</Text>
+        <Text style={styles.hint}>
+          Scatta o importa la foto di un canto con accordi: resta sul tablet per usarla subito in
+          celebrazione. In seguito potrai trascrivere testo e accordi con calma (senza OCR
+          automatico).
+        </Text>
+
+        <Text style={styles.label}>Titolo foto (opzionale)</Text>
+        <TextInput
+          style={styles.input}
+          value={photoTitle}
+          onChangeText={setPhotoTitle}
+          placeholder={title.trim() || "Es. Gloria — fotocopia"}
+          placeholderTextColor={colors.textMuted}
+        />
+
+        <View style={styles.optimizeRow}>
+          <View style={styles.optimizeTextCol}>
+            <Text style={styles.optimizeLabel}>Ottimizza automaticamente</Text>
+            <Text style={styles.optimizeHint}>
+              Ridimensiona e comprime per una lettura più rapida a schermo.
+            </Text>
+          </View>
+          <Switch
+            value={photoAutoOptimize}
+            onValueChange={setPhotoAutoOptimize}
+            trackColor={{ false: colors.border, true: colors.primary }}
+            thumbColor="#FFFFFF"
+          />
+        </View>
+
+        <View style={styles.photoBtnRow}>
+          <Pressable
+            style={[styles.photoBtn, photoBusy && styles.photoBtnDisabled]}
+            onPress={onCameraPhoto}
+            disabled={photoBusy}
+          >
+            {photoBusy ? (
+              <ActivityIndicator color={colors.text} />
+            ) : (
+              <>
+                <Ionicons name="camera-outline" size={22} color={colors.text} />
+                <Text style={styles.photoBtnText}>Scatta foto</Text>
+              </>
+            )}
+          </Pressable>
+          <Pressable
+            style={[styles.photoBtn, photoBusy && styles.photoBtnDisabled]}
+            onPress={onGalleryPhoto}
+            disabled={photoBusy}
+          >
+            <Ionicons name="images-outline" size={22} color={colors.text} />
+            <Text style={styles.photoBtnText}>Da galleria</Text>
+          </Pressable>
+        </View>
+
+        {photos.length > 0 && (
+          <View style={styles.photoList}>
+            <Text style={styles.photoListHeading}>Archivio foto ({photos.length})</Text>
+            {photos.map((photo) => {
+              const uri = getPhotoUri(photo.id);
+              return (
+                <View key={photo.id} style={styles.photoBlock}>
+                  <Pressable
+                    style={styles.photoThumbWrap}
+                    onPress={() =>
+                      router.push({ pathname: "/foto-canto/[id]", params: { id: photo.id } })
+                    }
+                  >
+                    {uri ? (
+                      <Image source={{ uri }} style={styles.photoThumb} resizeMode="cover" />
+                    ) : (
+                      <View style={[styles.photoThumb, styles.photoThumbEmpty]}>
+                        <Ionicons name="image-outline" size={24} color={colors.textMuted} />
+                      </View>
+                    )}
+                    <View style={styles.photoMeta}>
+                      <Text style={styles.photoTitle} numberOfLines={2}>
+                        {photo.title}
+                      </Text>
+                      <Text style={styles.photoDate}>
+                        {new Date(photo.createdAt).toLocaleDateString("it-IT")}
+                        {photo.optimized ? " · ottimizzata" : ""}
+                      </Text>
+                    </View>
+                  </Pressable>
+                  <View style={styles.savedActionsRow}>
+                    <ShareActionButton
+                      colors={colors}
+                      label="Invia"
+                      onPress={() => shareAcquiredPhoto(photo.id, photo.title)}
+                      accessibilityLabel="Condividi foto"
+                    />
+                    <ShareActionButton
+                      colors={colors}
+                      label="Elimina"
+                      variant="danger"
+                      onPress={() =>
+                        Alert.alert("Elimina foto", `Rimuovere "${photo.title}"?`, [
+                          { text: "Annulla", style: "cancel" },
+                          {
+                            text: "Elimina",
+                            style: "destructive",
+                            onPress: () => removePhoto(photo.id),
+                          },
+                        ])
+                      }
+                      accessibilityLabel="Elimina foto"
+                    />
+                  </View>
+                </View>
+              );
+            })}
+          </View>
         )}
       </ScrollView>
 
@@ -354,8 +567,73 @@ function makeStyles(colors: AppColors) {
       backgroundColor: colors.success,
     },
     saveBtnText: { color: "#FFF", fontWeight: "800" },
-    savedRow: { flexDirection: "row", alignItems: "center" },
-    savedCard: { flex: 1 },
-    deleteBtn: { padding: spacing.sm, marginBottom: spacing.sm },
+    savedBlock: { marginBottom: spacing.xs },
+    savedActionsRow: {
+      flexDirection: "row",
+      justifyContent: "flex-end",
+      gap: spacing.sm,
+      marginTop: -4,
+      marginBottom: spacing.sm,
+      flexWrap: "wrap",
+    },
+    optimizeRow: {
+      flexDirection: "row",
+      alignItems: "center",
+      gap: spacing.sm,
+      backgroundColor: colors.bgCard,
+      borderRadius: 10,
+      borderWidth: 1,
+      borderColor: colors.border,
+      padding: spacing.sm,
+      marginTop: spacing.sm,
+    },
+    optimizeTextCol: { flex: 1 },
+    optimizeLabel: { color: colors.text, fontWeight: "700", fontSize: 15 },
+    optimizeHint: { color: colors.textMuted, fontSize: 13, marginTop: 2, lineHeight: 18 },
+    photoBtnRow: { flexDirection: "row", gap: spacing.sm, marginTop: spacing.sm },
+    photoBtn: {
+      flex: 1,
+      flexDirection: "row",
+      alignItems: "center",
+      justifyContent: "center",
+      gap: 8,
+      backgroundColor: colors.bgCard,
+      borderRadius: 10,
+      borderWidth: 1,
+      borderColor: colors.borderStrong,
+      paddingVertical: 14,
+      minHeight: 52,
+    },
+    photoBtnDisabled: { opacity: 0.55 },
+    photoBtnText: { color: colors.text, fontWeight: "700", fontSize: 15 },
+    photoList: { marginTop: spacing.md, gap: spacing.sm },
+    photoListHeading: {
+      color: colors.textMuted,
+      fontSize: 13,
+      fontWeight: "800",
+      textTransform: "uppercase",
+      letterSpacing: 0.4,
+    },
+    photoBlock: { marginBottom: spacing.xs },
+    photoThumbWrap: {
+      flexDirection: "row",
+      alignItems: "center",
+      gap: spacing.sm,
+      backgroundColor: colors.bgCard,
+      borderRadius: 10,
+      borderWidth: 1,
+      borderColor: colors.border,
+      padding: spacing.sm,
+    },
+    photoThumb: {
+      width: 56,
+      height: 56,
+      borderRadius: 8,
+      backgroundColor: colors.bgElevated,
+    },
+    photoThumbEmpty: { alignItems: "center", justifyContent: "center" },
+    photoMeta: { flex: 1 },
+    photoTitle: { color: colors.text, fontWeight: "700", fontSize: 15 },
+    photoDate: { color: colors.textMuted, fontSize: 12, marginTop: 2 },
   });
 }

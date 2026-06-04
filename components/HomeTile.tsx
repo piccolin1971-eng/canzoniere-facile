@@ -4,6 +4,7 @@ import { Pressable, StyleSheet, Text, View } from "react-native";
 import { useSettings } from "@/src/SettingsContext";
 import type { AppColors } from "@/src/themeColors";
 import { spacing } from "@/src/theme";
+import { scaledSize } from "@/src/uiScale";
 
 type Props = {
   title: string;
@@ -11,19 +12,21 @@ type Props = {
   icon: keyof typeof Ionicons.glyphMap;
   color: string;
   onPress: () => void;
+  uiScale?: number;
 };
 
-export function HomeTile({ title, subtitle, icon, color, onPress }: Props) {
+export function HomeTile({ title, subtitle, icon, color, onPress, uiScale = 1 }: Props) {
   const { colors } = useSettings();
-  const styles = useMemo(() => makeStyles(colors), [colors]);
+  const styles = useMemo(() => makeStyles(colors, uiScale), [colors, uiScale]);
+  const iconSize = scaledSize(31, uiScale);
 
   return (
     <Pressable
       onPress={onPress}
-      style={({ pressed }) => [styles.tile, { borderColor: color + "44" }, pressed && styles.pressed]}
+      style={({ pressed }) => [styles.tile, { borderColor: color + "BB" }, pressed && styles.pressed]}
     >
       <View style={[styles.iconWrap, { backgroundColor: color + "22" }]}>
-        <Ionicons name={icon} size={31} color={color} />
+        <Ionicons name={icon} size={iconSize} color={color} />
       </View>
       <View style={styles.textCol}>
         <Text style={styles.title} numberOfLines={1}>
@@ -37,7 +40,8 @@ export function HomeTile({ title, subtitle, icon, color, onPress }: Props) {
   );
 }
 
-function makeStyles(colors: AppColors) {
+function makeStyles(colors: AppColors, uiScale: number) {
+  const s = (n: number) => scaledSize(n, uiScale);
   return StyleSheet.create({
     tile: {
       flexDirection: "row",
@@ -45,23 +49,28 @@ function makeStyles(colors: AppColors) {
       flex: 1,
       minWidth: "46%",
       backgroundColor: colors.bgCard,
-      borderRadius: 18,
-      paddingVertical: spacing.md,
-      paddingHorizontal: spacing.md,
-      borderWidth: 1.5,
-      gap: spacing.md,
+      borderRadius: s(18),
+      paddingVertical: s(spacing.md),
+      paddingHorizontal: s(spacing.md),
+      borderWidth: 2,
+      gap: s(spacing.md),
     },
     pressed: { opacity: 0.9 },
     iconWrap: {
-      width: 52,
-      height: 52,
-      borderRadius: 16,
+      width: s(52),
+      height: s(52),
+      borderRadius: s(16),
       alignItems: "center",
       justifyContent: "center",
       flexShrink: 0,
     },
     textCol: { flex: 1, minWidth: 0 },
-    title: { color: colors.text, fontSize: 20, fontWeight: "800" },
-    subtitle: { color: colors.textMuted, fontSize: 16, marginTop: 3, lineHeight: 21 },
+    title: { color: colors.text, fontSize: s(20), fontWeight: "800" },
+    subtitle: {
+      color: colors.textMuted,
+      fontSize: s(16),
+      marginTop: s(3),
+      lineHeight: s(21),
+    },
   });
 }

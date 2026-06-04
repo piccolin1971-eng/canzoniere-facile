@@ -300,8 +300,27 @@
       ]
     }
   ],
-  "crossTitleNearLyrics": [],
-  "crossTitleNearLyricsTotal": 0,
+  "crossTitleNearLyrics": [
+    {
+      "similarity": 0.975,
+      "kind": "truncated",
+      "a": {
+        "id": "longarone-vieni-e-seguimi",
+        "code": "LG031",
+        "title": "VIENI E SEGUIMI",
+        "subtitle": "Gen Rosso",
+        "lineCount": 40
+      },
+      "b": {
+        "id": "seminario-lascia-che",
+        "code": "SM029",
+        "title": "LASCIA CHE",
+        "lineCount": 24
+      },
+      "preview": "lascia che il mondo vada per la sua strada lascia che l'uomo ritorni alla sua ca"
+    }
+  ],
+  "crossTitleNearLyricsTotal": 1,
   "nearDuplicateTitles": [
     {
       "distance": 1,
@@ -440,23 +459,8 @@
     }
   ],
   "refusiSummary": {
-    "songsWithIssues": 1,
-    "byKind": {
-      "duplicate_consecutive": 1
-    }
+    "songsWithIssues": 0,
+    "byKind": {}
   },
-  "refusi": [
-    {
-      "id": "seminario-tutte-le-promesse",
-      "code": "SM040",
-      "title": "TUTTE LE PROMESSE",
-      "issues": [
-        {
-          "kind": "duplicate_consecutive",
-          "detail": "amen, amen",
-          "lineIndex": 6
-        }
-      ]
-    }
-  ]
+  "refusi": []
 }

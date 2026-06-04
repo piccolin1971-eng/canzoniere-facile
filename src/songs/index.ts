@@ -1,4 +1,5 @@
 import { Song } from "../types";
+import { filterSongsBySearch } from "../songSearch";
 import { getThemeLabels } from "../themeRules";
 import { buildThemeIndex } from "../themeIndex";
 import { CATALOGO_SL_SONGS } from "./catalogo-sl";
@@ -11,15 +12,7 @@ export function getSong(id: string): Song | undefined {
 }
 
 export function searchSongs(query: string): Song[] {
-  const q = query.trim().toLowerCase();
-  if (!q) return SONGS;
-  return SONGS.filter(
-    (s) =>
-      s.title.toLowerCase().includes(q) ||
-      s.code.toLowerCase().includes(q) ||
-      (s.subtitle?.toLowerCase().includes(q) ?? false) ||
-      (s.themes?.some((t) => t.toLowerCase().includes(q)) ?? false),
-  );
+  return filterSongsBySearch(SONGS, query);
 }
 
 export function getThemes(): string[] {

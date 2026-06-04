@@ -1,0 +1,36 @@
+{
+  "generatedAt": "2026-06-04T16:29:17.115Z",
+  "catalog": "catalogo-sl via SONGS",
+  "totalSongs": 220,
+  "totalIssues": 1,
+  "songsWithIssues": 1,
+  "countsByType": {
+    "underscore_artifact": 0,
+    "chord_stored_as_lyrics": 0,
+    "truncated_subtitle": 0,
+    "liturgical_typo": 1,
+    "lyrics_looks_like_chords": 0
+  },
+  "worstOffenders": [
+    {
+      "code": "SM024",
+      "id": "seminario-gloria",
+      "title": "GLORIA",
+      "issueCount": 1,
+      "issueTypes": [
+        "liturgical_typo"
+      ]
+    }
+  ],
+  "issues": [
+    {
+      "songCode": "SM024",
+      "songId": "seminario-gloria",
+      "title": "GLORIA",
+      "issueType": "liturgical_typo",
+      "lineIndex": 13,
+      "snippet": "Gesù Cristo, Signore Dio, Agnello di Dio, Figlio del",
+      "detail": "cristo_signore_merged: suggerito «verificare punteggiatura Crede»"
+    }
+  ]
+}

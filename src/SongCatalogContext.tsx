@@ -20,6 +20,7 @@ import {
   EMPTY_THEME_INDEX,
   type CatalogIndexes,
 } from "./catalogIndexes";
+import { filterSongsBySearch } from "./songSearch";
 import { Song } from "./types";
 
 const STORAGE_KEY = "canzoniere_user_songs";
@@ -150,17 +151,7 @@ export function SongCatalogProvider({ children }: { children: ReactNode }) {
   );
 
   const searchSongs = useCallback(
-    (query: string) => {
-      const q = query.trim().toLowerCase();
-      if (!q) return allSongs;
-      return allSongs.filter(
-        (s) =>
-          s.title.toLowerCase().includes(q) ||
-          s.code.toLowerCase().includes(q) ||
-          (s.subtitle?.toLowerCase().includes(q) ?? false) ||
-          (s.themes?.some((t) => t.toLowerCase().includes(q)) ?? false),
-      );
-    },
+    (query: string) => filterSongsBySearch(allSongs, query),
     [allSongs],
   );
 

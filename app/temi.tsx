@@ -123,7 +123,7 @@ function makeStyles(colors: AppColors) {
     },
     liturgicalBox: {
       borderWidth: 2,
-      borderColor: colors.primary + "44",
+      borderColor: colors.primary + "88",
       borderRadius: 20,
       padding: spacing.md,
       paddingBottom: spacing.sm,

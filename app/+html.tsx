@@ -37,4 +37,16 @@ body {
   body {
     background-color: #000;
   }
-}`;
+}
+@keyframes heroRainbowShift {
+  0% { background-position: 0% center; }
+  100% { background-position: 200% center; }
+}
+.hero-title-glow {
+  filter: drop-shadow(0 0 8px rgba(124, 77, 255, 0.35)) drop-shadow(0 0 14px rgba(255, 183, 77, 0.22));
+}
+.hero-rainbow-text {
+  letter-spacing: 0.05em;
+  animation: heroRainbowShift 4s linear infinite;
+}
+`;

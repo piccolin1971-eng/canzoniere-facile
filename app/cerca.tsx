@@ -20,7 +20,7 @@ export default function CercaScreen() {
     <View style={styles.wrap}>
       <TextInput
         style={styles.input}
-        placeholder="Titolo, codice (es. A1, Gloria)…"
+        placeholder="Titolo, autore o testo del canto…"
         placeholderTextColor={colors.textMuted}
         value={query}
         onChangeText={setQuery}

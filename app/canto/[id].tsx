@@ -1,5 +1,4 @@
 import { Ionicons } from "@expo/vector-icons";
-import Slider from "@react-native-community/slider";
 import { useLocalSearchParams, useNavigation, useRouter } from "expo-router";
 import { useEffect, useLayoutEffect, useMemo, useRef, useState } from "react";
 import {
@@ -32,7 +31,7 @@ import { formatSongNavLabel, getSongVariantLabel } from "@/src/songDisplay";
 import { fixItalianApostropheAccents } from "@/src/textNormalize";
 import type { AppColors } from "@/src/themeColors";
 import { spacing } from "@/src/theme";
-function FontHeaderButtons({
+function FontToolbarPills({
   styles,
   fontSize,
   onDecrease,
@@ -44,20 +43,22 @@ function FontHeaderButtons({
   onIncrease: () => void;
 }) {
   return (
-    <View style={styles.fontRow}>
+    <View style={styles.fontPillRow}>
       <Pressable
         onPress={onDecrease}
         disabled={fontSize <= FONT_MIN}
-        style={[styles.fontBtn, fontSize <= FONT_MIN && styles.fontBtnDisabled]}
+        style={[styles.fontPillBtn, fontSize <= FONT_MIN && styles.fontPillBtnDisabled]}
+        accessibilityLabel="Riduci testo"
       >
-        <Text style={styles.fontBtnText}>A-</Text>
+        <Text style={styles.fontPillBtnText}>A−</Text>
       </Pressable>
       <Pressable
         onPress={onIncrease}
         disabled={fontSize >= FONT_MAX}
-        style={[styles.fontBtn, fontSize >= FONT_MAX && styles.fontBtnDisabled]}
+        style={[styles.fontPillBtn, fontSize >= FONT_MAX && styles.fontPillBtnDisabled]}
+        accessibilityLabel="Ingrandisci testo"
       >
-        <Text style={styles.fontBtnText}>A+</Text>
+        <Text style={styles.fontPillBtnText}>A+</Text>
       </Pressable>
     </View>
   );
@@ -231,38 +232,27 @@ export default function CantoScreen() {
         </View>
       ),
       headerRight: () => (
-        <StackHeaderRight
-          iconGap={16}
-          beforeGap={24}
-          before={
-            <FontHeaderButtons
-              styles={styles}
-              fontSize={fontSize}
-              onDecrease={() => setFontSize(fontSize - 2)}
-              onIncrease={() => setFontSize(fontSize + 2)}
-            />
-          }
-        >
+        <StackHeaderRight iconGap={6} homeSize={20}>
           <Pressable
             onPress={() => router.push("/impostazioni")}
             style={styles.headerIconBtn}
             accessibilityLabel="Impostazioni"
           >
-            <Ionicons name="settings-outline" size={22} color={colors.headerTint} />
+            <Ionicons name="settings-outline" size={20} color={colors.headerTint} />
           </Pressable>
           <Pressable
             onPress={onDeleteSong}
             style={styles.headerIconBtn}
             accessibilityLabel="Elimina canto"
           >
-            <Ionicons name="trash-outline" size={22} color={colors.accent} />
+            <Ionicons name="trash-outline" size={20} color={colors.accent} />
           </Pressable>
           <Pressable
             onPress={() => router.push(`/canto/modifica/${song.id}`)}
             style={styles.headerIconBtn}
             accessibilityLabel="Modifica canto"
           >
-            <Ionicons name="create-outline" size={24} color={colors.headerTint} />
+            <Ionicons name="create-outline" size={20} color={colors.headerTint} />
           </Pressable>
         </StackHeaderRight>
       ),
@@ -278,8 +268,6 @@ export default function CantoScreen() {
     colors.headerTint,
     colors.accent,
     router,
-    fontSize,
-    setFontSize,
     styles,
   ]);
 
@@ -301,8 +289,8 @@ export default function CantoScreen() {
   return (
     <View style={styles.root}>
       <View style={styles.fixedToolbar}>
-        {(getSongVariantLabel(song) || isEdited(song.id) || song.isCustom) && (
-          <View style={styles.metaRow}>
+        <View style={styles.metaRow}>
+          <View style={styles.metaLeft}>
             {getSongVariantLabel(song) ? (
               <Text style={styles.authorLine} numberOfLines={2}>
                 {getSongVariantLabel(song)}
@@ -315,7 +303,13 @@ export default function CantoScreen() {
               </View>
             ) : null}
           </View>
-        )}
+          <FontToolbarPills
+            styles={styles}
+            fontSize={fontSize}
+            onDecrease={() => setFontSize(fontSize - 2)}
+            onIncrease={() => setFontSize(fontSize + 2)}
+          />
+        </View>
 
         <View style={styles.toolbarRow}>
           <View style={styles.transposeInline}>
@@ -324,14 +318,14 @@ export default function CantoScreen() {
               style={styles.transposeBtn}
               onPress={() => setPreviewTranspose((v) => Math.max(-11, v - 1))}
             >
-              <Ionicons name="remove" size={18} color={colors.text} />
+              <Ionicons name="remove" size={20} color={colors.text} />
             </Pressable>
             <Text style={styles.transposeValue}>{formatTransposeLabel(previewTranspose)}</Text>
             <Pressable
               style={styles.transposeBtn}
               onPress={() => setPreviewTranspose((v) => Math.min(11, v + 1))}
             >
-              <Ionicons name="add" size={18} color={colors.text} />
+              <Ionicons name="add" size={20} color={colors.text} />
             </Pressable>
             <Pressable
               style={[
@@ -355,7 +349,7 @@ export default function CantoScreen() {
               </Pressable>
             )}
           </View>
-          <SongMarkers songId={song.id} showSetlistAction size={28} iconGap={14} />
+          <SongMarkers songId={song.id} showSetlistAction size={22} iconGap={8} />
         </View>
 
         <View style={styles.autoScrollRow}>
@@ -391,34 +385,26 @@ export default function CantoScreen() {
               thumbColor="#FFFFFF"
               style={styles.autoScrollSwitch}
             />
-            <Slider
-              style={styles.autoScrollSlider}
-              minimumValue={AUTO_SCROLL_SPEED_MIN}
-              maximumValue={AUTO_SCROLL_SPEED_MAX}
-              step={1}
-              value={sessionSpeed}
-              onValueChange={(v) => {
-                userScrolledRef.current = false;
-                setSessionSpeed(Math.round(v));
-              }}
-              minimumTrackTintColor={colors.primary}
-              maximumTrackTintColor={colors.border}
-              thumbTintColor={colors.primary}
-            />
             <Pressable
-              style={styles.speedStepBtn}
+              style={[
+                styles.speedStepBtn,
+                sessionSpeed <= AUTO_SCROLL_SPEED_MIN && styles.speedStepBtnDisabled,
+              ]}
               onPress={() => bumpSessionSpeed(-1)}
               disabled={sessionSpeed <= AUTO_SCROLL_SPEED_MIN}
             >
-              <Ionicons name="remove" size={16} color={colors.text} />
+              <Ionicons name="remove" size={20} color={colors.text} />
             </Pressable>
             <Text style={styles.speedValue}>{sessionSpeed}</Text>
             <Pressable
-              style={styles.speedStepBtn}
+              style={[
+                styles.speedStepBtn,
+                sessionSpeed >= AUTO_SCROLL_SPEED_MAX && styles.speedStepBtnDisabled,
+              ]}
               onPress={() => bumpSessionSpeed(1)}
               disabled={sessionSpeed >= AUTO_SCROLL_SPEED_MAX}
             >
-              <Ionicons name="add" size={16} color={colors.text} />
+              <Ionicons name="add" size={20} color={colors.text} />
             </Pressable>
           </View>
         </View>
@@ -503,19 +489,27 @@ function makeStyles(colors: AppColors) {
     headerBadgeText: { fontWeight: "800", fontSize: 13 },
     headerTitle: {
       fontWeight: "700",
-      fontSize: 24,
+      fontSize: 20,
       flexShrink: 1,
     },
     headerIconBtn: {
-      paddingHorizontal: 6,
-      paddingVertical: 6,
+      paddingHorizontal: 4,
+      paddingVertical: 4,
     },
     metaRow: {
+      flexDirection: "row",
+      alignItems: "center",
+      justifyContent: "space-between",
+      gap: 8,
+      marginBottom: spacing.sm,
+    },
+    metaLeft: {
+      flex: 1,
+      minWidth: 0,
       flexDirection: "row",
       flexWrap: "wrap",
       alignItems: "center",
       gap: 8,
-      marginBottom: spacing.sm,
     },
     viewModeGroup: {
       flexDirection: "row",
@@ -526,13 +520,14 @@ function makeStyles(colors: AppColors) {
       paddingVertical: 4,
       paddingHorizontal: 10,
       borderRadius: 8,
-      borderWidth: 1,
-      borderColor: colors.border,
+      borderWidth: 1.5,
+      borderColor: colors.borderStrong,
       backgroundColor: colors.bgElevated,
       alignItems: "center",
     },
     viewModeBtnActive: {
       borderColor: colors.primary,
+      borderWidth: 2,
       backgroundColor: colors.primary + "22",
     },
     viewModeBtnText: {
@@ -584,11 +579,16 @@ function makeStyles(colors: AppColors) {
     },
     transposeLabel: { color: colors.textMuted, fontWeight: "700", fontSize: 12, marginRight: 2 },
     transposeBtn: {
-      backgroundColor: colors.bgElevated,
+      backgroundColor: colors.primary + "22",
       borderRadius: 8,
-      padding: 5,
-      borderWidth: 1,
-      borderColor: colors.border,
+      paddingVertical: 3,
+      paddingHorizontal: 10,
+      minWidth: 36,
+      minHeight: 34,
+      alignItems: "center",
+      justifyContent: "center",
+      borderWidth: 2,
+      borderColor: colors.chord,
     },
     transposeValue: {
       color: colors.chord,
@@ -610,30 +610,30 @@ function makeStyles(colors: AppColors) {
       paddingVertical: 5,
       backgroundColor: colors.bgElevated,
       borderRadius: 8,
-      borderWidth: 1,
-      borderColor: colors.border,
+      borderWidth: 1.5,
+      borderColor: colors.borderStrong,
     },
     transposeResetText: { color: colors.accent, fontWeight: "800", fontSize: 16 },
     autoScrollRow: {
       flexDirection: "row",
       alignItems: "center",
       justifyContent: "space-between",
-      gap: 8,
+      gap: 6,
       backgroundColor: colors.bgCard,
       borderRadius: 10,
-      borderWidth: 1,
-      borderColor: colors.border,
+      borderWidth: 1.5,
+      borderColor: colors.borderStrong,
       paddingVertical: 5,
       paddingHorizontal: spacing.sm,
+      flexWrap: "wrap",
     },
     autoScrollControls: {
-      flex: 1,
       flexDirection: "row",
       alignItems: "center",
       justifyContent: "flex-end",
-      gap: 10,
+      gap: 6,
+      flexShrink: 1,
       minWidth: 0,
-      marginLeft: 4,
     },
     autoScrollLabel: {
       color: colors.textMuted,
@@ -642,39 +642,47 @@ function makeStyles(colors: AppColors) {
       flexShrink: 0,
     },
     autoScrollSwitch: {
-      transform: [{ scaleX: 0.82 }, { scaleY: 0.82 }],
-    },
-    autoScrollSlider: {
-      flex: 1,
-      height: 22,
-      minWidth: 48,
-      maxWidth: 120,
-      marginHorizontal: 4,
+      transform: [{ scaleX: 0.78 }, { scaleY: 0.78 }],
     },
     speedStepBtn: {
-      backgroundColor: colors.bgElevated,
-      borderRadius: 6,
-      padding: 4,
-      marginHorizontal: 2,
+      backgroundColor: colors.primary + "28",
+      borderRadius: 8,
+      paddingVertical: 3,
+      paddingHorizontal: 10,
+      minWidth: 36,
+      minHeight: 34,
+      alignItems: "center",
+      justifyContent: "center",
+      borderWidth: 2,
+      borderColor: colors.chord,
+      shadowColor: "#000",
+      shadowOffset: { width: 0, height: 1 },
+      shadowOpacity: 0.15,
+      shadowRadius: 2,
+      elevation: 2,
     },
+    speedStepBtnDisabled: { opacity: 0.35 },
     speedValue: {
       color: colors.text,
       fontWeight: "800",
-      fontSize: 12,
-      minWidth: 22,
+      fontSize: 15,
+      minWidth: 24,
       textAlign: "center",
-      marginHorizontal: 2,
     },
-    fontRow: { flexDirection: "row", gap: 16, flexShrink: 0 },
-    fontBtn: {
+    fontPillRow: {
+      flexDirection: "row",
+      gap: 6,
+      flexShrink: 0,
+    },
+    fontPillBtn: {
       backgroundColor: colors.primary,
-      paddingHorizontal: 8,
-      paddingVertical: 4,
+      paddingHorizontal: 10,
+      paddingVertical: 3,
       borderRadius: 8,
       borderWidth: 2,
       borderColor: colors.chord,
-      minWidth: 38,
-      minHeight: 38,
+      minWidth: 36,
+      minHeight: 34,
       alignItems: "center",
       justifyContent: "center",
       shadowColor: "#000",
@@ -683,8 +691,12 @@ function makeStyles(colors: AppColors) {
       shadowRadius: 3,
       elevation: 3,
     },
-    fontBtnDisabled: { opacity: 0.35 },
-    fontBtnText: { color: "#FFFFFF", fontWeight: "900", fontSize: 20 },
+    fontPillBtnDisabled: { opacity: 0.35 },
+    fontPillBtnText: {
+      color: "#FFFFFF",
+      fontWeight: "900",
+      fontSize: 20,
+    },
     nav: {
       flexDirection: "row",
       borderTopWidth: 1,

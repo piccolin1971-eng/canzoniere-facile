@@ -5,6 +5,7 @@ import * as SplashScreen from "expo-splash-screen";
 import { AppReadyGate } from "@/components/AppReadyGate";
 import { ThemeStack } from "@/components/ThemeStack";
 import { LibraryProvider } from "@/src/LibraryContext";
+import { AcquiredPhotosProvider } from "@/src/AcquiredPhotosContext";
 import { loadIconFonts } from "@/src/fontLoader";
 import { KeepAwakeGate } from "@/components/KeepAwakeGate";
 import { SettingsProvider } from "@/src/SettingsContext";
@@ -32,9 +33,11 @@ export default function RootLayout() {
         <SongCatalogProvider>
           <SongEditsProvider>
             <LibraryProvider>
-              <AppReadyGate iconsReady={iconsReady}>
-                <ThemeStack />
-              </AppReadyGate>
+              <AcquiredPhotosProvider>
+                <AppReadyGate iconsReady={iconsReady}>
+                  <ThemeStack />
+                </AppReadyGate>
+              </AcquiredPhotosProvider>
             </LibraryProvider>
           </SongEditsProvider>
         </SongCatalogProvider>
