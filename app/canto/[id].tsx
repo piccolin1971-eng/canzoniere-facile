@@ -2,16 +2,18 @@ import { Ionicons } from "@expo/vector-icons";
 import { useLocalSearchParams, useNavigation, useRouter } from "expo-router";
 import { useEffect, useLayoutEffect, useMemo, useRef, useState } from "react";
 import {
+  Alert,
+  BackHandler,
   Pressable,
   ScrollView,
   StyleSheet,
   Switch,
   Text,
   View,
-  Alert,
   type NativeScrollEvent,
   type NativeSyntheticEvent,
 } from "react-native";
+import { useSafeAreaInsets } from "react-native-safe-area-context";
 import { SongContent } from "@/components/SongContent";
 import { SongMarkers } from "@/components/SongMarkers";
 import { StackHeaderRight } from "@/components/StackHeaderRight";
@@ -31,6 +33,56 @@ import { formatSongNavLabel, getSongVariantLabel } from "@/src/songDisplay";
 import { fixItalianApostropheAccents } from "@/src/textNormalize";
 import type { AppColors } from "@/src/themeColors";
 import { spacing } from "@/src/theme";
+
+const FULLSCREEN_ENTER_COLOR = "#E53935";
+const FULLSCREEN_EXIT_COLOR = "#43A047";
+
+function FullscreenButton({
+  active,
+  onPress,
+  style,
+  textStyle,
+}: {
+  active: boolean;
+  onPress: () => void;
+  style?: object;
+  textStyle?: object;
+}) {
+  return (
+    <Pressable
+      onPress={onPress}
+      style={[
+        {
+          paddingHorizontal: 10,
+          paddingVertical: 5,
+          borderRadius: 8,
+          borderWidth: 2,
+          backgroundColor: active ? FULLSCREEN_EXIT_COLOR + "22" : FULLSCREEN_ENTER_COLOR + "18",
+          borderColor: active ? FULLSCREEN_EXIT_COLOR : FULLSCREEN_ENTER_COLOR,
+          minHeight: 34,
+          justifyContent: "center",
+        },
+        style,
+      ]}
+      accessibilityLabel={active ? "Esci da schermo intero" : "Schermo intero"}
+      accessibilityState={{ selected: active }}
+    >
+      <Text
+        style={[
+          {
+            fontWeight: "800",
+            fontSize: 11,
+            color: active ? FULLSCREEN_EXIT_COLOR : FULLSCREEN_ENTER_COLOR,
+          },
+          textStyle,
+        ]}
+      >
+        Schermo intero
+      </Text>
+    </Pressable>
+  );
+}
+
 function FontToolbarPills({
   styles,
   fontSize,
@@ -69,6 +121,7 @@ export default function CantoScreen() {
   const id = Array.isArray(params.id) ? params.id[0] : params.id;
   const router = useRouter();
   const navigation = useNavigation();
+  const insets = useSafeAreaInsets();
   const {
     fontSize,
     setFontSize,
@@ -90,6 +143,7 @@ export default function CantoScreen() {
   const [previewTranspose, setPreviewTranspose] = useState(savedTranspose);
   const [sessionAutoOn, setSessionAutoOn] = useState(autoScrollEnabled);
   const [sessionSpeed, setSessionSpeed] = useState(autoScrollPxPerSec);
+  const [screenFullscreen, setScreenFullscreen] = useState(false);
   const scrollRef = useRef<ScrollView>(null);
   const scrollYRef = useRef(0);
   const contentHeightRef = useRef(0);
@@ -164,6 +218,15 @@ export default function CantoScreen() {
     };
   }, [sessionAutoOn, sessionSpeed, autoScrollDelaySec, song?.id]);
 
+  useEffect(() => {
+    if (!screenFullscreen) return;
+    const sub = BackHandler.addEventListener("hardwareBackPress", () => {
+      setScreenFullscreen(false);
+      return true;
+    });
+    return () => sub.remove();
+  }, [screenFullscreen]);
+
   const onScroll = (e: NativeSyntheticEvent<NativeScrollEvent>) => {
     scrollYRef.current = e.nativeEvent.contentOffset.y;
   };
@@ -215,6 +278,7 @@ export default function CantoScreen() {
   useLayoutEffect(() => {
     if (!song) return;
     navigation.setOptions({
+      headerShown: !screenFullscreen,
       title: fixItalianApostropheAccents(song.title),
       headerTitle: () => (
         <View style={styles.headerTitleRow}>
@@ -269,6 +333,7 @@ export default function CantoScreen() {
     colors.accent,
     router,
     styles,
+    screenFullscreen,
   ]);
 
   useEffect(() => {
@@ -288,30 +353,34 @@ export default function CantoScreen() {
 
   return (
     <View style={styles.root}>
-      <View style={styles.fixedToolbar}>
-        <View style={styles.metaRow}>
-          <View style={styles.metaLeft}>
-            {getSongVariantLabel(song) ? (
-              <Text style={styles.authorLine} numberOfLines={2}>
-                {getSongVariantLabel(song)}
-              </Text>
-            ) : null}
-            {isEdited(song.id) || song.isCustom ? (
-              <View style={styles.tagRow}>
-                {isEdited(song.id) ? <Text style={styles.editedTag}>modificato</Text> : null}
-                {song.isCustom ? <Text style={styles.customTag}>mio</Text> : null}
-              </View>
-            ) : null}
+      {!screenFullscreen ? (
+        <View style={styles.fixedToolbar}>
+          <View style={styles.metaRow}>
+            <View style={styles.metaLeft}>
+              {getSongVariantLabel(song) ? (
+                <Text style={styles.authorLine} numberOfLines={2}>
+                  {getSongVariantLabel(song)}
+                </Text>
+              ) : null}
+              {isEdited(song.id) || song.isCustom ? (
+                <View style={styles.tagRow}>
+                  {isEdited(song.id) ? <Text style={styles.editedTag}>modificato</Text> : null}
+                  {song.isCustom ? <Text style={styles.customTag}>mio</Text> : null}
+                </View>
+              ) : null}
+            </View>
+            <View style={styles.fontControlsRow}>
+              <FontToolbarPills
+                styles={styles}
+                fontSize={fontSize}
+                onDecrease={() => setFontSize(fontSize - 2)}
+                onIncrease={() => setFontSize(fontSize + 2)}
+              />
+              <FullscreenButton active={false} onPress={() => setScreenFullscreen(true)} />
+            </View>
           </View>
-          <FontToolbarPills
-            styles={styles}
-            fontSize={fontSize}
-            onDecrease={() => setFontSize(fontSize - 2)}
-            onIncrease={() => setFontSize(fontSize + 2)}
-          />
-        </View>
 
-        <View style={styles.toolbarRow}>
+          <View style={styles.toolbarRow}>
           <View style={styles.transposeInline}>
             <Text style={styles.transposeLabel}>Tonalità</Text>
             <Pressable
@@ -408,12 +477,33 @@ export default function CantoScreen() {
             </Pressable>
           </View>
         </View>
-      </View>
+        </View>
+      ) : null}
+
+      {screenFullscreen ? (
+        <View
+          style={[
+            styles.fullscreenFloatingBar,
+            { top: insets.top + spacing.sm, right: spacing.md },
+          ]}
+        >
+          <FontToolbarPills
+            styles={styles}
+            fontSize={fontSize}
+            onDecrease={() => setFontSize(fontSize - 2)}
+            onIncrease={() => setFontSize(fontSize + 2)}
+          />
+          <FullscreenButton active onPress={() => setScreenFullscreen(false)} />
+        </View>
+      ) : null}
 
       <ScrollView
         ref={scrollRef}
         style={styles.scrollView}
-        contentContainerStyle={styles.scroll}
+        contentContainerStyle={[
+          styles.scroll,
+          screenFullscreen && styles.scrollFullscreen,
+        ]}
         showsVerticalScrollIndicator
         onScroll={onScroll}
         onScrollBeginDrag={onScrollBeginDrag}
@@ -432,7 +522,8 @@ export default function CantoScreen() {
           viewMode={songViewMode}
         />
       </ScrollView>
-      <View style={styles.nav}>
+      {!screenFullscreen ? (
+        <View style={styles.nav}>
         <Pressable
           style={[styles.navBtn, !prev && styles.navDisabled]}
           disabled={!prev}
@@ -453,7 +544,8 @@ export default function CantoScreen() {
           </Text>
           <Ionicons name="chevron-forward" size={24} color={colors.text} />
         </Pressable>
-      </View>
+        </View>
+      ) : null}
     </View>
   );
 }
@@ -465,6 +557,24 @@ function makeStyles(colors: AppColors) {
     center: { flex: 1, alignItems: "center", justifyContent: "center", backgroundColor: colors.bg },
     muted: { color: colors.textMuted, fontSize: 16 },
     scroll: { padding: spacing.md, paddingBottom: spacing.xl },
+    scrollFullscreen: {
+      paddingTop: spacing.xl + spacing.md,
+      paddingBottom: spacing.xl * 2,
+    },
+    fullscreenFloatingBar: {
+      position: "absolute",
+      zIndex: 20,
+      elevation: 20,
+      flexDirection: "row",
+      alignItems: "center",
+      gap: 6,
+    },
+    fontControlsRow: {
+      flexDirection: "row",
+      alignItems: "center",
+      gap: 6,
+      flexShrink: 0,
+    },
     fixedToolbar: {
       paddingHorizontal: spacing.md,
       paddingTop: spacing.sm,

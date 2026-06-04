@@ -24,6 +24,14 @@ type Props = {
 /** Cerchio C4: 52px base, non scalato oltre uiScale proporzionale. */
 const BASE_BADGE = 52;
 
+const RAINBOW_COLOR_KEYS = [
+  "primary",
+  "chordAlt",
+  "accent",
+  "chord",
+  "success",
+] as const satisfies readonly (keyof AppColors)[];
+
 function RingBadge({
   colors,
   size,
@@ -146,23 +154,50 @@ function HeroRainbowTitle({
     default: "PlaypenSans_700Bold",
   });
 
-  if (Platform.OS === "web") {
-    const gradient = `linear-gradient(90deg, ${colors.primary}, ${colors.chordAlt}, ${colors.accent}, ${colors.chord}, ${colors.success}, ${colors.primary})`;
-    const webTitleStyle = {
-      fontFamily,
-      fontSize,
-      lineHeight,
-      letterSpacing,
-      fontWeight: "800" as const,
-      textAlign: "center" as const,
-      backgroundImage: gradient,
-      backgroundSize: "200% auto",
-      WebkitBackgroundClip: "text",
-      backgroundClip: "text",
-      color: "transparent",
-      animation: "heroRainbowShift 4s linear infinite",
-    };
+  const baseCharStyle: TextStyle = {
+    fontFamily,
+    fontSize,
+    lineHeight,
+    fontWeight: "800",
+  };
 
+  let colorIndex = 0;
+  const coloredLetters = [...title].map((char, index) => {
+    if (char === " ") {
+      return (
+        <Text key={`${index}-sp`} style={baseCharStyle}>
+          {" "}
+        </Text>
+      );
+    }
+    const color = colors[RAINBOW_COLOR_KEYS[colorIndex % RAINBOW_COLOR_KEYS.length]];
+    colorIndex += 1;
+    return (
+      <Text key={`${index}-${char}`} style={[baseCharStyle, { color }]}>
+        {char}
+      </Text>
+    );
+  });
+
+  const titleNode = (
+    <Text
+      style={[
+        baseCharStyle,
+        {
+          textAlign: "center",
+          letterSpacing,
+          textShadowColor: colors.primary,
+          textShadowOffset: { width: 0, height: 0 },
+          textShadowRadius: Platform.OS === "web" ? 0 : 10,
+        },
+      ]}
+      numberOfLines={2}
+    >
+      {coloredLetters}
+    </Text>
+  );
+
+  if (Platform.OS === "web") {
     return (
       <View
         style={
@@ -175,32 +210,12 @@ function HeroRainbowTitle({
           } as ViewStyle
         }
       >
-        <Text style={webTitleStyle as TextStyle} numberOfLines={2}>
-          {title}
-        </Text>
+        {titleNode}
       </View>
     );
   }
 
-  return (
-    <Text
-      style={{
-        fontFamily,
-        fontSize,
-        lineHeight,
-        letterSpacing,
-        fontWeight: "800",
-        textAlign: "center",
-        color: colors.text,
-        textShadowColor: colors.primary,
-        textShadowOffset: { width: 0, height: 0 },
-        textShadowRadius: 10,
-      }}
-      numberOfLines={2}
-    >
-      {title}
-    </Text>
-  );
+  return titleNode;
 }
 
 export function HomeHeroHeader({ colors, uiScale = 1, title, songCount }: Props) {
