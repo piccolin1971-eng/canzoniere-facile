@@ -19,6 +19,8 @@ export interface Song {
   scoreUrl?: string;
   /** Canto aggiunto dall'utente sul tablet. */
   isCustom?: boolean;
+  /** Accordi sopra il testo con spaziatura tipo spartito (prova). */
+  alignedChords?: boolean;
 }
 
 export interface Section {

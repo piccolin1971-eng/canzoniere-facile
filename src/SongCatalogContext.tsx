@@ -144,10 +144,11 @@ export function SongCatalogProvider({ children }: { children: ReactNode }) {
 
   const getBaseSong = useCallback(
     (id: string) => {
-      if (hiddenSet.has(id)) return undefined;
-      return userSongs.find((s) => s.id === id) ?? getBuiltinSong(id);
+      const user = userSongs.find((s) => s.id === id);
+      if (user) return user;
+      return getBuiltinSong(id);
     },
-    [userSongs, hiddenSet],
+    [userSongs],
   );
 
   const searchSongs = useCallback(

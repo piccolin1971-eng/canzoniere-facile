@@ -24,13 +24,63 @@ const SEMI_TO_SOLFEGE: { note: string; acc: string }[] = [
   { note: "SI", acc: "" },
 ];
 
-/** Token accordo: DO, RE-, FA#, SOL, MI, ecc. + suffisso (m, 7, M, …). */
+/** Radici minore in notazione italiana (MI- = mi minore, non mi bemolle). */
+const MINOR_ROOT = [
+  "DO-",
+  "DO#-",
+  "RE-",
+  "RE#-",
+  "MI-",
+  "FA-",
+  "FA#-",
+  "SOL-",
+  "SOL#-",
+  "LA-",
+  "LA#-",
+  "SI-",
+] as const;
+
+/** Token accordo: DO, RE-, FA#, SOL, MI, MIB, ecc. + suffisso (7, /7, …). */
 const CHORD_TOKEN =
   /^(DO|RE|MI|FA|SOL|LA|SI)(#|\+|b|-)?(\d*|m|M|maj|min|dim|aug|sus|add|°|º|\+)?(.*)?$/i;
 
-function parseToken(token: string): { semi: number; suffix: string } | null {
+type ParsedChord = {
+  semi: number;
+  suffix: string;
+  isMinor: boolean;
+};
+
+function parseToken(token: string): ParsedChord | null {
   const t = token.trim();
   if (!t) return null;
+
+  // Bemolle esplicito: MIB, LAB, SIB, REb, …
+  const flatMatch = t.match(/^(DO|RE|MI|FA|SOL|LA|SI)(B|b)(.*)$/i);
+  if (flatMatch) {
+    const base = SOLFEGE_BASE[flatMatch[1].toUpperCase()];
+    if (base === undefined) return null;
+    return {
+      semi: ((base - 1) % 12 + 12) % 12,
+      suffix: flatMatch[3] ?? "",
+      isMinor: false,
+    };
+  }
+
+  // Minore italiano: MI-, LA-7, FA#-, MI-/7 (il trattino è qualità minore, non bemolle)
+  const minorMatch = t.match(/^(DO|RE|MI|FA|SOL|LA|SI)(#|\+)?-(.*)$/i);
+  if (minorMatch) {
+    const base = SOLFEGE_BASE[minorMatch[1].toUpperCase()];
+    if (base === undefined) return null;
+    let semi = base;
+    const acc = minorMatch[2];
+    if (acc === "#" || acc === "+") semi += 1;
+    return {
+      semi: ((semi % 12) + 12) % 12,
+      suffix: minorMatch[3] ?? "",
+      isMinor: true,
+    };
+  }
+
   const m = t.match(CHORD_TOKEN);
   if (!m) return null;
   const baseName = m[1].toUpperCase();
@@ -43,32 +93,38 @@ function parseToken(token: string): { semi: number; suffix: string } | null {
   else if (acc === "-") semi -= 1;
   semi = ((semi % 12) + 12) % 12;
   const suffix = (m[3] ?? "") + (m[4] ?? "");
-  return { semi, suffix };
+  return { semi, suffix, isMinor: false };
 }
 
 function formatSemi(semi: number, preferFlat: boolean): string {
   const s = ((semi % 12) + 12) % 12;
   const entry = SEMI_TO_SOLFEGE[s];
-  let acc = entry.acc;
-  if (preferFlat && acc === "#") {
+  if (preferFlat && entry.acc === "#") {
     const flatMap: Record<number, string> = {
-      1: "RE-",
-      3: "MI-",
-      6: "SOL-",
-      8: "LA-",
-      10: "SI-",
-      11: "DO-",
+      1: "REb",
+      3: "MIb",
+      6: "SOLb",
+      8: "LAb",
+      10: "SIb",
+      11: "DOb",
     };
     if (flatMap[s]) return flatMap[s];
   }
-  return entry.note + acc;
+  return entry.note + entry.acc;
+}
+
+function formatMinorRoot(semi: number): string {
+  return MINOR_ROOT[((semi % 12) + 12) % 12];
 }
 
 function transposeToken(token: string, semitones: number): string {
   const parsed = parseToken(token);
   if (!parsed || semitones === 0) return token;
-  const preferFlat = token.includes("-") || token.toLowerCase().includes("b");
+  const preferFlat = /[Bb]/.test(token) && !parsed.isMinor;
   const newSemi = ((parsed.semi + semitones) % 12 + 12) % 12;
+  if (parsed.isMinor) {
+    return formatMinorRoot(newSemi) + parsed.suffix;
+  }
   return formatSemi(newSemi, preferFlat) + parsed.suffix;
 }
 
