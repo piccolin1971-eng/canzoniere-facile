@@ -1,0 +1,97 @@
+[
+  {
+    "id": "longarone-santo",
+    "oldSubtitle": "",
+    "newSubtitle": "Gen Rosso (G)"
+  },
+  {
+    "id": "longarone-santo-s-gregorio",
+    "oldSubtitle": "S. GREGORIO",
+    "newSubtitle": "S. Gregorio (G)"
+  },
+  {
+    "id": "seminario-santo-gen-rosso",
+    "oldSubtitle": "Gen Rosso",
+    "newSubtitle": "Gen Rosso (S)"
+  },
+  {
+    "id": "seminario-santo-gen-verde",
+    "oldSubtitle": "Gen Verde",
+    "newSubtitle": "Gen Verde (S)"
+  },
+  {
+    "id": "seminario-santo-bonfitto",
+    "oldSubtitle": "Bonfitto",
+    "newSubtitle": "Bonfitto (S)"
+  },
+  {
+    "id": "seminario-santo-rock",
+    "oldSubtitle": "Rock",
+    "newSubtitle": "Rock (S)"
+  },
+  {
+    "id": "seminario-santo-macchetta",
+    "oldSubtitle": "Macchetta",
+    "newSubtitle": "Macchetta (S)"
+  },
+  {
+    "id": "wish-santo-osanna-nelle-altezze",
+    "oldSubtitle": "osanna nelle altezze",
+    "newSubtitle": "Osanna Nelle Altezze (W)"
+  },
+  {
+    "id": "loreto-santo-dio-del-cielo",
+    "oldSubtitle": "DIO DEL CIELO",
+    "newSubtitle": "Dio Del Cielo (R)"
+  },
+  {
+    "id": "loreto-santo-osanna-eh",
+    "oldSubtitle": "Osanna eh",
+    "newSubtitle": "Osanna eh (R)"
+  },
+  {
+    "id": "loreto-santo-d-ricci",
+    "oldSubtitle": "D. Ricci",
+    "newSubtitle": "D. Ricci (R)"
+  },
+  {
+    "id": "loreto-santo-bonfitto",
+    "oldSubtitle": "Bonfitto",
+    "newSubtitle": "Bonfitto (R)"
+  },
+  {
+    "id": "loreto-santo-f-buttazzo",
+    "oldSubtitle": "F. Buttazzo",
+    "newSubtitle": "F. Buttazzo (R)"
+  },
+  {
+    "id": "loreto-santo-alla-tua-festa",
+    "oldSubtitle": "Alla tua festa",
+    "newSubtitle": "Alla Tua Festa (R)"
+  },
+  {
+    "id": "loreto-santo-gen-rosso",
+    "oldSubtitle": "Gen Rosso",
+    "newSubtitle": "Gen Rosso (R)"
+  },
+  {
+    "id": "loreto-santo-canone",
+    "oldSubtitle": "canone",
+    "newSubtitle": "canone (R)"
+  },
+  {
+    "id": "loreto-santo-gen-verde",
+    "oldSubtitle": "Gen verde",
+    "newSubtitle": "Gen Verde (R)"
+  },
+  {
+    "id": "loreto-santo-gen-rosso-gen-verde",
+    "oldSubtitle": "Gen rosso, Gen verde",
+    "newSubtitle": "Gen Rosso, Gen Verde (R)"
+  },
+  {
+    "id": "loreto-santo-dall-amore-di-dio",
+    "oldSubtitle": "dall’amore di dio",
+    "newSubtitle": "Dall’amore di Dio (R)"
+  }
+]

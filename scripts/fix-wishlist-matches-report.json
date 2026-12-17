@@ -1,0 +1,29 @@
+{
+  "removed": [
+    "WL005 Sotto la tua protezione (wish-sotto-la-tua-protezione-m-zambuto)"
+  ],
+  "added": [
+    {
+      "id": "wish-bonum-est-taize",
+      "title": "Bonum est",
+      "note": "Tezè (Bonum est confidere)"
+    },
+    {
+      "id": "wish-insieme-e-piu-bello",
+      "title": "INSIEME È PIÙ BELLO",
+      "note": "≠ INSIEME : (Longarone)"
+    },
+    {
+      "id": "wish-ave-maria-di-lourdes",
+      "title": "Ave Maria di Lourdes",
+      "note": "≠ LG039 De Andrè"
+    },
+    {
+      "id": "wish-benedici-o-signore",
+      "title": "Benedici, o Signore",
+      "note": "≠ LG043 Spoladore"
+    }
+  ],
+  "skipped": [],
+  "finalCount": 135
+}

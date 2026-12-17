@@ -1,0 +1,43 @@
+{
+  "appliedAt": "2026-06-01T15:53:12.389Z",
+  "initialCount": 878,
+  "removedCount": 4,
+  "finalCount": 874,
+  "removed": [
+    {
+      "id": "a3",
+      "code": "A3",
+      "title": "Kyrie Eleison",
+      "subtitle": "Emberti / Gialloreti",
+      "source": "index.ts",
+      "matchField": "title"
+    },
+    {
+      "id": "a4",
+      "code": "A4",
+      "title": "Kyrie Eleison",
+      "subtitle": "Emberti / Gialloreti",
+      "source": "index.ts",
+      "matchField": "title"
+    },
+    {
+      "id": "a5",
+      "code": "A5",
+      "title": "Kyrie Togolese",
+      "source": "index.ts",
+      "matchField": "title"
+    },
+    {
+      "id": "a9",
+      "code": "A9",
+      "title": "Kyrie",
+      "subtitle": "Pardonne-moi Seigneur",
+      "source": "index.ts",
+      "matchField": "title"
+    }
+  ],
+  "edgeCases": {
+    "subtitleOnlyMatches": [],
+    "lyricsOnlyExcluded": "Songs with Kyrie only in line text were not matched"
+  }
+}

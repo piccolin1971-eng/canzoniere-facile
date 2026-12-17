@@ -1,0 +1,699 @@
+{
+  "sources": {
+    "longarone": {
+      "parsed": 49,
+      "added": 47,
+      "skippedDuplicate": 2,
+      "skippedQuality": 0
+    },
+    "seminario": {
+      "parsed": 62,
+      "added": 43,
+      "skippedDuplicate": 18,
+      "skippedQuality": 1
+    },
+    "atteso": {
+      "parsed": 1,
+      "added": 1,
+      "skippedDuplicate": 0,
+      "skippedQuality": 0
+    }
+  },
+  "added": [
+    {
+      "code": "LG001",
+      "title": "IO TI PRENDO COME MIA SPOSA",
+      "source": "longarone",
+      "lineCount": 93
+    },
+    {
+      "code": "LG002",
+      "title": "NOTE DI LUCE",
+      "source": "longarone",
+      "lineCount": 37
+    },
+    {
+      "code": "LG003",
+      "title": "OGGI PRENDO TE",
+      "source": "longarone",
+      "lineCount": 37
+    },
+    {
+      "code": "LG004",
+      "title": "OGNI MIA PAROLA",
+      "source": "longarone",
+      "lineCount": 73
+    },
+    {
+      "code": "LG005",
+      "title": "ORA È TEMPO DI GIOIA",
+      "source": "longarone",
+      "lineCount": 26
+    },
+    {
+      "code": "LG006",
+      "title": "ORA SO",
+      "source": "longarone",
+      "lineCount": 16
+    },
+    {
+      "code": "LG007",
+      "title": "PADRE MIO",
+      "source": "longarone",
+      "lineCount": 28
+    },
+    {
+      "code": "LG008",
+      "title": "PADRE NOSTRO DI S. ANDREA",
+      "source": "longarone",
+      "lineCount": 21
+    },
+    {
+      "code": "LG009",
+      "title": "PANE DEL CIELO",
+      "source": "longarone",
+      "lineCount": 34
+    },
+    {
+      "code": "LG010",
+      "title": "QUALE GIOIA",
+      "source": "longarone",
+      "lineCount": 28
+    },
+    {
+      "code": "LG011",
+      "title": "QUANDO BUSSERÒ",
+      "source": "longarone",
+      "lineCount": 36
+    },
+    {
+      "code": "LG012",
+      "title": "RESTA QUI CON NOI",
+      "source": "longarone",
+      "lineCount": 56
+    },
+    {
+      "code": "LG013",
+      "title": "RISUSCITÒ ALLELUIA",
+      "source": "longarone",
+      "lineCount": 23
+    },
+    {
+      "code": "LG014",
+      "title": "SAN FRANCESCO",
+      "source": "longarone",
+      "lineCount": 63
+    },
+    {
+      "code": "LG015",
+      "title": "SANTO",
+      "source": "longarone",
+      "lineCount": 19
+    },
+    {
+      "code": "LG016",
+      "title": "SAMUEL",
+      "source": "longarone",
+      "lineCount": 31
+    },
+    {
+      "code": "LG017",
+      "title": "SE MI ACCOGLI",
+      "source": "longarone",
+      "lineCount": 30
+    },
+    {
+      "code": "LG018",
+      "title": "SEGNI NUOVI",
+      "source": "longarone",
+      "lineCount": 24
+    },
+    {
+      "code": "LG019",
+      "title": "SEI SOLO TU",
+      "source": "longarone",
+      "lineCount": 33
+    },
+    {
+      "code": "LG020",
+      "title": "SENZA FRONTIERE",
+      "source": "longarone",
+      "lineCount": 56
+    },
+    {
+      "code": "LG021",
+      "title": "SERVO PER AMORE",
+      "source": "longarone",
+      "lineCount": 37
+    },
+    {
+      "code": "LG022",
+      "title": "SONO GRAZIE",
+      "source": "longarone",
+      "lineCount": 30
+    },
+    {
+      "code": "LG023",
+      "title": "SU ALI D'AQUILA",
+      "source": "longarone",
+      "lineCount": 35
+    },
+    {
+      "code": "LG024",
+      "title": "SYMBOLUM '77",
+      "source": "longarone",
+      "lineCount": 30
+    },
+    {
+      "code": "LG025",
+      "title": "SYMBOLUM '80",
+      "source": "longarone",
+      "lineCount": 64
+    },
+    {
+      "code": "LG026",
+      "title": "TE AL CENTRO DEL MIO CUORE",
+      "source": "longarone",
+      "lineCount": 31
+    },
+    {
+      "code": "LG027",
+      "title": "TU SEI",
+      "source": "longarone",
+      "lineCount": 39
+    },
+    {
+      "code": "LG028",
+      "title": "TU IL MIO RIFUGIO DIO",
+      "source": "longarone",
+      "lineCount": 30
+    },
+    {
+      "code": "LG029",
+      "title": "UN CANTICO NUOVO",
+      "source": "longarone",
+      "lineCount": 24
+    },
+    {
+      "code": "LG030",
+      "title": "VENITE ALLA FESTA",
+      "source": "longarone",
+      "lineCount": 49
+    },
+    {
+      "code": "LG031",
+      "title": "VIENI E SEGUIMI",
+      "source": "longarone",
+      "lineCount": 39
+    },
+    {
+      "code": "LG032",
+      "title": "VIENI INSIEME A ME",
+      "source": "longarone",
+      "lineCount": 18
+    },
+    {
+      "code": "LG033",
+      "title": "INSIEME :",
+      "source": "longarone",
+      "lineCount": 18
+    },
+    {
+      "code": "LG034",
+      "title": "VIVERE LA VITA",
+      "source": "longarone",
+      "lineCount": 34
+    },
+    {
+      "code": "LG035",
+      "title": "VOCAZIONE",
+      "source": "longarone",
+      "lineCount": 24
+    },
+    {
+      "code": "LG036",
+      "title": "SIGNORE PIETÀ",
+      "source": "longarone",
+      "lineCount": 8
+    },
+    {
+      "code": "LG037",
+      "title": "AMEN",
+      "subtitle": "U.S.A.",
+      "source": "longarone",
+      "lineCount": 6
+    },
+    {
+      "code": "LG038",
+      "title": "SANTO",
+      "subtitle": "S. GREGORIO",
+      "source": "longarone",
+      "lineCount": 30
+    },
+    {
+      "code": "LG039",
+      "title": "AVE MARIA",
+      "source": "longarone",
+      "lineCount": 19
+    },
+    {
+      "code": "LG040",
+      "title": "NON FERMARTI ORA",
+      "source": "longarone",
+      "lineCount": 18
+    },
+    {
+      "code": "LG041",
+      "title": "TU SIA BENEDETTA",
+      "source": "longarone",
+      "lineCount": 23
+    },
+    {
+      "code": "LG042",
+      "title": "SALVE REGINA",
+      "source": "longarone",
+      "lineCount": 9
+    },
+    {
+      "code": "LG043",
+      "title": "BENEDICI",
+      "source": "longarone",
+      "lineCount": 56
+    },
+    {
+      "code": "LG044",
+      "title": "MIA FORZA E MIO CANTO",
+      "source": "longarone",
+      "lineCount": 30
+    },
+    {
+      "code": "LG045",
+      "title": "ASTRO DEL CIEL",
+      "source": "longarone",
+      "lineCount": 12
+    },
+    {
+      "code": "LG046",
+      "title": "TUTTO IL MIO AMORE",
+      "source": "longarone",
+      "lineCount": 30
+    },
+    {
+      "code": "LG047",
+      "title": "CREDO IN TE",
+      "source": "longarone",
+      "lineCount": 30
+    },
+    {
+      "code": "SM001",
+      "title": "SANTO",
+      "subtitle": "Gen Rosso",
+      "source": "seminario",
+      "lineCount": 20
+    },
+    {
+      "code": "SM002",
+      "title": "SANTO",
+      "subtitle": "Gen Verde",
+      "source": "seminario",
+      "lineCount": 20
+    },
+    {
+      "code": "SM003",
+      "title": "SANTO",
+      "subtitle": "Bonfitto",
+      "source": "seminario",
+      "lineCount": 24
+    },
+    {
+      "code": "SM004",
+      "title": "SANTO",
+      "subtitle": "Rock",
+      "source": "seminario",
+      "lineCount": 20
+    },
+    {
+      "code": "SM005",
+      "title": "SANTO",
+      "subtitle": "Macchetta",
+      "source": "seminario",
+      "lineCount": 20
+    },
+    {
+      "code": "SM006",
+      "title": "ALLELUIA",
+      "subtitle": "Mirco Caldart",
+      "source": "seminario",
+      "lineCount": 8
+    },
+    {
+      "code": "SM007",
+      "title": "ALLELUIA",
+      "subtitle": "Varnavà-Costa",
+      "source": "seminario",
+      "lineCount": 31
+    },
+    {
+      "code": "SM008",
+      "title": "ALLELUIA",
+      "subtitle": "è risorto",
+      "source": "seminario",
+      "lineCount": 18
+    },
+    {
+      "code": "SM009",
+      "title": "ALLELUIA",
+      "subtitle": "Gesù è il re",
+      "source": "seminario",
+      "lineCount": 18
+    },
+    {
+      "code": "SM010",
+      "title": "ALLELUIA",
+      "subtitle": "La tua Parola Signor",
+      "source": "seminario",
+      "lineCount": 12
+    },
+    {
+      "code": "SM011",
+      "title": "ALLELUIA",
+      "subtitle": "La nostra festa",
+      "source": "seminario",
+      "lineCount": 20
+    },
+    {
+      "code": "SM012",
+      "title": "ALLELUIA",
+      "subtitle": "ed oggi ancora",
+      "source": "seminario",
+      "lineCount": 16
+    },
+    {
+      "code": "SM013",
+      "title": "ALZATI E RISPLENDI",
+      "source": "seminario",
+      "lineCount": 45
+    },
+    {
+      "code": "SM014",
+      "title": "ANDATE PER LE STRADE",
+      "source": "seminario",
+      "lineCount": 22
+    },
+    {
+      "code": "SM015",
+      "title": "BENEDETTO SEI TU",
+      "source": "seminario",
+      "lineCount": 24
+    },
+    {
+      "code": "SM016",
+      "title": "COLORI",
+      "source": "seminario",
+      "lineCount": 23
+    },
+    {
+      "code": "SM017",
+      "title": "COME È GRANDE",
+      "source": "seminario",
+      "lineCount": 20
+    },
+    {
+      "code": "SM018",
+      "title": "COME IL FIUME",
+      "source": "seminario",
+      "lineCount": 12
+    },
+    {
+      "code": "SM019",
+      "title": "COME MARIA",
+      "source": "seminario",
+      "lineCount": 84
+    },
+    {
+      "code": "SM020",
+      "title": "DOLCE SENTIRE",
+      "source": "seminario",
+      "lineCount": 21
+    },
+    {
+      "code": "SM021",
+      "title": "È BELLO ANDAR",
+      "source": "seminario",
+      "lineCount": 89
+    },
+    {
+      "code": "SM022",
+      "title": "GESÙ PER LE STRADE",
+      "source": "seminario",
+      "lineCount": 20
+    },
+    {
+      "code": "SM023",
+      "title": "GIOVANE DONNA",
+      "source": "seminario",
+      "lineCount": 20
+    },
+    {
+      "code": "SM024",
+      "title": "GLORIA",
+      "source": "seminario",
+      "lineCount": 33
+    },
+    {
+      "code": "SM025",
+      "title": "GRANDI COSE",
+      "source": "seminario",
+      "lineCount": 22
+    },
+    {
+      "code": "SM026",
+      "title": "HO ABBANDONATO",
+      "source": "seminario",
+      "lineCount": 49
+    },
+    {
+      "code": "SM027",
+      "title": "IO LO SO SIGNORE",
+      "source": "seminario",
+      "lineCount": 48
+    },
+    {
+      "code": "SM028",
+      "title": "IO TI OFFRO",
+      "source": "seminario",
+      "lineCount": 16
+    },
+    {
+      "code": "SM029",
+      "title": "LASCIA CHE",
+      "source": "seminario",
+      "lineCount": 24
+    },
+    {
+      "code": "SM030",
+      "title": "LAUDATO SI'",
+      "source": "seminario",
+      "lineCount": 24
+    },
+    {
+      "code": "SM031",
+      "title": "LAUDATO SII",
+      "source": "seminario",
+      "lineCount": 24
+    },
+    {
+      "code": "SM032",
+      "title": "MA IL VOSTRO POSTO",
+      "source": "seminario",
+      "lineCount": 39
+    },
+    {
+      "code": "SM033",
+      "title": "MIO SIGNOR CHE MATTINO",
+      "source": "seminario",
+      "lineCount": 24
+    },
+    {
+      "code": "SM034",
+      "title": "OSANNA EH",
+      "source": "seminario",
+      "lineCount": 16
+    },
+    {
+      "code": "SM035",
+      "title": "PADRE NOSTRO",
+      "source": "seminario",
+      "lineCount": 24
+    },
+    {
+      "code": "SM036",
+      "title": "RISURREZIONE",
+      "source": "seminario",
+      "lineCount": 41
+    },
+    {
+      "code": "SM037",
+      "title": "SAN DAMIANO",
+      "source": "seminario",
+      "lineCount": 24
+    },
+    {
+      "code": "SM038",
+      "title": "SIAMO ARRIVATI",
+      "source": "seminario",
+      "lineCount": 24
+    },
+    {
+      "code": "SM039",
+      "title": "SIGNORE DA CHI ANDREMO",
+      "source": "seminario",
+      "lineCount": 22
+    },
+    {
+      "code": "SM040",
+      "title": "TUTTE LE PROMESSE",
+      "source": "seminario",
+      "lineCount": 57
+    },
+    {
+      "code": "SM041",
+      "title": "ADESSO TU SEI QUI",
+      "source": "seminario",
+      "lineCount": 17
+    },
+    {
+      "code": "SM042",
+      "title": "VA' PER LE VIE DEL MONDO",
+      "source": "seminario",
+      "lineCount": 16
+    },
+    {
+      "code": "SM043",
+      "title": "RIUNITI DALLA TUA PAROLA",
+      "source": "seminario",
+      "lineCount": 116
+    },
+    {
+      "code": "AT001",
+      "title": "L'Atteso",
+      "source": "atteso",
+      "lineCount": 75
+    }
+  ],
+  "skipped": [
+    {
+      "title": "SANTO",
+      "reason": "duplicate",
+      "source": "longarone"
+    },
+    {
+      "title": "SANTO",
+      "reason": "duplicate",
+      "source": "longarone"
+    },
+    {
+      "title": "SANTO",
+      "subtitle": "Gen Verde",
+      "reason": "duplicate",
+      "source": "seminario"
+    },
+    {
+      "title": "BENEDICI",
+      "reason": "duplicate",
+      "source": "seminario"
+    },
+    {
+      "title": "NOTE DI LUCE",
+      "reason": "duplicate",
+      "source": "seminario"
+    },
+    {
+      "title": "OGNI MIA PAROLA",
+      "reason": "duplicate",
+      "source": "seminario"
+    },
+    {
+      "title": "PADRE MIO",
+      "reason": "duplicate",
+      "source": "seminario"
+    },
+    {
+      "title": "PADRE NOSTRO DI S. ANDREA",
+      "reason": "missing chords",
+      "source": "seminario"
+    },
+    {
+      "title": "PANE DEL CIELO",
+      "reason": "duplicate",
+      "source": "seminario"
+    },
+    {
+      "title": "QUALE GIOIA",
+      "reason": "duplicate",
+      "source": "seminario"
+    },
+    {
+      "title": "RESTA QUI CON NOI",
+      "reason": "duplicate",
+      "source": "seminario"
+    },
+    {
+      "title": "SYMBOLUM '77",
+      "reason": "duplicate",
+      "source": "seminario"
+    },
+    {
+      "title": "SE MI ACCOGLI",
+      "reason": "duplicate",
+      "source": "seminario"
+    },
+    {
+      "title": "SEGNI NUOVI",
+      "reason": "duplicate",
+      "source": "seminario"
+    },
+    {
+      "title": "SEI SOLO TU",
+      "reason": "duplicate",
+      "source": "seminario"
+    },
+    {
+      "title": "SERVO PER AMORE",
+      "reason": "duplicate",
+      "source": "seminario"
+    },
+    {
+      "title": "SU ALI D'AQUILA",
+      "reason": "duplicate",
+      "source": "seminario"
+    },
+    {
+      "title": "SYMBOLUM '80",
+      "reason": "duplicate",
+      "source": "seminario"
+    },
+    {
+      "title": "VOCAZIONE",
+      "reason": "duplicate",
+      "source": "seminario"
+    },
+    {
+      "title": "SALVE REGINA",
+      "reason": "duplicate",
+      "source": "seminario"
+    },
+    {
+      "title": "TE AL CENTRO DEL MIO CUORE",
+      "reason": "duplicate",
+      "source": "seminario"
+    }
+  ],
+  "totals": {
+    "parsedTotal": 112,
+    "uniqueAfterDedup": 91,
+    "skippedDuplicate": 20,
+    "skippedQuality": 1,
+    "currentCatalogFiltered": 53
+  }
+}

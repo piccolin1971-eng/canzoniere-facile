@@ -1,0 +1,872 @@
+{
+  "dryRun": true,
+  "sourceLines": 3655,
+  "parsedSongs": 123,
+  "imported": [
+    {
+      "id": "genrosso-c-e-bisogno-di-silenzio-c-e-bisogno-di-ascoltare",
+      "code": "GR001",
+      "title": "C'è bisogno di silenzio, c'è bisogno di ascoltare",
+      "subtitle": "Gen Rosso",
+      "lines": 6
+    },
+    {
+      "id": "genrosso-c-e-bisogno-di-fermarsi-c-e-bisogno-di-aspettare",
+      "code": "GR002",
+      "title": "C'è bisogno di fermarsi, c'è bisogno di aspettare",
+      "subtitle": "Gen Rosso",
+      "lines": 7
+    },
+    {
+      "id": "genrosso-c-e-bisogno-di-un-amore-vero-gen-rosso",
+      "code": "GR003",
+      "title": "C'è bisogno di un amore vero",
+      "subtitle": "Gen Rosso",
+      "lines": 20
+    },
+    {
+      "id": "genrosso-c-e-bisogno-di-memoria-c-e-bisogno-di-pensare-ge",
+      "code": "GR004",
+      "title": "C'è bisogno di memoria, c'è bisogno di pensare",
+      "subtitle": "Gen Rosso",
+      "lines": 46
+    },
+    {
+      "id": "genrosso-cosa-mai-dara-forza-alla-mia-voce-gen-rosso",
+      "code": "GR005",
+      "title": "Cosa mai darà forza alla mia voce",
+      "subtitle": "Gen Rosso",
+      "lines": 5
+    },
+    {
+      "id": "genrosso-stanca-nella-sera-dorme-la-collina-gen-rosso",
+      "code": "GR006",
+      "title": "Stanca nella sera dorme la collina",
+      "subtitle": "Gen Rosso",
+      "lines": 14
+    },
+    {
+      "id": "genrosso-neath-the-shore-waves-of-promise-boom-gen-rosso",
+      "code": "GR007",
+      "title": "'neath the shore waves of promise boom",
+      "subtitle": "Gen Rosso",
+      "lines": 11
+    },
+    {
+      "id": "genrosso-mother-earth-bless-your-children-gen-rosso",
+      "code": "GR008",
+      "title": "Mother earth bless your children",
+      "subtitle": "Gen Rosso",
+      "lines": 16
+    },
+    {
+      "id": "genrosso-si-la6-sol7-fa-7-mi-7-fa-7-2v-gen-rosso",
+      "code": "GR009",
+      "title": "Si- La6 Sol7+ Fa#-7 Mi-7 Fa#-7 (2v)",
+      "subtitle": "Gen Rosso",
+      "lines": 14
+    },
+    {
+      "id": "genrosso-io-io-la-voglio-guardare-gen-rosso",
+      "code": "GR010",
+      "title": "Io, io la voglio guardare",
+      "subtitle": "Gen Rosso",
+      "lines": 17
+    },
+    {
+      "id": "genrosso-nuvole-nuvole-nuvole-nuvole-gen-rosso",
+      "code": "GR011",
+      "title": "Nuvole, nuvole, nuvole, nuvole",
+      "subtitle": "Gen Rosso",
+      "lines": 5
+    },
+    {
+      "id": "genrosso-cambiano-cambiano-cambiano-cambiano-gen-rosso",
+      "code": "GR012",
+      "title": "Cambiano, cambiano, cambiano, cambiano",
+      "subtitle": "Gen Rosso",
+      "lines": 12
+    },
+    {
+      "id": "genrosso-se-le-nostre-anime-fossero-gabbiani-gen-rosso",
+      "code": "GR013",
+      "title": "Se le nostre anime fossero gabbiani",
+      "subtitle": "Gen Rosso",
+      "lines": 11
+    },
+    {
+      "id": "genrosso-siamo-come-gli-aquiloni-gen-rosso",
+      "code": "GR014",
+      "title": "Siamo come gli aquiloni",
+      "subtitle": "Gen Rosso",
+      "lines": 14
+    },
+    {
+      "id": "genrosso-e-stando-soli-ci-si-sente-gen-rosso",
+      "code": "GR015",
+      "title": "E stando soli ci si sente",
+      "subtitle": "Gen Rosso",
+      "lines": 5
+    },
+    {
+      "id": "genrosso-e-stando-soli-che-cosa-sei-non-lo-sai-piu-gen-ro",
+      "code": "GR016",
+      "title": "E stando soli che cosa sei non lo sai più.",
+      "subtitle": "Gen Rosso",
+      "lines": 15
+    },
+    {
+      "id": "genrosso-dire-di-no-ai-consigli-per-consumatori-gen-rosso",
+      "code": "GR017",
+      "title": "Dire di no ai consigli per consumatori",
+      "subtitle": "Gen Rosso",
+      "lines": 19
+    },
+    {
+      "id": "genrosso-nanna-na-yo-loyal-boomerang-will-take-its-turn-g",
+      "code": "GR018",
+      "title": "Nanna na yò Loyal boomerang will take its turn",
+      "subtitle": "Gen Rosso",
+      "lines": 29
+    },
+    {
+      "id": "genrosso-cocktail-di-stelle-alla-tv-gen-rosso",
+      "code": "GR019",
+      "title": "Cocktail di stelle alla TV",
+      "subtitle": "Gen Rosso",
+      "lines": 11
+    },
+    {
+      "id": "genrosso-tutto-e-o-k-tutto-e-top-tutto-e-all-right-gen-ro",
+      "code": "GR020",
+      "title": "Tutto è O.K. tutto è top tutto è all right",
+      "subtitle": "Gen Rosso",
+      "lines": 22
+    },
+    {
+      "id": "genrosso-mondo-futuro-mondo-del-2-000-gen-rosso",
+      "code": "GR021",
+      "title": "Mondo futuro, mondo del 2.000",
+      "subtitle": "Gen Rosso",
+      "lines": 5
+    },
+    {
+      "id": "genrosso-voglio-vivere-in-un-mondo-senza-armi-gen-rosso",
+      "code": "GR022",
+      "title": "Voglio vivere in un mondo senza armi",
+      "subtitle": "Gen Rosso",
+      "lines": 5
+    },
+    {
+      "id": "genrosso-eh-oh-eh-oh-il-sereno-torna-ancora-sopra-gen-ros",
+      "code": "GR023",
+      "title": "Eh oh, eh oh, il sereno torna ancora sopra.",
+      "subtitle": "Gen Rosso",
+      "lines": 10
+    },
+    {
+      "id": "genrosso-eh-oh-eh-oh-2v-gen-rosso",
+      "code": "GR024",
+      "title": "Eh oh, eh oh... (2v)",
+      "subtitle": "Gen Rosso",
+      "lines": 8
+    },
+    {
+      "id": "genrosso-mondo-al-contrario-mondo-immaginario-gen-rosso",
+      "code": "GR025",
+      "title": "Mondo al contrario, mondo immaginario",
+      "subtitle": "Gen Rosso",
+      "lines": 8
+    },
+    {
+      "id": "genrosso-fa-re7-fa-gen-rosso",
+      "code": "GR026",
+      "title": "Fa#- Re7+ Fa#-",
+      "subtitle": "Gen Rosso",
+      "lines": 26
+    },
+    {
+      "id": "genrosso-io-lo-so-che-lo-farai-meraviglioso-gen-rosso",
+      "code": "GR027",
+      "title": "Io lo so che lo farai meraviglioso",
+      "subtitle": "Gen Rosso",
+      "lines": 8
+    },
+    {
+      "id": "genrosso-al-centro-del-presente-gen-rosso-sib",
+      "code": "GR028",
+      "title": "Al centro del presente",
+      "subtitle": "Gen Rosso (Sib)",
+      "lines": 10
+    },
+    {
+      "id": "genrosso-lui-va-a-scuola-ma-non-sa-perche-gen-rosso",
+      "code": "GR029",
+      "title": "Lui va a scuola, ma non sa perché",
+      "subtitle": "Gen Rosso",
+      "lines": 7
+    },
+    {
+      "id": "genrosso-lui-non-ha-tempo-per-nessuno-gen-rosso",
+      "code": "GR030",
+      "title": "Lui non ha tempo per nessuno.",
+      "subtitle": "Gen Rosso",
+      "lines": 21
+    },
+    {
+      "id": "genrosso-e-se-in-quest-attimo-tu-ami-gen-rosso",
+      "code": "GR031",
+      "title": "E se in quest'attimo tu ami",
+      "subtitle": "Gen Rosso",
+      "lines": 5
+    },
+    {
+      "id": "genrosso-chi-si-tirera-indietro-chi-lo-fara-gen-rosso",
+      "code": "GR032",
+      "title": "Chi si tirerà indietro chi lo farà",
+      "subtitle": "Gen Rosso",
+      "lines": 7
+    },
+    {
+      "id": "genrosso-e-l-unita-gen-rosso",
+      "code": "GR033",
+      "title": "È l'unità",
+      "subtitle": "Gen Rosso",
+      "lines": 16
+    },
+    {
+      "id": "genrosso-come-sarebbe-il-mondo-gen-rosso",
+      "code": "GR034",
+      "title": "Come sarebbe il mondo",
+      "subtitle": "Gen Rosso",
+      "lines": 4
+    },
+    {
+      "id": "genrosso-lava-via-le-macchie-della-terra-gen-rosso",
+      "code": "GR035",
+      "title": "Lava via le macchie della terra",
+      "subtitle": "Gen Rosso",
+      "lines": 9
+    },
+    {
+      "id": "genrosso-tu-ci-spingi-verso-un-punto-che-gen-rosso",
+      "code": "GR036",
+      "title": "Tu ci spingi verso un punto che",
+      "subtitle": "Gen Rosso",
+      "lines": 17
+    },
+    {
+      "id": "genrosso-io-vorrei-gen-rosso",
+      "code": "GR037",
+      "title": "Io vorrei",
+      "subtitle": "Gen Rosso",
+      "lines": 13
+    },
+    {
+      "id": "genrosso-io-vorrei-io-vorrei-gen-rosso",
+      "code": "GR038",
+      "title": "Io vorrei, io vorrei",
+      "subtitle": "Gen Rosso",
+      "lines": 32
+    },
+    {
+      "id": "genrosso-davide-e-golia-gen-rosso",
+      "code": "GR039",
+      "title": "Davide e Golia",
+      "subtitle": "Gen Rosso",
+      "lines": 14
+    },
+    {
+      "id": "genrosso-solo-restavi-li-gen-rosso",
+      "code": "GR040",
+      "title": "Solo restavi lì",
+      "subtitle": "Gen Rosso",
+      "lines": 15
+    },
+    {
+      "id": "genrosso-se-vuoi-diventerai-gen-rosso",
+      "code": "GR041",
+      "title": "Se vuoi, diventerai",
+      "subtitle": "Gen Rosso",
+      "lines": 11
+    },
+    {
+      "id": "genrosso-immagini-gen-rosso",
+      "code": "GR042",
+      "title": "Immagini",
+      "subtitle": "Gen Rosso",
+      "lines": 13
+    },
+    {
+      "id": "genrosso-ma-tu-che-vedi-gen-rosso",
+      "code": "GR043",
+      "title": "Ma Tu che vedi",
+      "subtitle": "Gen Rosso",
+      "lines": 5
+    },
+    {
+      "id": "genrosso-amatevi-amatevi-come-ho-amato-voi-gen-rosso",
+      "code": "GR044",
+      "title": "Amatevi. Amatevi come ho amato voi.",
+      "subtitle": "Gen Rosso",
+      "lines": 15
+    },
+    {
+      "id": "genrosso-sei-l-unico-che-puo-gen-rosso",
+      "code": "GR045",
+      "title": "Sei l'unico che può",
+      "subtitle": "Gen Rosso",
+      "lines": 14
+    },
+    {
+      "id": "genrosso-ancora-una-volta-gen-rosso",
+      "code": "GR046",
+      "title": "Ancora una volta",
+      "subtitle": "Gen Rosso",
+      "lines": 10
+    },
+    {
+      "id": "genrosso-sol7-fa-7-gen-rosso",
+      "code": "GR047",
+      "title": "Sol7+ Fa#-7",
+      "subtitle": "Gen Rosso",
+      "lines": 6
+    },
+    {
+      "id": "genrosso-ha-rughe-di-sudore-attorno-agli-occhi-gen-rosso",
+      "code": "GR048",
+      "title": "Ha rughe di sudore attorno agli occhi",
+      "subtitle": "Gen Rosso",
+      "lines": 12
+    },
+    {
+      "id": "genrosso-non-voglio-piu-sapere-gen-rosso",
+      "code": "GR049",
+      "title": "Non voglio più sapere",
+      "subtitle": "Gen Rosso",
+      "lines": 58
+    },
+    {
+      "id": "genrosso-la7-re7-la7-re7-gen-rosso",
+      "code": "GR050",
+      "title": "La7+ Re7+ La7+ Re7+",
+      "subtitle": "Gen Rosso",
+      "lines": 13
+    },
+    {
+      "id": "genrosso-seguiva-un-richiamo-gen-rosso",
+      "code": "GR051",
+      "title": "Seguiva un richiamo",
+      "subtitle": "Gen Rosso",
+      "lines": 11
+    },
+    {
+      "id": "genrosso-viaggiavi-sul-crinale-gen-rosso",
+      "code": "GR052",
+      "title": "Viaggiavi sul crinale",
+      "subtitle": "Gen Rosso",
+      "lines": 9
+    },
+    {
+      "id": "genrosso-fiore-che-morendo-gen-rosso",
+      "code": "GR053",
+      "title": "Fiore che morendo",
+      "subtitle": "Gen Rosso",
+      "lines": 4
+    },
+    {
+      "id": "genrosso-guardano-lontano-gen-rosso-do",
+      "code": "GR054",
+      "title": "Guardano lontano",
+      "subtitle": "Gen Rosso (Do)",
+      "lines": 16
+    },
+    {
+      "id": "genrosso-uomini-uomini-d-oggi-che-guardano-lontano-gen-ro",
+      "code": "GR055",
+      "title": "Uomini. Uomini d'oggi che guardano lontano.",
+      "subtitle": "Gen Rosso",
+      "lines": 7
+    },
+    {
+      "id": "genrosso-quando-la-vita-non-ha-dignita-gen-rosso",
+      "code": "GR056",
+      "title": "Quando la vita non ha dignità",
+      "subtitle": "Gen Rosso",
+      "lines": 14
+    },
+    {
+      "id": "genrosso-eppure-nella-notte-vedo-piu-lontano-gen-rosso",
+      "code": "GR057",
+      "title": "Eppure, nella notte vedo più lontano",
+      "subtitle": "Gen Rosso",
+      "lines": 17
+    },
+    {
+      "id": "genrosso-oltre-la-notte-oltre-l-invisibile-gen-rosso",
+      "code": "GR058",
+      "title": "Oltre la notte, oltre l'invisibile",
+      "subtitle": "Gen Rosso",
+      "lines": 350
+    },
+    {
+      "id": "genrosso-tu-che-abiti-il-cielo-gen-rosso",
+      "code": "GR059",
+      "title": "Tu, che abiti il cielo.",
+      "subtitle": "Gen Rosso",
+      "lines": 11
+    },
+    {
+      "id": "genrosso-come-sabbia-fra-le-dita-gen-rosso",
+      "code": "GR060",
+      "title": "Come sabbia fra le dita",
+      "subtitle": "Gen Rosso",
+      "lines": 7
+    },
+    {
+      "id": "genrosso-sempre-nuovo-e-il-tuo-modo-gen-rosso",
+      "code": "GR061",
+      "title": "Sempre nuovo è il tuo modo",
+      "subtitle": "Gen Rosso",
+      "lines": 113
+    },
+    {
+      "id": "genrosso-infinito-gen-rosso",
+      "code": "GR062",
+      "title": "Infinito",
+      "subtitle": "Gen Rosso",
+      "lines": 15
+    },
+    {
+      "id": "genrosso-la-tua-voce-eco-in-me-dentro-l-immensita-gen-ros",
+      "code": "GR063",
+      "title": "La tua voce, eco in me, dentro l'immensità.",
+      "subtitle": "Gen Rosso",
+      "lines": 11
+    },
+    {
+      "id": "genrosso-non-posso-non-cantare-per-amore-gen-rosso",
+      "code": "GR064",
+      "title": "Non posso non cantare per amore.",
+      "subtitle": "Gen Rosso",
+      "lines": 30
+    },
+    {
+      "id": "genrosso-pensarti-li-solo-su-quel-legno-gen-rosso",
+      "code": "GR065",
+      "title": "Pensarti lì solo su quel legno",
+      "subtitle": "Gen Rosso",
+      "lines": 6
+    },
+    {
+      "id": "genrosso-tu-l-hai-cancellato-gen-rosso",
+      "code": "GR066",
+      "title": "Tu l'hai cancellato",
+      "subtitle": "Gen Rosso",
+      "lines": 14
+    },
+    {
+      "id": "genrosso-e-troppo-forte-e-troppo-grande-gen-rosso",
+      "code": "GR067",
+      "title": "È troppo forte, è troppo grande",
+      "subtitle": "Gen Rosso",
+      "lines": 5
+    },
+    {
+      "id": "genrosso-tu-che-hai-dato-la-vita-per-me-gen-rosso",
+      "code": "GR068",
+      "title": "Tu che hai dato la vita per me.",
+      "subtitle": "Gen Rosso",
+      "lines": 73
+    },
+    {
+      "id": "genrosso-semina-la-pace-e-tu-vedrai-gen-rosso",
+      "code": "GR069",
+      "title": "Semina la pace e tu vedrai",
+      "subtitle": "Gen Rosso",
+      "lines": 33
+    },
+    {
+      "id": "genrosso-dagli-abissi-del-suo-cielo-gen-rosso",
+      "code": "GR070",
+      "title": "Dagli abissi del suo cielo",
+      "subtitle": "Gen Rosso",
+      "lines": 11
+    },
+    {
+      "id": "genrosso-e-una-madre-ci-lascio-gen-rosso",
+      "code": "GR071",
+      "title": "E una Madre ci lasciò",
+      "subtitle": "Gen Rosso",
+      "lines": 130
+    },
+    {
+      "id": "genrosso-una-notte-di-sudore-gen-rosso",
+      "code": "GR072",
+      "title": "Una notte di sudore",
+      "subtitle": "Gen Rosso",
+      "lines": 7
+    },
+    {
+      "id": "genrosso-ma-la-voce-che-ti-chiama-gen-rosso",
+      "code": "GR073",
+      "title": "Ma la voce che ti chiama",
+      "subtitle": "Gen Rosso",
+      "lines": 22
+    },
+    {
+      "id": "genrosso-e-sarai-luce-per-gli-uomini-gen-rosso",
+      "code": "GR074",
+      "title": "E sarai luce per gli uomini",
+      "subtitle": "Gen Rosso",
+      "lines": 7
+    },
+    {
+      "id": "genrosso-e-per-questa-strada-va-va-gen-rosso",
+      "code": "GR075",
+      "title": "E per questa strada va', va'",
+      "subtitle": "Gen Rosso",
+      "lines": 4
+    },
+    {
+      "id": "genrosso-ed-ora-possiamo-cantare-possiamo-gridare-gen-ros",
+      "code": "GR076",
+      "title": "Ed ora possiamo cantare, possiamo gridare",
+      "subtitle": "Gen Rosso",
+      "lines": 13
+    },
+    {
+      "id": "genrosso-nebbia-e-freddo-giorni-lunghi-e-amari-gen-rosso",
+      "code": "GR077",
+      "title": "Nebbia e freddo, giorni lunghi e amari",
+      "subtitle": "Gen Rosso",
+      "lines": 15
+    },
+    {
+      "id": "genrosso-facci-uno-come-il-pane-gen-rosso",
+      "code": "GR078",
+      "title": "Facci uno come il pane",
+      "subtitle": "Gen Rosso",
+      "lines": 12
+    },
+    {
+      "id": "genrosso-nella-tua-casa-so-che-t-incontrero-gen-rosso",
+      "code": "GR079",
+      "title": "Nella tua casa so che t'incontrerò",
+      "subtitle": "Gen Rosso",
+      "lines": 7
+    },
+    {
+      "id": "genrosso-e-cielo-limpido-e-gioia-pura-che-gen-rosso",
+      "code": "GR080",
+      "title": "È cielo limpido, è gioia pura che",
+      "subtitle": "Gen Rosso",
+      "lines": 14
+    },
+    {
+      "id": "genrosso-come-vorrei-amarti-gen-rosso",
+      "code": "GR081",
+      "title": "Come vorrei amarti",
+      "subtitle": "Gen Rosso",
+      "lines": 42
+    },
+    {
+      "id": "genrosso-fa-si-fa-gen-rosso",
+      "code": "GR082",
+      "title": "Fa#- Si- Fa#-",
+      "subtitle": "Gen Rosso",
+      "lines": 157
+    },
+    {
+      "id": "genrosso-c-e-una-legge-vera-nella-vita-gen-rosso",
+      "code": "GR083",
+      "title": "C'è una legge vera nella vita",
+      "subtitle": "Gen Rosso",
+      "lines": 16
+    },
+    {
+      "id": "genrosso-dal-mare-sale-l-acqua-al-cielo-per-amore-gen-ros",
+      "code": "GR084",
+      "title": "Dal mare sale l'acqua al cielo per amore",
+      "subtitle": "Gen Rosso",
+      "lines": 128
+    },
+    {
+      "id": "genrosso-fa7-sol-do7-gen-rosso",
+      "code": "GR085",
+      "title": "Fa7+ Sol Do7+",
+      "subtitle": "Gen Rosso",
+      "lines": 13
+    },
+    {
+      "id": "genrosso-le-ombre-si-distendono-scende-ormai-la-sera-gen-",
+      "code": "GR086",
+      "title": "Le ombre si distendono, scende ormai la sera",
+      "subtitle": "Gen Rosso",
+      "lines": 33
+    },
+    {
+      "id": "genrosso-pane-di-vita-ed-infiammare-col-tuo-amore-gen-ros",
+      "code": "GR087",
+      "title": "Pane di vita, ed infiammare col tuo amore",
+      "subtitle": "Gen Rosso",
+      "lines": 14
+    },
+    {
+      "id": "genrosso-dans-mon-jardin-aride-gen-rosso",
+      "code": "GR088",
+      "title": "Dans mon jardin aride",
+      "subtitle": "Gen Rosso",
+      "lines": 11
+    },
+    {
+      "id": "genrosso-viens-dans-mon-jardin-gen-rosso",
+      "code": "GR089",
+      "title": "Viens dans mon jardin.”",
+      "subtitle": "Gen Rosso",
+      "lines": 7
+    },
+    {
+      "id": "genrosso-se-il-sole-non-illuminasse-piu-gen-rosso",
+      "code": "GR090",
+      "title": "Se il sole non illuminasse più",
+      "subtitle": "Gen Rosso",
+      "lines": 15
+    },
+    {
+      "id": "genrosso-e-noi-abbiamo-creduto-e-conosciuto-gen-rosso",
+      "code": "GR091",
+      "title": "E noi abbiamo creduto e conosciuto",
+      "subtitle": "Gen Rosso",
+      "lines": 7
+    },
+    {
+      "id": "genrosso-signore-del-grande-universo-gen-rosso",
+      "code": "GR092",
+      "title": "Signore del grande universo.",
+      "subtitle": "Gen Rosso",
+      "lines": 21
+    },
+    {
+      "id": "genrosso-fin-uomini-con-te-uomini-con-te-gen-rosso",
+      "code": "GR093",
+      "title": "FIN. Uomini con te, uomini con te.",
+      "subtitle": "Gen Rosso",
+      "lines": 11
+    },
+    {
+      "id": "genrosso-e-veder-che-ogni-mattino-tu-ci-fai-rinascere-gen",
+      "code": "GR094",
+      "title": "E veder che ogni mattino tu ci fai rinascere",
+      "subtitle": "Gen Rosso",
+      "lines": 16
+    },
+    {
+      "id": "genrosso-e-sei-rimasto-qui-gen-rosso",
+      "code": "GR095",
+      "title": "E sei rimasto qui",
+      "subtitle": "Gen Rosso",
+      "lines": 6
+    },
+    {
+      "id": "genrosso-sei-tu-che-hai-messo-dentro-l-uomo-gen-rosso",
+      "code": "GR096",
+      "title": "Sei Tu che hai messo dentro l'uomo",
+      "subtitle": "Gen Rosso",
+      "lines": 7
+    },
+    {
+      "id": "genrosso-salvezza-dell-umanita-gen-rosso",
+      "code": "GR097",
+      "title": "Salvezza dell'umanità.",
+      "subtitle": "Gen Rosso",
+      "lines": 9
+    },
+    {
+      "id": "genrosso-varcando-l-infinito-tutti-troveremo-tutti-gen-ro",
+      "code": "GR098",
+      "title": "Varcando l'infinito, tutti (troveremo tutti)",
+      "subtitle": "Gen Rosso",
+      "lines": 5
+    },
+    {
+      "id": "genrosso-liberi-gen-rosso",
+      "code": "GR099",
+      "title": "Liberi",
+      "subtitle": "Gen Rosso",
+      "lines": 45
+    },
+    {
+      "id": "genrosso-un-ideale-che-storia-si-fa-2v-gen-rosso",
+      "code": "GR100",
+      "title": "Un ideale che storia si fa. (2v)",
+      "subtitle": "Gen Rosso",
+      "lines": 14
+    },
+    {
+      "id": "genrosso-tutta-la-vita-e-un-dono-gen-rosso",
+      "code": "GR101",
+      "title": "Tutta la vita è un dono",
+      "subtitle": "Gen Rosso",
+      "lines": 50
+    },
+    {
+      "id": "genrosso-constellation-gen-rosso-costellazioni",
+      "code": "GR102",
+      "title": "Constellation",
+      "subtitle": "Gen Rosso (Costellazioni)",
+      "lines": 262
+    },
+    {
+      "id": "genrosso-matin-d-un-monde-nouveau-gen-rosso",
+      "code": "GR103",
+      "title": "Matin d'un monde nouveau",
+      "subtitle": "Gen Rosso (---)",
+      "lines": 69
+    },
+    {
+      "id": "genrosso-prisme-gen-rosso",
+      "code": "GR104",
+      "title": "Prisme",
+      "subtitle": "Gen Rosso (---)",
+      "lines": 41
+    },
+    {
+      "id": "genrosso-chercher-avec-toi-marie-gen-rosso",
+      "code": "GR105",
+      "title": "Chercher avec toi, Marie",
+      "subtitle": "Gen Rosso (---)",
+      "lines": 19
+    }
+  ],
+  "updated": [
+    {
+      "id": "costellazioni",
+      "code": "DG026",
+      "title": "Costellazioni",
+      "newSubtitle": "Gen Rosso",
+      "score": 0.95
+    },
+    {
+      "id": "vivi-con-noi-la-festa",
+      "code": "DG106",
+      "title": "Vivi con noi la festa",
+      "newSubtitle": "Gen Rosso",
+      "score": 0.5714285714285714
+    },
+    {
+      "id": "hopes-of-peace",
+      "code": "LA343",
+      "title": "HOPES OF PEACE",
+      "newSubtitle": "Gen Rosso",
+      "score": 0.95
+    },
+    {
+      "id": "ora-e-tempo-di-gioia",
+      "code": "LA182",
+      "title": "ORA E’ TEMPO DI GIOIA",
+      "newSubtitle": "Gen Rosso",
+      "score": 0.95
+    },
+    {
+      "id": "grandi-cose-gen-rosso-se-siamo-uniti",
+      "code": "SP073",
+      "title": "Grandi cose",
+      "oldSubtitle": "gen rosso se siamo uniti",
+      "newSubtitle": "Gen Rosso",
+      "score": 0.95
+    },
+    {
+      "id": "e-pace-intima",
+      "code": "LA91",
+      "title": "E’ PACE INTIMA",
+      "newSubtitle": "Gen Rosso",
+      "score": 0.8888888888888888
+    },
+    {
+      "id": "un-giorno-fra-le-mie-mani",
+      "code": "219",
+      "title": "Un giorno fra le mie mani",
+      "newSubtitle": "Gen Rosso",
+      "score": 0.95
+    },
+    {
+      "id": "maria-quando-l-amor-in-sol",
+      "code": "SP234",
+      "title": "Maria quando l’Amor",
+      "oldSubtitle": "in Sol",
+      "newSubtitle": "Gen Rosso (in Sol)",
+      "score": 0.95
+    },
+    {
+      "id": "seminario-come-maria",
+      "code": "SM019",
+      "title": "COME MARIA",
+      "newSubtitle": "Gen Rosso",
+      "score": 0.95
+    },
+    {
+      "id": "padre-mio",
+      "code": "LA192",
+      "title": "PADRE MIO",
+      "newSubtitle": "Gen Rosso",
+      "score": 0.9166666666666666
+    },
+    {
+      "id": "lodate-dio-gen-rosso-dove-tu-sei",
+      "code": "SP080",
+      "title": "Lodate Dio",
+      "oldSubtitle": "gen rosso dove tu sei",
+      "newSubtitle": "Gen Rosso",
+      "score": 0.95
+    },
+    {
+      "id": "seminario-e-bello-andar",
+      "code": "SM021",
+      "title": "È BELLO ANDAR",
+      "newSubtitle": "Gen Rosso",
+      "score": 0.95
+    }
+  ],
+  "skippedDuplicate": [
+    {
+      "title": "Cerco la tua voce",
+      "catalogId": "cerco-la-tua-voce-gen-rosso",
+      "reason": "already_gen_rosso",
+      "score": 0.95
+    },
+    {
+      "title": "Nascerà",
+      "catalogId": "nascera-gen-rosso",
+      "reason": "already_gen_rosso",
+      "score": 0.95
+    },
+    {
+      "title": "Ricominciare",
+      "catalogId": "ricominciare-gen-rosso",
+      "reason": "already_gen_rosso",
+      "score": 0.95
+    },
+    {
+      "title": "Ricominciare è credere all'amore",
+      "catalogId": "ricominciare-gen-rosso",
+      "reason": "already_gen_rosso",
+      "score": 0.9090909090909091
+    },
+    {
+      "title": "Pane del cielo",
+      "catalogId": "pane-del-cielo-gen-rosso-in-re",
+      "reason": "already_gen_rosso",
+      "score": 0.8947368421052632
+    },
+    {
+      "title": "Dio sei l'Amore",
+      "catalogId": "dio-sei-l-amore-gen-rosso",
+      "reason": "already_gen_rosso",
+      "score": 0.95
+    }
+  ],
+  "skippedLowMatch": [],
+  "skippedOtherAuthor": [],
+  "errors": []
+}

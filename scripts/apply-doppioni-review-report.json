@@ -1,0 +1,96 @@
+{
+  "appliedAt": "2026-06-01T15:51:38.802Z",
+  "source": "C:\\Users\\picco\\Desktop\\Canti da controllare\\doppioni-revisione.xlsx",
+  "removed": [
+    {
+      "id": "agnello-di-dio-abbi-pieta",
+      "title": "AGNELLO DI DIO",
+      "code": "LA5"
+    },
+    {
+      "id": "gloria-al-signore-che-salva",
+      "title": "GLORIA AL SIGNORE CHE SALVA",
+      "code": "LA300"
+    },
+    {
+      "id": "gloria-f-buttazzo-vita-nuova-con-te-in-sol",
+      "title": "Gloria",
+      "code": "SP007"
+    },
+    {
+      "id": "gloria-a-dio-f-buittazzo-d-scarpa",
+      "title": "Gloria a Dio",
+      "code": "SP013"
+    },
+    {
+      "id": "alleluia-m-balduzzi-verbum-panis",
+      "title": "Alleluia",
+      "code": "SP017"
+    },
+    {
+      "id": "santo-zaire-in-sol",
+      "title": "Santo - zaire",
+      "code": "SP043"
+    },
+    {
+      "id": "agnello-di-dio-rns-in-re",
+      "title": "Agnello di Dio",
+      "code": "SP056"
+    },
+    {
+      "id": "agnello-di-dio-messa-bambini",
+      "title": "Agnello di Dio",
+      "code": "SP058"
+    },
+    {
+      "id": "agnello-di-dio",
+      "title": "Agnello di Dio",
+      "code": "DG003"
+    },
+    {
+      "id": "alleluia-chiama-ed-io",
+      "title": "Alleluia",
+      "code": "DG007"
+    },
+    {
+      "id": "credo-in-te",
+      "title": "Credo in Te",
+      "code": "DG027"
+    },
+    {
+      "id": "seminario-santo-rock",
+      "title": "SANTO",
+      "code": "SM004"
+    },
+    {
+      "id": "seminario-alleluia-la-nostra-festa",
+      "title": "ALLELUIA",
+      "code": "SM011"
+    },
+    {
+      "id": "frate-jacopa-2007-gloria-al-signore-che-salva",
+      "title": "GLORIA AL SIGNORE CHE SALVA",
+      "code": "FJ070"
+    }
+  ],
+  "renamed": [
+    {
+      "id": "genrosso-mondo-senza-muri",
+      "from": "Mondo senza muri",
+      "to": "Segni nuovi"
+    }
+  ],
+  "skippedOriginals": [
+    "a3",
+    "a4"
+  ],
+  "notFound": [],
+  "keepNotes": [
+    {
+      "id": "genrosso-mondo-senza-muri",
+      "title": "Mondo senza muri",
+      "action": "da salvare con il titolo \"Segni nuovi\"",
+      "gruppo": "21"
+    }
+  ]
+}

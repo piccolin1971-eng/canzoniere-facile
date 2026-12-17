@@ -1,0 +1,3718 @@
+{
+  "generatedAt": "2026-06-02T09:30:07.236Z",
+  "pdfPath": "c:/Users/picco/Desktop/Canzonieri/canzoniere liturgico.pdf",
+  "method": {
+    "render": "pdftoppm 150dpi",
+    "ocr": "Tesseract 5 ita+eng, PSM 6, 4 quadrants/page",
+    "matching": "normalizeTitle + titleSimilarity fuzzy >= 0.85"
+  },
+  "catalogCount": 224,
+  "pagesProcessed": 63,
+  "rawExtractions": 232,
+  "summary": {
+    "estimatedPdfTotal": 221,
+    "rawQuadrantHits": 232,
+    "exactMatches": 28,
+    "fuzzyMatches": 4,
+    "liturgicalFamilyMatches": 12,
+    "likelyNew": 174,
+    "uncertain": 3,
+    "matchRatePct": 19.9,
+    "heuristicPageRange": "150-220 (probe) vs OCR dedupe",
+    "likelyNewClean": 167,
+    "likelyNewOcrGarbage": 7,
+    "overlapWithCatalog": 44,
+    "adjustedLikelyNewRange": [
+      157,
+      192
+    ]
+  },
+  "caveats": [
+    "OCR può fondere colonne o troncare titoli; i quadranti riducono ma non eliminano gli errori.",
+    "Titoli liturgici ripetuti (SANTO, ALLELUIA, …) possono essere contati come coperti anche con testo/tonalità diversi.",
+    "Il conteggio deduplicato per titolo normalizzato può essere inferiore al numero reale di arrangiamenti nel PDF.",
+    "Canti senza titolo OCR riconosciuto non entrano nel totale (sottostima possibile).",
+    "Non è stato confrontato il testo dei versi — solo il titolo.",
+    "Titoli \"puliti\" (likelyNewClean): esclude ~7 estrazioni OCR spurie."
+  ],
+  "samples": {
+    "likelyNew": [
+      "A e i e rit ee ei",
+      "A Te elevo la voce",
+      "Accoglimi R",
+      "Acqua sole e verità",
+      "Agnello e Pastore",
+      "Andiamo insiem",
+      "Andremo all'alba nelle vigne,",
+      "Aprite le porte a Cristo",
+      "Beati quelli",
+      "Beato I’uomo che retto procedi",
+      "Benedetto se tu, Dio dell'universo",
+      "Benedici il signore anima mii",
+      "Bianco Natale",
+      "C'è ancora un sole",
+      "C'è solo la strada su cui puoi contare",
+      "C'è una mano tra voi",
+      "Cammineremo nella libertà",
+      "Camminero' et nuovosarai.",
+      "Camminiamo sulla strada",
+      "Canta canta la gioia",
+      "Canti per il pasto",
+      "Canto d’Umilta",
+      "Che gioia ci hai dato",
+      "Chi cercate donne quaggiù,",
+      "Chi è come te, o Signore?"
+    ],
+    "uncertain": [
+      "Mamma del cielo (p.36)",
+      "Mleluia La tua parola (p.3)",
+      "Tu sel la mia forza (p.55)"
+    ]
+  },
+  "titles": [
+    {
+      "raw": "A e i e rit ee ei",
+      "normalized": "a e i e rit ee ei",
+      "page": 56,
+      "region": "BR",
+      "confidence": "medium"
+    },
+    {
+      "raw": "A FASO RE MI",
+      "normalized": "a faso re mi",
+      "page": 54,
+      "region": "BL",
+      "confidence": "high"
+    },
+    {
+      "raw": "A so Do",
+      "normalized": "a so do",
+      "page": 4,
+      "region": "BR",
+      "confidence": "medium"
+    },
+    {
+      "raw": "A TE CANTO: ALLELUIA!",
+      "normalized": "a te canto alleluia",
+      "page": 1,
+      "region": "TL",
+      "confidence": "medium"
+    },
+    {
+      "raw": "A Te elevo la voce",
+      "normalized": "a te elevo la voce",
+      "page": 1,
+      "region": "TR",
+      "confidence": "medium"
+    },
+    {
+      "raw": "Accoglimi R",
+      "normalized": "accoglimi r",
+      "page": 1,
+      "region": "BL",
+      "confidence": "medium"
+    },
+    {
+      "raw": "Acqua sole e verità",
+      "normalized": "acqua sole e verita",
+      "page": 2,
+      "region": "TL",
+      "confidence": "medium"
+    },
+    {
+      "raw": "Agnello e Pastore",
+      "normalized": "agnello e pastore",
+      "page": 2,
+      "region": "TR",
+      "confidence": "medium"
+    },
+    {
+      "raw": "Al Dio che ci salva, gloria in eterno",
+      "normalized": "al dio che ci salva gloria in eterno",
+      "page": 39,
+      "region": "BL",
+      "confidence": "medium"
+    },
+    {
+      "raw": "Alleluia di Taizè",
+      "normalized": "alleluia di taize",
+      "page": 3,
+      "region": "TL",
+      "confidence": "medium"
+    },
+    {
+      "raw": "Alleluia, lodate o servi",
+      "normalized": "alleluia lodate o servi",
+      "page": 3,
+      "region": "TR",
+      "confidence": "medium"
+    },
+    {
+      "raw": "Alleluia, passeranno i cieli",
+      "normalized": "alleluia passeranno i cieli",
+      "page": 4,
+      "region": "TL",
+      "confidence": "medium"
+    },
+    {
+      "raw": "Andiamo insiem",
+      "normalized": "andiamo insiem",
+      "page": 5,
+      "region": "TL",
+      "confidence": "medium"
+    },
+    {
+      "raw": "Andremo all'alba nelle vigne,",
+      "normalized": "andremo all'alba nelle vigne",
+      "page": 61,
+      "region": "BR",
+      "confidence": "medium"
+    },
+    {
+      "raw": "Aprite le porte a Cristo",
+      "normalized": "aprite le porte a cristo",
+      "page": 6,
+      "region": "TL",
+      "confidence": "medium"
+    },
+    {
+      "raw": "Astro del ciel",
+      "normalized": "astro del ciel",
+      "page": 5,
+      "region": "BR",
+      "confidence": "medium"
+    },
+    {
+      "raw": "AZIO CIS GI Sava, GUTS IN GUSTO",
+      "normalized": "azio cis gi sava guts in gusto",
+      "page": 39,
+      "region": "BR",
+      "confidence": "medium"
+    },
+    {
+      "raw": "Beati quelli",
+      "normalized": "beati quelli",
+      "page": 6,
+      "region": "TR",
+      "confidence": "medium"
+    },
+    {
+      "raw": "Beato I’uomo che retto procedi",
+      "normalized": "beato i uomo che retto procedi",
+      "page": 7,
+      "region": "TL",
+      "confidence": "medium"
+    },
+    {
+      "raw": "Benedetto colui che viene nel nome tuo Signor (2v",
+      "normalized": "benedetto colui che viene nel nome tuo signor 2v",
+      "page": 50,
+      "region": "BL",
+      "confidence": "medium"
+    },
+    {
+      "raw": "Benedetto se tu, Dio dell'universo",
+      "normalized": "benedetto se tu dio dell'universo",
+      "page": 7,
+      "region": "BL",
+      "confidence": "medium"
+    },
+    {
+      "raw": "Benedici il signore anima mii",
+      "normalized": "benedici il signore anima mii",
+      "page": 9,
+      "region": "TL",
+      "confidence": "medium"
+    },
+    {
+      "raw": "Benedici, o Signore",
+      "normalized": "benedici o signore",
+      "page": 8,
+      "region": "TL",
+      "confidence": "medium"
+    },
+    {
+      "raw": "Bianco Natale",
+      "normalized": "bianco natale",
+      "page": 9,
+      "region": "BL",
+      "confidence": "medium"
+    },
+    {
+      "raw": "C'è ancora un sole",
+      "normalized": "c'e ancora un sole",
+      "page": 12,
+      "region": "TL",
+      "confidence": "medium"
+    },
+    {
+      "raw": "C'è solo la strada su cui puoi contare",
+      "normalized": "c'e solo la strada su cui puoi contare",
+      "page": 31,
+      "region": "TL",
+      "confidence": "medium"
+    },
+    {
+      "raw": "C'è una mano tra voi",
+      "normalized": "c'e una mano tra voi",
+      "page": 58,
+      "region": "BL",
+      "confidence": "medium"
+    },
+    {
+      "raw": "Cammineremo nella libertà",
+      "normalized": "cammineremo nella liberta",
+      "page": 10,
+      "region": "TR",
+      "confidence": "medium"
+    },
+    {
+      "raw": "Camminero' et nuovosarai.",
+      "normalized": "camminero' et nuovosarai",
+      "page": 10,
+      "region": "BL",
+      "confidence": "medium"
+    },
+    {
+      "raw": "Camminiamo sulla strada",
+      "normalized": "camminiamo sulla strada",
+      "page": 9,
+      "region": "TR",
+      "confidence": "medium"
+    },
+    {
+      "raw": "Canta canta la gioia",
+      "normalized": "canta canta la gioia",
+      "page": 10,
+      "region": "TL",
+      "confidence": "medium"
+    },
+    {
+      "raw": "Canti per il pasto",
+      "normalized": "canti per il pasto",
+      "page": 11,
+      "region": "TL",
+      "confidence": "medium"
+    },
+    {
+      "raw": "Canto d’Umilta",
+      "normalized": "canto d umilta",
+      "page": 11,
+      "region": "TR",
+      "confidence": "medium"
+    },
+    {
+      "raw": "Canzone di S. Damiano",
+      "normalized": "canzone di s damiano",
+      "page": 11,
+      "region": "BL",
+      "confidence": "medium"
+    },
+    {
+      "raw": "Che gioia ci hai dato",
+      "normalized": "che gioia ci hai dato",
+      "page": 47,
+      "region": "TL",
+      "confidence": "medium"
+    },
+    {
+      "raw": "Chi cercate donne quaggiù,",
+      "normalized": "chi cercate donne quaggiu",
+      "page": 47,
+      "region": "BL",
+      "confidence": "medium"
+    },
+    {
+      "raw": "Chi è come te, o Signore?",
+      "normalized": "chi e come te o signore",
+      "page": 40,
+      "region": "BL",
+      "confidence": "medium"
+    },
+    {
+      "raw": "Chiedo alla mia mente",
+      "normalized": "chiedo alla mia mente",
+      "page": 56,
+      "region": "TR",
+      "confidence": "medium"
+    },
+    {
+      "raw": "Chiesa non è soltanto una casa di mattoni",
+      "normalized": "chiesa non e soltanto una casa di mattoni",
+      "page": 20,
+      "region": "TR",
+      "confidence": "medium"
+    },
+    {
+      "raw": "COCO Mi",
+      "normalized": "coco mi",
+      "page": 53,
+      "region": "TR",
+      "confidence": "medium"
+    },
+    {
+      "raw": "Come cassa avete il mondo,",
+      "normalized": "come cassa avete il mondo",
+      "page": 40,
+      "region": "BR",
+      "confidence": "medium"
+    },
+    {
+      "raw": "Come Maria",
+      "normalized": "come maria",
+      "page": 13,
+      "region": "TL",
+      "confidence": "medium"
+    },
+    {
+      "raw": "Come Sole come Goccia",
+      "normalized": "come sole come goccia",
+      "page": 14,
+      "region": "TL",
+      "confidence": "medium"
+    },
+    {
+      "raw": "Con il mio Canto",
+      "normalized": "con il mio canto",
+      "page": 14,
+      "region": "TR",
+      "confidence": "medium"
+    },
+    {
+      "raw": "Con il mio canto, dolce Signore,",
+      "normalized": "con il mio canto dolce signore",
+      "page": 12,
+      "region": "BL",
+      "confidence": "medium"
+    },
+    {
+      "raw": "Con Te faremo cose grandi",
+      "normalized": "con te faremo cose grandi",
+      "page": 15,
+      "region": "TL",
+      "confidence": "medium"
+    },
+    {
+      "raw": "Credere in Dio siamo uguali",
+      "normalized": "credere in dio siamo uguali",
+      "page": 15,
+      "region": "BR",
+      "confidence": "medium"
+    },
+    {
+      "raw": "Credere per alzarsi al mattino",
+      "normalized": "credere per alzarsi al mattino",
+      "page": 15,
+      "region": "TR",
+      "confidence": "medium"
+    },
+    {
+      "raw": "Di zucchero e miele e un augurio sincero",
+      "normalized": "di zucchero e miele e un augurio sincero",
+      "page": 9,
+      "region": "BR",
+      "confidence": "medium"
+    },
+    {
+      "raw": "Dio del cielo: Alleluia,",
+      "normalized": "dio del cielo alleluia",
+      "page": 4,
+      "region": "BL",
+      "confidence": "medium"
+    },
+    {
+      "raw": "Dio nel ciel, pace agli uomini in terra.",
+      "normalized": "dio nel ciel pace agli uomini in terra",
+      "page": 16,
+      "region": "TR",
+      "confidence": "medium"
+    },
+    {
+      "raw": "Disegno divino",
+      "normalized": "disegno divino",
+      "page": 17,
+      "region": "TL",
+      "confidence": "medium"
+    },
+    {
+      "raw": "Dove due o tre",
+      "normalized": "dove due o tre",
+      "page": 30,
+      "region": "TR",
+      "confidence": "medium"
+    },
+    {
+      "raw": "Dove troveremo tutto il pane",
+      "normalized": "dove troveremo tutto il pane",
+      "page": 16,
+      "region": "TL",
+      "confidence": "medium"
+    },
+    {
+      "raw": "E accoglierd la vita come un dono",
+      "normalized": "e accoglierd la vita come un dono",
+      "page": 54,
+      "region": "BR",
+      "confidence": "medium"
+    },
+    {
+      "raw": "E allora diamoci la mano",
+      "normalized": "e allora diamoci la mano",
+      "page": 1,
+      "region": "BR",
+      "confidence": "medium"
+    },
+    {
+      "raw": "È bello",
+      "normalized": "e bello",
+      "page": 18,
+      "region": "TL",
+      "confidence": "medium"
+    },
+    {
+      "raw": "È il tuo dono, Gesù, la vera fonte",
+      "normalized": "e il tuo dono gesu la vera fonte",
+      "page": 26,
+      "region": "BL",
+      "confidence": "medium"
+    },
+    {
+      "raw": "E la sera",
+      "normalized": "e la sera",
+      "page": 18,
+      "region": "TR",
+      "confidence": "medium"
+    },
+    {
+      "raw": "E nasce il sole AT",
+      "normalized": "e nasce il sole at",
+      "page": 18,
+      "region": "BL",
+      "confidence": "medium"
+    },
+    {
+      "raw": "E quando in ciel E",
+      "normalized": "e quando in ciel e",
+      "page": 19,
+      "region": "TL",
+      "confidence": "medium"
+    },
+    {
+      "raw": "E trovo dentro me la verità",
+      "normalized": "e trovo dentro me la verita",
+      "page": 2,
+      "region": "BL",
+      "confidence": "medium"
+    },
+    {
+      "raw": "E' la mia strada",
+      "normalized": "e' la mia strada",
+      "page": 17,
+      "region": "BL",
+      "confidence": "medium"
+    },
+    {
+      "raw": "Ecco ti tolgo di mano",
+      "normalized": "ecco ti tolgo di mano",
+      "page": 55,
+      "region": "BL",
+      "confidence": "medium"
+    },
+    {
+      "raw": "Era un’alba triste e senza vita",
+      "normalized": "era un alba triste e senza vita",
+      "page": 62,
+      "region": "BL",
+      "confidence": "medium"
+    },
+    {
+      "raw": "Era un giorno come tanti altri",
+      "normalized": "era un giorno come tanti altri",
+      "page": 62,
+      "region": "TL",
+      "confidence": "medium"
+    },
+    {
+      "raw": "Evenu shalom",
+      "normalized": "evenu shalom",
+      "page": 20,
+      "region": "TL",
+      "confidence": "medium"
+    },
+    {
+      "raw": "Fad si7 Mi",
+      "normalized": "fad si7 mi",
+      "page": 61,
+      "region": "BL",
+      "confidence": "medium"
+    },
+    {
+      "raw": "Figli di Dio",
+      "normalized": "figli di dio",
+      "page": 21,
+      "region": "TL",
+      "confidence": "medium"
+    },
+    {
+      "raw": "Fratello Francesco",
+      "normalized": "fratello francesco",
+      "page": 21,
+      "region": "BL",
+      "confidence": "medium"
+    },
+    {
+      "raw": "Fratello Sole, Sorella Luna",
+      "normalized": "fratello sole sorella luna",
+      "page": 21,
+      "region": "TR",
+      "confidence": "medium"
+    },
+    {
+      "raw": "Gesù per le strade",
+      "normalized": "gesu per le strade",
+      "page": 21,
+      "region": "BR",
+      "confidence": "medium"
+    },
+    {
+      "raw": "Gioisci tu Gerusalemme",
+      "normalized": "gioisci tu gerusalemme",
+      "page": 22,
+      "region": "TL",
+      "confidence": "medium"
+    },
+    {
+      "raw": "Giovane donna",
+      "normalized": "giovane donna",
+      "page": 22,
+      "region": "TR",
+      "confidence": "medium"
+    },
+    {
+      "raw": "Gloria al Signor",
+      "normalized": "gloria al signor",
+      "page": 23,
+      "region": "TL",
+      "confidence": "medium"
+    },
+    {
+      "raw": "Grandi cose",
+      "normalized": "grandi cose",
+      "page": 22,
+      "region": "BL",
+      "confidence": "medium"
+    },
+    {
+      "raw": "Grazie alla vita, che m'ha dato tanto:",
+      "normalized": "grazie alla vita che m'ha dato tanto",
+      "page": 22,
+      "region": "BR",
+      "confidence": "medium"
+    },
+    {
+      "raw": "Grazie, grazie",
+      "normalized": "grazie grazie",
+      "page": 23,
+      "region": "BL",
+      "confidence": "medium"
+    },
+    {
+      "raw": "Guarda al mattino, c'è la rugiada",
+      "normalized": "guarda al mattino c'e la rugiada",
+      "page": 23,
+      "region": "TR",
+      "confidence": "medium"
+    },
+    {
+      "raw": "Guarda il cielo che colori ha",
+      "normalized": "guarda il cielo che colori ha",
+      "page": 32,
+      "region": "BL",
+      "confidence": "medium"
+    },
+    {
+      "raw": "Guardaci Tu, Signore, siamo tuoi",
+      "normalized": "guardaci tu signore siamo tuoi",
+      "page": 33,
+      "region": "BL",
+      "confidence": "medium"
+    },
+    {
+      "raw": "Guidaci Signore dove sai",
+      "normalized": "guidaci signore dove sai",
+      "page": 15,
+      "region": "BL",
+      "confidence": "medium"
+    },
+    {
+      "raw": "Ho bisogno di incontrarti nel mio cuore",
+      "normalized": "ho bisogno di incontrarti nel mio cuore",
+      "page": 30,
+      "region": "TL",
+      "confidence": "medium"
+    },
+    {
+      "raw": "Ho bussato stanco a una porta e così",
+      "normalized": "ho bussato stanco a una porta e cosi",
+      "page": 25,
+      "region": "BR",
+      "confidence": "medium"
+    },
+    {
+      "raw": "Ho cercato di trovar",
+      "normalized": "ho cercato di trovar",
+      "page": 24,
+      "region": "TL",
+      "confidence": "medium"
+    },
+    {
+      "raw": "I morendo eterna vita abbiam.",
+      "normalized": "i morendo eterna vita abbiam",
+      "page": 20,
+      "region": "BR",
+      "confidence": "medium"
+    },
+    {
+      "raw": "I'unico Maestro sei per me.",
+      "normalized": "i'unico maestro sei per me",
+      "page": 35,
+      "region": "BR",
+      "confidence": "medium"
+    },
+    {
+      "raw": "Il canto dell'amicizia",
+      "normalized": "il canto dell'amicizia",
+      "page": 25,
+      "region": "TL",
+      "confidence": "medium"
+    },
+    {
+      "raw": "Il canto della creazione",
+      "normalized": "il canto della creazione",
+      "page": 24,
+      "region": "TR",
+      "confidence": "medium"
+    },
+    {
+      "raw": "Il figlio prodigo",
+      "normalized": "il figlio prodigo",
+      "page": 25,
+      "region": "TR",
+      "confidence": "medium"
+    },
+    {
+      "raw": "IL PANE DEL CAMMINO",
+      "normalized": "il pane del cammino",
+      "page": 26,
+      "region": "TL",
+      "confidence": "high"
+    },
+    {
+      "raw": "Il saggio il fiume il monte",
+      "normalized": "il saggio il fiume il monte",
+      "page": 25,
+      "region": "BL",
+      "confidence": "medium"
+    },
+    {
+      "raw": "IL SIGNORE E IL MIO PASTORI",
+      "normalized": "il signore e il mio pastori",
+      "page": 27,
+      "region": "TL",
+      "confidence": "high"
+    },
+    {
+      "raw": "Il tuo popolo in cammino",
+      "normalized": "il tuo popolo in cammino",
+      "page": 28,
+      "region": "TL",
+      "confidence": "medium"
+    },
+    {
+      "raw": "In mille modi diversi,",
+      "normalized": "in mille modi diversi",
+      "page": 52,
+      "region": "BR",
+      "confidence": "medium"
+    },
+    {
+      "raw": "In un cc",
+      "normalized": "in un cc",
+      "page": 27,
+      "region": "BL",
+      "confidence": "medium"
+    },
+    {
+      "raw": "Ja io voglio stancarmi e scendo ancora giù.",
+      "normalized": "ja io voglio stancarmi e scendo ancora giu",
+      "page": 26,
+      "region": "BR",
+      "confidence": "medium"
+    },
+    {
+      "raw": "Jesus Cristo",
+      "normalized": "jesus cristo",
+      "page": 29,
+      "region": "TL",
+      "confidence": "medium"
+    },
+    {
+      "raw": "Jubilate Deo, omnis terra",
+      "normalized": "jubilate deo omnis terra",
+      "page": 29,
+      "region": "BL",
+      "confidence": "medium"
+    },
+    {
+      "raw": "L ne",
+      "normalized": "l ne",
+      "page": 26,
+      "region": "TR",
+      "confidence": "medium"
+    },
+    {
+      "raw": "L ner",
+      "normalized": "l ner",
+      "page": 51,
+      "region": "BR",
+      "confidence": "medium"
+    },
+    {
+      "raw": "L'acqua la terra il cielo",
+      "normalized": "l'acqua la terra il cielo",
+      "page": 32,
+      "region": "TL",
+      "confidence": "medium"
+    },
+    {
+      "raw": "L'unico ma",
+      "normalized": "l'unico ma",
+      "page": 35,
+      "region": "TL",
+      "confidence": "medium"
+    },
+    {
+      "raw": "L'uomo nuovo",
+      "normalized": "l'uomo nuovo",
+      "page": 36,
+      "region": "BR",
+      "confidence": "medium"
+    },
+    {
+      "raw": "Lag PIO",
+      "normalized": "lag pio",
+      "page": 13,
+      "region": "BR",
+      "confidence": "medium"
+    },
+    {
+      "raw": "LAT RE",
+      "normalized": "lat re",
+      "page": 10,
+      "region": "BR",
+      "confidence": "medium"
+    },
+    {
+      "raw": "Laudato si mi signore per",
+      "normalized": "laudato si mi signore per",
+      "page": 33,
+      "region": "TL",
+      "confidence": "medium"
+    },
+    {
+      "raw": "Laudato Sii",
+      "normalized": "laudato sii",
+      "page": 33,
+      "region": "TR",
+      "confidence": "medium"
+    },
+    {
+      "raw": "Le tue mani",
+      "normalized": "le tue mani",
+      "page": 34,
+      "region": "TL",
+      "confidence": "medium"
+    },
+    {
+      "raw": "Liberati dal cemento",
+      "normalized": "liberati dal cemento",
+      "page": 29,
+      "region": "BR",
+      "confidence": "medium"
+    },
+    {
+      "raw": "Lidi Do",
+      "normalized": "lidi do",
+      "page": 35,
+      "region": "BL",
+      "confidence": "medium"
+    },
+    {
+      "raw": "Lode e gloria a te",
+      "normalized": "lode e gloria a te",
+      "page": 34,
+      "region": "TR",
+      "confidence": "medium"
+    },
+    {
+      "raw": "Lode e gloria ate lo loderd con danze",
+      "normalized": "lode e gloria ate lo loderd con danze",
+      "page": 34,
+      "region": "BR",
+      "confidence": "medium"
+    },
+    {
+      "raw": "Lui che può innalzare le montagne,",
+      "normalized": "lui che puo innalzare le montagne",
+      "page": 36,
+      "region": "TL",
+      "confidence": "medium"
+    },
+    {
+      "raw": "Lui ci ha dato i cieli",
+      "normalized": "lui ci ha dato i cieli",
+      "page": 34,
+      "region": "BL",
+      "confidence": "medium"
+    },
+    {
+      "raw": "Ma è già un bel po' che giro",
+      "normalized": "ma e gia un bel po' che giro",
+      "page": 31,
+      "region": "BR",
+      "confidence": "medium"
+    },
+    {
+      "raw": "Madonna nera",
+      "normalized": "madonna nera",
+      "page": 37,
+      "region": "TL",
+      "confidence": "medium"
+    },
+    {
+      "raw": "Madre io vorrei",
+      "normalized": "madre io vorrei",
+      "page": 36,
+      "region": "TR",
+      "confidence": "medium"
+    },
+    {
+      "raw": "Mamma del cielo",
+      "normalized": "mamma del cielo",
+      "page": 36,
+      "region": "BL",
+      "confidence": "medium"
+    },
+    {
+      "raw": "Me FAO DO FA sot",
+      "normalized": "me fao do fa sot",
+      "page": 27,
+      "region": "TR",
+      "confidence": "medium"
+    },
+    {
+      "raw": "Me SOL St DO Mi",
+      "normalized": "me sol st do mi",
+      "page": 30,
+      "region": "BL",
+      "confidence": "medium"
+    },
+    {
+      "raw": "MIA FORZA E MIO CANTO",
+      "normalized": "mia forza e mio canto",
+      "page": 40,
+      "region": "TL",
+      "confidence": "high"
+    },
+    {
+      "raw": "Mleluia La tua parola",
+      "normalized": "mleluia la tua parola",
+      "page": 3,
+      "region": "BR",
+      "confidence": "medium"
+    },
+    {
+      "raw": "MOL rae sour Dos",
+      "normalized": "mol rae sour dos",
+      "page": 7,
+      "region": "BR",
+      "confidence": "medium"
+    },
+    {
+      "raw": "MT ur",
+      "normalized": "mt ur",
+      "page": 14,
+      "region": "BR",
+      "confidence": "medium"
+    },
+    {
+      "raw": "MUSICA DI FESTA",
+      "normalized": "musica di festa",
+      "page": 39,
+      "region": "TL",
+      "confidence": "high"
+    },
+    {
+      "raw": "Na pl vee poe we",
+      "normalized": "na pl vee poe we",
+      "page": 33,
+      "region": "BR",
+      "confidence": "medium"
+    },
+    {
+      "raw": "Nasce I'amor",
+      "normalized": "nasce i'amor",
+      "page": 40,
+      "region": "TR",
+      "confidence": "medium"
+    },
+    {
+      "raw": "Nei filari,",
+      "normalized": "nei filari",
+      "page": 8,
+      "region": "BL",
+      "confidence": "medium"
+    },
+    {
+      "raw": "Nei suoi occhi c'è la vita,",
+      "normalized": "nei suoi occhi c'e la vita",
+      "page": 29,
+      "region": "TR",
+      "confidence": "medium"
+    },
+    {
+      "raw": "Nel Signore io ti do la pace",
+      "normalized": "nel signore io ti do la pace",
+      "page": 41,
+      "region": "TL",
+      "confidence": "medium"
+    },
+    {
+      "raw": "Nel vostro cammino annunciate",
+      "normalized": "nel vostro cammino annunciate",
+      "page": 5,
+      "region": "BL",
+      "confidence": "medium"
+    },
+    {
+      "raw": "Nella tua alba un canto eccheggera",
+      "normalized": "nella tua alba un canto eccheggera",
+      "page": 3,
+      "region": "BL",
+      "confidence": "medium"
+    },
+    {
+      "raw": "No la morte non può farci paura",
+      "normalized": "no la morte non puo farci paura",
+      "page": 45,
+      "region": "BR",
+      "confidence": "medium"
+    },
+    {
+      "raw": "NONO 1 Servi con parvo",
+      "normalized": "nono 1 servi con parvo",
+      "page": 60,
+      "region": "BR",
+      "confidence": "medium"
+    },
+    {
+      "raw": "O Dio del Cielo",
+      "normalized": "o dio del cielo",
+      "page": 42,
+      "region": "BL",
+      "confidence": "medium"
+    },
+    {
+      "raw": "O Maestro dammi tu un cuore grande",
+      "normalized": "o maestro dammi tu un cuore grande",
+      "page": 49,
+      "region": "BL",
+      "confidence": "medium"
+    },
+    {
+      "raw": "O Vergine di luce",
+      "normalized": "o vergine di luce",
+      "page": 41,
+      "region": "BL",
+      "confidence": "medium"
+    },
+    {
+      "raw": "Oe Os",
+      "normalized": "oe os",
+      "page": 43,
+      "region": "BR",
+      "confidence": "medium"
+    },
+    {
+      "raw": "Ogni beatitudine",
+      "normalized": "ogni beatitudine",
+      "page": 30,
+      "region": "BR",
+      "confidence": "medium"
+    },
+    {
+      "raw": "Ogni giorno penso alla vita che farò",
+      "normalized": "ogni giorno penso alla vita che faro",
+      "page": 6,
+      "region": "BR",
+      "confidence": "medium"
+    },
+    {
+      "raw": "Ogni mia parola",
+      "normalized": "ogni mia parola",
+      "page": 42,
+      "region": "TL",
+      "confidence": "medium"
+    },
+    {
+      "raw": "Oltre le memorie",
+      "normalized": "oltre le memorie",
+      "page": 56,
+      "region": "TL",
+      "confidence": "medium"
+    },
+    {
+      "raw": "Ora il cuore tuo è in festa",
+      "normalized": "ora il cuore tuo e in festa",
+      "page": 52,
+      "region": "BL",
+      "confidence": "medium"
+    },
+    {
+      "raw": "Pace a te",
+      "normalized": "pace a te",
+      "page": 43,
+      "region": "TR",
+      "confidence": "medium"
+    },
+    {
+      "raw": "Padre mio, mi abbandono a Te,",
+      "normalized": "padre mio mi abbandono a te",
+      "page": 43,
+      "region": "BL",
+      "confidence": "medium"
+    },
+    {
+      "raw": "Padre Nostro",
+      "normalized": "padre nostro",
+      "page": 43,
+      "region": "TL",
+      "confidence": "medium"
+    },
+    {
+      "raw": "Padre nostro ascoltaci",
+      "normalized": "padre nostro ascoltaci",
+      "page": 45,
+      "region": "BL",
+      "confidence": "medium"
+    },
+    {
+      "raw": "Padre nostro, santo sia il",
+      "normalized": "padre nostro santo sia il",
+      "page": 44,
+      "region": "BL",
+      "confidence": "medium"
+    },
+    {
+      "raw": "Pane del cielo",
+      "normalized": "pane del cielo",
+      "page": 45,
+      "region": "TR",
+      "confidence": "medium"
+    },
+    {
+      "raw": "Per la morte che è di tutti,",
+      "normalized": "per la morte che e di tutti",
+      "page": 24,
+      "region": "BR",
+      "confidence": "medium"
+    },
+    {
+      "raw": "Perché ai Suoi angeli ha dato un comando",
+      "normalized": "perche ai suoi angeli ha dato un comando",
+      "page": 57,
+      "region": "BL",
+      "confidence": "medium"
+    },
+    {
+      "raw": "Perfetta Letizia",
+      "normalized": "perfetta letizia",
+      "page": 44,
+      "region": "TL",
+      "confidence": "medium"
+    },
+    {
+      "raw": "Petr rn co",
+      "normalized": "petr rn co",
+      "page": 13,
+      "region": "BL",
+      "confidence": "medium"
+    },
+    {
+      "raw": "Preghiera semplice",
+      "normalized": "preghiera semplice",
+      "page": 45,
+      "region": "TL",
+      "confidence": "medium"
+    },
+    {
+      "raw": "Quale gioia",
+      "normalized": "quale gioia",
+      "page": 46,
+      "region": "BR",
+      "confidence": "medium"
+    },
+    {
+      "raw": "Quando busserò",
+      "normalized": "quando bussero",
+      "page": 46,
+      "region": "TR",
+      "confidence": "medium"
+    },
+    {
+      "raw": "Quando I'amor _ volle in terra regnar",
+      "normalized": "quando i'amor _ volle in terra regnar",
+      "page": 38,
+      "region": "TL",
+      "confidence": "medium"
+    },
+    {
+      "raw": "Quando le parole",
+      "normalized": "quando le parole",
+      "page": 56,
+      "region": "BL",
+      "confidence": "medium"
+    },
+    {
+      "raw": "Quando lo spirito",
+      "normalized": "quando lo spirito",
+      "page": 46,
+      "region": "TL",
+      "confidence": "medium"
+    },
+    {
+      "raw": "Quell’amore che unisce te al Padre",
+      "normalized": "quell amore che unisce te al padre",
+      "page": 58,
+      "region": "BR",
+      "confidence": "medium"
+    },
+    {
+      "raw": "Questi occhi, con i tuoi",
+      "normalized": "questi occhi con i tuoi",
+      "page": 35,
+      "region": "TR",
+      "confidence": "medium"
+    },
+    {
+      "raw": "Questo mondo in subbuglio",
+      "normalized": "questo mondo in subbuglio",
+      "page": 37,
+      "region": "BL",
+      "confidence": "medium"
+    },
+    {
+      "raw": "REA RE",
+      "normalized": "rea re",
+      "page": 42,
+      "region": "BR",
+      "confidence": "medium"
+    },
+    {
+      "raw": "RELA è generare ogni momento il Paradiso",
+      "normalized": "rela e generare ogni momento il paradiso",
+      "page": 62,
+      "region": "BR",
+      "confidence": "medium"
+    },
+    {
+      "raw": "RESTA CON NOI, SIGNOR",
+      "normalized": "resta con noi signor",
+      "page": 49,
+      "region": "TL",
+      "confidence": "medium"
+    },
+    {
+      "raw": "Resta qui con noi",
+      "normalized": "resta qui con noi",
+      "page": 48,
+      "region": "TL",
+      "confidence": "medium"
+    },
+    {
+      "raw": "Rit. Ti ringrazio mio Signore non ho",
+      "normalized": "rit ti ringrazio mio signore non ho",
+      "page": 59,
+      "region": "BR",
+      "confidence": "medium"
+    },
+    {
+      "raw": "Sai, non ho una barca pronta dentro il mar",
+      "normalized": "sai non ho una barca pronta dentro il mar",
+      "page": 6,
+      "region": "BL",
+      "confidence": "medium"
+    },
+    {
+      "raw": "SALVE REGINA",
+      "normalized": "salve regina",
+      "page": 49,
+      "region": "TR",
+      "confidence": "high"
+    },
+    {
+      "raw": "Salve Reginal Salvel",
+      "normalized": "salve reginal salvel",
+      "page": 49,
+      "region": "BR",
+      "confidence": "medium"
+    },
+    {
+      "raw": "Santo oh santo",
+      "normalized": "santo oh santo",
+      "page": 50,
+      "region": "BR",
+      "confidence": "medium"
+    },
+    {
+      "raw": "Santo sia il tuo nome",
+      "normalized": "santo sia il tuo nome",
+      "page": 44,
+      "region": "BR",
+      "confidence": "medium"
+    },
+    {
+      "raw": "Se il chicco di frumento,",
+      "normalized": "se il chicco di frumento",
+      "page": 52,
+      "region": "TR",
+      "confidence": "medium"
+    },
+    {
+      "raw": "Se il donarsi come Te richiede fede",
+      "normalized": "se il donarsi come te richiede fede",
+      "page": 28,
+      "region": "BL",
+      "confidence": "medium"
+    },
+    {
+      "raw": "Se non ritornerete",
+      "normalized": "se non ritornerete",
+      "page": 51,
+      "region": "TL",
+      "confidence": "medium"
+    },
+    {
+      "raw": "Se non ritornerete come bambini,",
+      "normalized": "se non ritornerete come bambini",
+      "page": 11,
+      "region": "BR",
+      "confidence": "medium"
+    },
+    {
+      "raw": "Se tu hai qualcosa nel cuore",
+      "normalized": "se tu hai qualcosa nel cuore",
+      "page": 32,
+      "region": "BR",
+      "confidence": "medium"
+    },
+    {
+      "raw": "Se tu vedrai",
+      "normalized": "se tu vedrai",
+      "page": 53,
+      "region": "BL",
+      "confidence": "medium"
+    },
+    {
+      "raw": "Segni nuovi nascono già",
+      "normalized": "segni nuovi nascono gia",
+      "page": 53,
+      "region": "TL",
+      "confidence": "medium"
+    },
+    {
+      "raw": "Sei Tu",
+      "normalized": "sei tu",
+      "page": 38,
+      "region": "BL",
+      "confidence": "medium"
+    },
+    {
+      "raw": "Servo per amore",
+      "normalized": "servo per amore",
+      "page": 52,
+      "region": "TL",
+      "confidence": "medium"
+    },
+    {
+      "raw": "Siamo carovana di Dio,",
+      "normalized": "siamo carovana di dio",
+      "page": 12,
+      "region": "TR",
+      "confidence": "medium"
+    },
+    {
+      "raw": "Signore cosa ti dà?",
+      "normalized": "signore cosa ti da",
+      "page": 19,
+      "region": "TR",
+      "confidence": "medium"
+    },
+    {
+      "raw": "Signore delle cime",
+      "normalized": "signore delle cime",
+      "page": 53,
+      "region": "BR",
+      "confidence": "medium"
+    },
+    {
+      "raw": "Signore è sera ormai",
+      "normalized": "signore e sera ormai",
+      "page": 48,
+      "region": "BL",
+      "confidence": "medium"
+    },
+    {
+      "raw": "Sono solo un uomo",
+      "normalized": "sono solo un uomo",
+      "page": 54,
+      "region": "TR",
+      "confidence": "medium"
+    },
+    {
+      "raw": "Stasera sono a mani vuote 0 Dio",
+      "normalized": "stasera sono a mani vuote 0 dio",
+      "page": 32,
+      "region": "TR",
+      "confidence": "medium"
+    },
+    {
+      "raw": "Stelutis Alpinis",
+      "normalized": "stelutis alpinis",
+      "page": 55,
+      "region": "TL",
+      "confidence": "medium"
+    },
+    {
+      "raw": "Su ali d’aquila",
+      "normalized": "su ali d aquila",
+      "page": 57,
+      "region": "TL",
+      "confidence": "medium"
+    },
+    {
+      "raw": "Su questo altare",
+      "normalized": "su questo altare",
+      "page": 57,
+      "region": "TR",
+      "confidence": "medium"
+    },
+    {
+      "raw": "Suona un canto d'amor",
+      "normalized": "suona un canto d'amor",
+      "page": 63,
+      "region": "BR",
+      "confidence": "medium"
+    },
+    {
+      "raw": "T: Gloria a te, Cristo Gesù,",
+      "normalized": "t gloria a te cristo gesu",
+      "page": 28,
+      "region": "TR",
+      "confidence": "medium"
+    },
+    {
+      "raw": "Ti offriamo",
+      "normalized": "ti offriamo",
+      "page": 57,
+      "region": "BR",
+      "confidence": "medium"
+    },
+    {
+      "raw": "Ti ringrazio",
+      "normalized": "ti ringrazio",
+      "page": 58,
+      "region": "TR",
+      "confidence": "medium"
+    },
+    {
+      "raw": "Ti voglio offrire",
+      "normalized": "ti voglio offrire",
+      "page": 59,
+      "region": "BL",
+      "confidence": "medium"
+    },
+    {
+      "raw": "Tra la scogliera e il mondo",
+      "normalized": "tra la scogliera e il mondo",
+      "page": 31,
+      "region": "TR",
+      "confidence": "medium"
+    },
+    {
+      "raw": "TU CON NOI",
+      "normalized": "tu con noi",
+      "page": 58,
+      "region": "TL",
+      "confidence": "high"
+    },
+    {
+      "raw": "Tu lo spazio che desidero da sempre,",
+      "normalized": "tu lo spazio che desidero da sempre",
+      "page": 37,
+      "region": "BR",
+      "confidence": "medium"
+    },
+    {
+      "raw": "Tu radice di Jesse",
+      "normalized": "tu radice di jesse",
+      "page": 31,
+      "region": "BL",
+      "confidence": "medium"
+    },
+    {
+      "raw": "Tu scendi dalle stelle",
+      "normalized": "tu scendi dalle stelle",
+      "page": 59,
+      "region": "TR",
+      "confidence": "medium"
+    },
+    {
+      "raw": "Tu sei",
+      "normalized": "tu sei",
+      "page": 59,
+      "region": "TL",
+      "confidence": "medium"
+    },
+    {
+      "raw": "Tu sei la mia vita,",
+      "normalized": "tu sei la mia vita",
+      "page": 55,
+      "region": "TR",
+      "confidence": "medium"
+    },
+    {
+      "raw": "Tu sel la mia forza",
+      "normalized": "tu sel la mia forza",
+      "page": 55,
+      "region": "BR",
+      "confidence": "medium"
+    },
+    {
+      "raw": "Tui era persino In mezzo ana luna.",
+      "normalized": "tui era persino in mezzo ana luna",
+      "page": 24,
+      "region": "BL",
+      "confidence": "medium"
+    },
+    {
+      "raw": "U re sor Re",
+      "normalized": "u re sor re",
+      "page": 46,
+      "region": "BL",
+      "confidence": "medium"
+    },
+    {
+      "raw": "U ru Dos s",
+      "normalized": "u ru dos s",
+      "page": 50,
+      "region": "TL",
+      "confidence": "medium"
+    },
+    {
+      "raw": "U UT RE",
+      "normalized": "u ut re",
+      "page": 17,
+      "region": "TR",
+      "confidence": "high"
+    },
+    {
+      "raw": "UM FA DO DOTE",
+      "normalized": "um fa do dote",
+      "page": 2,
+      "region": "BR",
+      "confidence": "high"
+    },
+    {
+      "raw": "Un cantico nuovo",
+      "normalized": "un cantico nuovo",
+      "page": 60,
+      "region": "TR",
+      "confidence": "medium"
+    },
+    {
+      "raw": "Un chicco",
+      "normalized": "un chicco",
+      "page": 60,
+      "region": "BL",
+      "confidence": "medium"
+    },
+    {
+      "raw": "Un Mi u",
+      "normalized": "un mi u",
+      "page": 17,
+      "region": "BR",
+      "confidence": "medium"
+    },
+    {
+      "raw": "Una foglia",
+      "normalized": "una foglia",
+      "page": 60,
+      "region": "TL",
+      "confidence": "medium"
+    },
+    {
+      "raw": "VENITE FEDELI",
+      "normalized": "venite fedeli",
+      "page": 61,
+      "region": "TL",
+      "confidence": "high"
+    },
+    {
+      "raw": "VIENI DAL LIBANO",
+      "normalized": "vieni dal libano",
+      "page": 61,
+      "region": "TR",
+      "confidence": "high"
+    },
+    {
+      "raw": "VII ne",
+      "normalized": "vii ne",
+      "page": 18,
+      "region": "BR",
+      "confidence": "medium"
+    },
+    {
+      "raw": "Vivere la vita",
+      "normalized": "vivere la vita",
+      "page": 62,
+      "region": "TR",
+      "confidence": "medium"
+    },
+    {
+      "raw": "Vl heed sau",
+      "normalized": "vl heed sau",
+      "page": 63,
+      "region": "BL",
+      "confidence": "medium"
+    },
+    {
+      "raw": "Voi gridate a tutti che",
+      "normalized": "voi gridate a tutti che",
+      "page": 48,
+      "region": "BR",
+      "confidence": "medium"
+    },
+    {
+      "raw": "Volare volare",
+      "normalized": "volare volare",
+      "page": 63,
+      "region": "TL",
+      "confidence": "medium"
+    },
+    {
+      "raw": "VOME è DENO, COME Ca gioia",
+      "normalized": "vome e deno come ca gioia",
+      "page": 12,
+      "region": "BR",
+      "confidence": "medium"
+    }
+  ],
+  "matches": [
+    {
+      "pdfTitle": "A e i e rit ee ei",
+      "normalized": "a e i e rit ee ei",
+      "page": 56,
+      "region": "BR",
+      "confidence": "medium",
+      "status": "likely_new",
+      "titleSim": 0.5
+    },
+    {
+      "pdfTitle": "A FASO RE MI",
+      "normalized": "a faso re mi",
+      "page": 54,
+      "region": "BL",
+      "confidence": "high",
+      "status": "likely_new",
+      "titleSim": 0.41666666666666663
+    },
+    {
+      "pdfTitle": "A so Do",
+      "normalized": "a so do",
+      "page": 4,
+      "region": "BR",
+      "confidence": "medium",
+      "status": "likely_new",
+      "titleSim": 0.36363636363636365
+    },
+    {
+      "pdfTitle": "A TE CANTO: ALLELUIA!",
+      "normalized": "a te canto alleluia",
+      "page": 1,
+      "region": "TL",
+      "confidence": "medium",
+      "status": "liturgical_family",
+      "catalogTitle": "RISUSCITÒ ALLELUIA | ALLELUIA | ALLELUIA",
+      "titleSim": 0.631578947368421,
+      "note": "18 versioni in catalogo (titolo generico)"
+    },
+    {
+      "pdfTitle": "A Te elevo la voce",
+      "normalized": "a te elevo la voce",
+      "page": 1,
+      "region": "TR",
+      "confidence": "medium",
+      "status": "likely_new",
+      "titleSim": 0.38888888888888884
+    },
+    {
+      "pdfTitle": "Accoglimi R",
+      "normalized": "accoglimi r",
+      "page": 1,
+      "region": "BL",
+      "confidence": "medium",
+      "status": "likely_new",
+      "titleSim": 0.47619047619047616
+    },
+    {
+      "pdfTitle": "Acqua sole e verità",
+      "normalized": "acqua sole e verita",
+      "page": 2,
+      "region": "TL",
+      "confidence": "medium",
+      "status": "likely_new",
+      "titleSim": 0.42105263157894735
+    },
+    {
+      "pdfTitle": "Agnello e Pastore",
+      "normalized": "agnello e pastore",
+      "page": 2,
+      "region": "TR",
+      "confidence": "medium",
+      "status": "likely_new",
+      "titleSim": 0.4444444444444444
+    },
+    {
+      "pdfTitle": "Al Dio che ci salva, gloria in eterno",
+      "normalized": "al dio che ci salva gloria in eterno",
+      "page": 39,
+      "region": "BL",
+      "confidence": "medium",
+      "status": "liturgical_family",
+      "catalogTitle": "GLORIA | GLORIA | GLORIA",
+      "titleSim": 0.36111111111111116,
+      "note": "5 versioni in catalogo (titolo generico)"
+    },
+    {
+      "pdfTitle": "Alleluia di Taizè",
+      "normalized": "alleluia di taize",
+      "page": 3,
+      "region": "TL",
+      "confidence": "medium",
+      "status": "liturgical_family",
+      "catalogTitle": "RISUSCITÒ ALLELUIA | ALLELUIA | ALLELUIA",
+      "titleSim": 0.6470588235294117,
+      "note": "18 versioni in catalogo (titolo generico)"
+    },
+    {
+      "pdfTitle": "Alleluia, lodate o servi",
+      "normalized": "alleluia lodate o servi",
+      "page": 3,
+      "region": "TR",
+      "confidence": "medium",
+      "status": "liturgical_family",
+      "catalogTitle": "RISUSCITÒ ALLELUIA | ALLELUIA | ALLELUIA",
+      "titleSim": 0.6521739130434783,
+      "note": "18 versioni in catalogo (titolo generico)"
+    },
+    {
+      "pdfTitle": "Alleluia, passeranno i cieli",
+      "normalized": "alleluia passeranno i cieli",
+      "page": 4,
+      "region": "TL",
+      "confidence": "medium",
+      "status": "exact",
+      "catalogId": "loreto-alleluia-passeranno-i-cieli-p-sequeri",
+      "catalogTitle": "Alleluia - Passeranno i cieli",
+      "titleSim": 1
+    },
+    {
+      "pdfTitle": "Andiamo insiem",
+      "normalized": "andiamo insiem",
+      "page": 5,
+      "region": "TL",
+      "confidence": "medium",
+      "status": "likely_new",
+      "titleSim": 0.5
+    },
+    {
+      "pdfTitle": "Andremo all'alba nelle vigne,",
+      "normalized": "andremo all'alba nelle vigne",
+      "page": 61,
+      "region": "BR",
+      "confidence": "medium",
+      "status": "likely_new",
+      "titleSim": 0.3571428571428571
+    },
+    {
+      "pdfTitle": "Aprite le porte a Cristo",
+      "normalized": "aprite le porte a cristo",
+      "page": 6,
+      "region": "TL",
+      "confidence": "medium",
+      "status": "likely_new",
+      "titleSim": 0.4
+    },
+    {
+      "pdfTitle": "Astro del ciel",
+      "normalized": "astro del ciel",
+      "page": 5,
+      "region": "BR",
+      "confidence": "medium",
+      "status": "exact",
+      "catalogId": "longarone-astro-del-ciel",
+      "catalogTitle": "ASTRO DEL CIEL",
+      "titleSim": 1
+    },
+    {
+      "pdfTitle": "AZIO CIS GI Sava, GUTS IN GUSTO",
+      "normalized": "azio cis gi sava guts in gusto",
+      "page": 39,
+      "region": "BR",
+      "confidence": "medium",
+      "status": "likely_new",
+      "titleSim": 0.3666666666666667
+    },
+    {
+      "pdfTitle": "Beati quelli",
+      "normalized": "beati quelli",
+      "page": 6,
+      "region": "TR",
+      "confidence": "medium",
+      "status": "likely_new",
+      "titleSim": 0.41666666666666663
+    },
+    {
+      "pdfTitle": "Beato I’uomo che retto procedi",
+      "normalized": "beato i uomo che retto procedi",
+      "page": 7,
+      "region": "TL",
+      "confidence": "medium",
+      "status": "likely_new",
+      "titleSim": 0.5
+    },
+    {
+      "pdfTitle": "Benedetto colui che viene nel nome tuo Signor (2v",
+      "normalized": "benedetto colui che viene nel nome tuo signor 2v",
+      "page": 50,
+      "region": "BL",
+      "confidence": "medium",
+      "status": "likely_new",
+      "titleSim": 0.375
+    },
+    {
+      "pdfTitle": "Benedetto se tu, Dio dell'universo",
+      "normalized": "benedetto se tu dio dell'universo",
+      "page": 7,
+      "region": "BL",
+      "confidence": "medium",
+      "status": "likely_new",
+      "titleSim": 0.4545454545454546
+    },
+    {
+      "pdfTitle": "Benedici il signore anima mii",
+      "normalized": "benedici il signore anima mii",
+      "page": 9,
+      "region": "TL",
+      "confidence": "medium",
+      "status": "likely_new",
+      "titleSim": 0.6206896551724138,
+      "note": "miglior candidato catalogo debole: BENEDICI, O SIGNORE"
+    },
+    {
+      "pdfTitle": "Benedici, o Signore",
+      "normalized": "benedici o signore",
+      "page": 8,
+      "region": "TL",
+      "confidence": "medium",
+      "status": "exact",
+      "catalogId": "wish-benedici-o-signore",
+      "catalogTitle": "Benedici, o Signore",
+      "titleSim": 1
+    },
+    {
+      "pdfTitle": "Bianco Natale",
+      "normalized": "bianco natale",
+      "page": 9,
+      "region": "BL",
+      "confidence": "medium",
+      "status": "likely_new",
+      "titleSim": 0.3571428571428571
+    },
+    {
+      "pdfTitle": "C'è ancora un sole",
+      "normalized": "c'e ancora un sole",
+      "page": 12,
+      "region": "TL",
+      "confidence": "medium",
+      "status": "likely_new",
+      "titleSim": 0.4444444444444444
+    },
+    {
+      "pdfTitle": "C'è solo la strada su cui puoi contare",
+      "normalized": "c'e solo la strada su cui puoi contare",
+      "page": 31,
+      "region": "TL",
+      "confidence": "medium",
+      "status": "likely_new",
+      "titleSim": 0.368421052631579
+    },
+    {
+      "pdfTitle": "C'è una mano tra voi",
+      "normalized": "c'e una mano tra voi",
+      "page": 58,
+      "region": "BL",
+      "confidence": "medium",
+      "status": "likely_new",
+      "titleSim": 0.5
+    },
+    {
+      "pdfTitle": "Cammineremo nella libertà",
+      "normalized": "cammineremo nella liberta",
+      "page": 10,
+      "region": "TR",
+      "confidence": "medium",
+      "status": "likely_new",
+      "titleSim": 0.43999999999999995
+    },
+    {
+      "pdfTitle": "Camminero' et nuovosarai.",
+      "normalized": "camminero' et nuovosarai",
+      "page": 10,
+      "region": "BL",
+      "confidence": "medium",
+      "status": "likely_new",
+      "titleSim": 0.4285714285714286
+    },
+    {
+      "pdfTitle": "Camminiamo sulla strada",
+      "normalized": "camminiamo sulla strada",
+      "page": 9,
+      "region": "TR",
+      "confidence": "medium",
+      "status": "likely_new",
+      "titleSim": 0.4347826086956522
+    },
+    {
+      "pdfTitle": "Canta canta la gioia",
+      "normalized": "canta canta la gioia",
+      "page": 10,
+      "region": "TL",
+      "confidence": "medium",
+      "status": "likely_new",
+      "titleSim": 0.44999999999999996
+    },
+    {
+      "pdfTitle": "Canti per il pasto",
+      "normalized": "canti per il pasto",
+      "page": 11,
+      "region": "TL",
+      "confidence": "medium",
+      "status": "likely_new",
+      "titleSim": 0.4347826086956522
+    },
+    {
+      "pdfTitle": "Canto d’Umilta",
+      "normalized": "canto d umilta",
+      "page": 11,
+      "region": "TR",
+      "confidence": "medium",
+      "status": "likely_new",
+      "titleSim": 0.47619047619047616
+    },
+    {
+      "pdfTitle": "Canzone di S. Damiano",
+      "normalized": "canzone di s damiano",
+      "page": 11,
+      "region": "BL",
+      "confidence": "medium",
+      "status": "fuzzy",
+      "catalogId": "seminario-san-damiano",
+      "catalogTitle": "CANZONE DI SAN DAMIANO",
+      "titleSim": 0.9090909090909091,
+      "note": "match fuzzy — verificare titolo OCR"
+    },
+    {
+      "pdfTitle": "Che gioia ci hai dato",
+      "normalized": "che gioia ci hai dato",
+      "page": 47,
+      "region": "TL",
+      "confidence": "medium",
+      "status": "likely_new",
+      "titleSim": 0.3939393939393939
+    },
+    {
+      "pdfTitle": "Chi cercate donne quaggiù,",
+      "normalized": "chi cercate donne quaggiu",
+      "page": 47,
+      "region": "BL",
+      "confidence": "medium",
+      "status": "likely_new",
+      "titleSim": 0.36
+    },
+    {
+      "pdfTitle": "Chi è come te, o Signore?",
+      "normalized": "chi e come te o signore",
+      "page": 40,
+      "region": "BL",
+      "confidence": "medium",
+      "status": "likely_new",
+      "titleSim": 0.5217391304347826
+    },
+    {
+      "pdfTitle": "Chiedo alla mia mente",
+      "normalized": "chiedo alla mia mente",
+      "page": 56,
+      "region": "TR",
+      "confidence": "medium",
+      "status": "likely_new",
+      "titleSim": 0.47619047619047616
+    },
+    {
+      "pdfTitle": "Chiesa non è soltanto una casa di mattoni",
+      "normalized": "chiesa non e soltanto una casa di mattoni",
+      "page": 20,
+      "region": "TR",
+      "confidence": "medium",
+      "status": "likely_new",
+      "titleSim": 0.3902439024390244
+    },
+    {
+      "pdfTitle": "COCO Mi",
+      "normalized": "coco mi",
+      "page": 53,
+      "region": "TR",
+      "confidence": "medium",
+      "status": "likely_new",
+      "titleSim": 0.5714285714285714
+    },
+    {
+      "pdfTitle": "Come cassa avete il mondo,",
+      "normalized": "come cassa avete il mondo",
+      "page": 40,
+      "region": "BR",
+      "confidence": "medium",
+      "status": "likely_new",
+      "titleSim": 0.4
+    },
+    {
+      "pdfTitle": "Come Maria",
+      "normalized": "come maria",
+      "page": 13,
+      "region": "TL",
+      "confidence": "medium",
+      "status": "exact",
+      "catalogId": "seminario-come-maria",
+      "catalogTitle": "COME MARIA",
+      "titleSim": 1
+    },
+    {
+      "pdfTitle": "Come Sole come Goccia",
+      "normalized": "come sole come goccia",
+      "page": 14,
+      "region": "TL",
+      "confidence": "medium",
+      "status": "likely_new",
+      "titleSim": 0.4285714285714286
+    },
+    {
+      "pdfTitle": "Con il mio Canto",
+      "normalized": "con il mio canto",
+      "page": 14,
+      "region": "TR",
+      "confidence": "medium",
+      "status": "likely_new",
+      "titleSim": 0.5238095238095238
+    },
+    {
+      "pdfTitle": "Con il mio canto, dolce Signore,",
+      "normalized": "con il mio canto dolce signore",
+      "page": 12,
+      "region": "BL",
+      "confidence": "medium",
+      "status": "likely_new",
+      "titleSim": 0.5333333333333333
+    },
+    {
+      "pdfTitle": "Con Te faremo cose grandi",
+      "normalized": "con te faremo cose grandi",
+      "page": 15,
+      "region": "TL",
+      "confidence": "medium",
+      "status": "likely_new",
+      "titleSim": 0.43999999999999995
+    },
+    {
+      "pdfTitle": "Credere in Dio siamo uguali",
+      "normalized": "credere in dio siamo uguali",
+      "page": 15,
+      "region": "BR",
+      "confidence": "medium",
+      "status": "likely_new",
+      "titleSim": 0.37037037037037035
+    },
+    {
+      "pdfTitle": "Credere per alzarsi al mattino",
+      "normalized": "credere per alzarsi al mattino",
+      "page": 15,
+      "region": "TR",
+      "confidence": "medium",
+      "status": "likely_new",
+      "titleSim": 0.33333333333333337
+    },
+    {
+      "pdfTitle": "Di zucchero e miele e un augurio sincero",
+      "normalized": "di zucchero e miele e un augurio sincero",
+      "page": 9,
+      "region": "BR",
+      "confidence": "medium",
+      "status": "likely_new",
+      "titleSim": 0.32499999999999996
+    },
+    {
+      "pdfTitle": "Dio del cielo: Alleluia,",
+      "normalized": "dio del cielo alleluia",
+      "page": 4,
+      "region": "BL",
+      "confidence": "medium",
+      "status": "liturgical_family",
+      "catalogTitle": "RISUSCITÒ ALLELUIA | ALLELUIA | ALLELUIA",
+      "titleSim": 0.5909090909090908,
+      "note": "18 versioni in catalogo (titolo generico)"
+    },
+    {
+      "pdfTitle": "Dio nel ciel, pace agli uomini in terra.",
+      "normalized": "dio nel ciel pace agli uomini in terra",
+      "page": 16,
+      "region": "TR",
+      "confidence": "medium",
+      "status": "likely_new",
+      "titleSim": 0.39473684210526316
+    },
+    {
+      "pdfTitle": "Disegno divino",
+      "normalized": "disegno divino",
+      "page": 17,
+      "region": "TL",
+      "confidence": "medium",
+      "status": "likely_new",
+      "titleSim": 0.4736842105263158
+    },
+    {
+      "pdfTitle": "Dove due o tre",
+      "normalized": "dove due o tre",
+      "page": 30,
+      "region": "TR",
+      "confidence": "medium",
+      "status": "likely_new",
+      "titleSim": 0.47619047619047616
+    },
+    {
+      "pdfTitle": "Dove troveremo tutto il pane",
+      "normalized": "dove troveremo tutto il pane",
+      "page": 16,
+      "region": "TL",
+      "confidence": "medium",
+      "status": "likely_new",
+      "titleSim": 0.3928571428571429
+    },
+    {
+      "pdfTitle": "E accoglierd la vita come un dono",
+      "normalized": "e accoglierd la vita come un dono",
+      "page": 54,
+      "region": "BR",
+      "confidence": "medium",
+      "status": "likely_new",
+      "titleSim": 0.4545454545454546
+    },
+    {
+      "pdfTitle": "E allora diamoci la mano",
+      "normalized": "e allora diamoci la mano",
+      "page": 1,
+      "region": "BR",
+      "confidence": "medium",
+      "status": "likely_new",
+      "titleSim": 0.41666666666666663
+    },
+    {
+      "pdfTitle": "È bello",
+      "normalized": "e bello",
+      "page": 18,
+      "region": "TL",
+      "confidence": "medium",
+      "status": "likely_new",
+      "titleSim": 0.5384615384615384
+    },
+    {
+      "pdfTitle": "È il tuo dono, Gesù, la vera fonte",
+      "normalized": "e il tuo dono gesu la vera fonte",
+      "page": 26,
+      "region": "BL",
+      "confidence": "medium",
+      "status": "likely_new",
+      "titleSim": 0.40625
+    },
+    {
+      "pdfTitle": "E la sera",
+      "normalized": "e la sera",
+      "page": 18,
+      "region": "TR",
+      "confidence": "medium",
+      "status": "likely_new",
+      "titleSim": 0.5
+    },
+    {
+      "pdfTitle": "E nasce il sole AT",
+      "normalized": "e nasce il sole at",
+      "page": 18,
+      "region": "BL",
+      "confidence": "medium",
+      "status": "likely_new",
+      "titleSim": 0.4444444444444444
+    },
+    {
+      "pdfTitle": "E quando in ciel E",
+      "normalized": "e quando in ciel e",
+      "page": 19,
+      "region": "TL",
+      "confidence": "medium",
+      "status": "likely_new",
+      "titleSim": 0.4444444444444444
+    },
+    {
+      "pdfTitle": "E trovo dentro me la verità",
+      "normalized": "e trovo dentro me la verita",
+      "page": 2,
+      "region": "BL",
+      "confidence": "medium",
+      "status": "likely_new",
+      "titleSim": 0.4444444444444444
+    },
+    {
+      "pdfTitle": "E' la mia strada",
+      "normalized": "e' la mia strada",
+      "page": 17,
+      "region": "BL",
+      "confidence": "medium",
+      "status": "likely_new",
+      "titleSim": 0.4444444444444444
+    },
+    {
+      "pdfTitle": "Ecco ti tolgo di mano",
+      "normalized": "ecco ti tolgo di mano",
+      "page": 55,
+      "region": "BL",
+      "confidence": "medium",
+      "status": "likely_new",
+      "titleSim": 0.4285714285714286
+    },
+    {
+      "pdfTitle": "Era un’alba triste e senza vita",
+      "normalized": "era un alba triste e senza vita",
+      "page": 62,
+      "region": "BL",
+      "confidence": "medium",
+      "status": "likely_new",
+      "titleSim": 0.3870967741935484
+    },
+    {
+      "pdfTitle": "Era un giorno come tanti altri",
+      "normalized": "era un giorno come tanti altri",
+      "page": 62,
+      "region": "TL",
+      "confidence": "medium",
+      "status": "likely_new",
+      "titleSim": 0.39534883720930236
+    },
+    {
+      "pdfTitle": "Evenu shalom",
+      "normalized": "evenu shalom",
+      "page": 20,
+      "region": "TL",
+      "confidence": "medium",
+      "status": "likely_new",
+      "titleSim": 0.41666666666666663
+    },
+    {
+      "pdfTitle": "Fad si7 Mi",
+      "normalized": "fad si7 mi",
+      "page": 61,
+      "region": "BL",
+      "confidence": "medium",
+      "status": "likely_new",
+      "titleSim": 0.4
+    },
+    {
+      "pdfTitle": "Figli di Dio",
+      "normalized": "figli di dio",
+      "page": 21,
+      "region": "TL",
+      "confidence": "medium",
+      "status": "likely_new",
+      "titleSim": 0.5714285714285714
+    },
+    {
+      "pdfTitle": "Fratello Francesco",
+      "normalized": "fratello francesco",
+      "page": 21,
+      "region": "BL",
+      "confidence": "medium",
+      "status": "likely_new",
+      "titleSim": 0.4
+    },
+    {
+      "pdfTitle": "Fratello Sole, Sorella Luna",
+      "normalized": "fratello sole sorella luna",
+      "page": 21,
+      "region": "TR",
+      "confidence": "medium",
+      "status": "exact",
+      "catalogId": "wish-fratello-sole-sorella-luna",
+      "catalogTitle": "FRATELLO SOLE, SORELLA LUNA",
+      "titleSim": 1
+    },
+    {
+      "pdfTitle": "Gesù per le strade",
+      "normalized": "gesu per le strade",
+      "page": 21,
+      "region": "BR",
+      "confidence": "medium",
+      "status": "exact",
+      "catalogId": "seminario-gesu-per-le-strade",
+      "catalogTitle": "GESÙ PER LE STRADE",
+      "titleSim": 1
+    },
+    {
+      "pdfTitle": "Gioisci tu Gerusalemme",
+      "normalized": "gioisci tu gerusalemme",
+      "page": 22,
+      "region": "TL",
+      "confidence": "medium",
+      "status": "likely_new",
+      "titleSim": 0.31818181818181823
+    },
+    {
+      "pdfTitle": "Giovane donna",
+      "normalized": "giovane donna",
+      "page": 22,
+      "region": "TR",
+      "confidence": "medium",
+      "status": "exact",
+      "catalogId": "seminario-giovane-donna",
+      "catalogTitle": "GIOVANE DONNA",
+      "titleSim": 1
+    },
+    {
+      "pdfTitle": "Gloria al Signor",
+      "normalized": "gloria al signor",
+      "page": 23,
+      "region": "TL",
+      "confidence": "medium",
+      "status": "liturgical_family",
+      "catalogTitle": "GLORIA | GLORIA | GLORIA",
+      "titleSim": 0.625,
+      "note": "5 versioni in catalogo (titolo generico)"
+    },
+    {
+      "pdfTitle": "Grandi cose",
+      "normalized": "grandi cose",
+      "page": 22,
+      "region": "BL",
+      "confidence": "medium",
+      "status": "exact",
+      "catalogId": "seminario-grandi-cose",
+      "catalogTitle": "GRANDI COSE",
+      "titleSim": 1
+    },
+    {
+      "pdfTitle": "Grazie alla vita, che m'ha dato tanto:",
+      "normalized": "grazie alla vita che m'ha dato tanto",
+      "page": 22,
+      "region": "BR",
+      "confidence": "medium",
+      "status": "likely_new",
+      "titleSim": 0.4444444444444444
+    },
+    {
+      "pdfTitle": "Grazie, grazie",
+      "normalized": "grazie grazie",
+      "page": 23,
+      "region": "BL",
+      "confidence": "medium",
+      "status": "likely_new",
+      "titleSim": 0.5714285714285714
+    },
+    {
+      "pdfTitle": "Guarda al mattino, c'è la rugiada",
+      "normalized": "guarda al mattino c'e la rugiada",
+      "page": 23,
+      "region": "TR",
+      "confidence": "medium",
+      "status": "likely_new",
+      "titleSim": 0.34375
+    },
+    {
+      "pdfTitle": "Guarda il cielo che colori ha",
+      "normalized": "guarda il cielo che colori ha",
+      "page": 32,
+      "region": "BL",
+      "confidence": "medium",
+      "status": "likely_new",
+      "titleSim": 0.4482758620689655
+    },
+    {
+      "pdfTitle": "Guardaci Tu, Signore, siamo tuoi",
+      "normalized": "guardaci tu signore siamo tuoi",
+      "page": 33,
+      "region": "BL",
+      "confidence": "medium",
+      "status": "likely_new",
+      "titleSim": 0.4666666666666667
+    },
+    {
+      "pdfTitle": "Guidaci Signore dove sai",
+      "normalized": "guidaci signore dove sai",
+      "page": 15,
+      "region": "BL",
+      "confidence": "medium",
+      "status": "likely_new",
+      "titleSim": 0.4642857142857143
+    },
+    {
+      "pdfTitle": "Ho bisogno di incontrarti nel mio cuore",
+      "normalized": "ho bisogno di incontrarti nel mio cuore",
+      "page": 30,
+      "region": "TL",
+      "confidence": "medium",
+      "status": "likely_new",
+      "titleSim": 0.4871794871794872
+    },
+    {
+      "pdfTitle": "Ho bussato stanco a una porta e così",
+      "normalized": "ho bussato stanco a una porta e cosi",
+      "page": 25,
+      "region": "BR",
+      "confidence": "medium",
+      "status": "likely_new",
+      "titleSim": 0.33333333333333337
+    },
+    {
+      "pdfTitle": "Ho cercato di trovar",
+      "normalized": "ho cercato di trovar",
+      "page": 24,
+      "region": "TL",
+      "confidence": "medium",
+      "status": "likely_new",
+      "titleSim": 0.4
+    },
+    {
+      "pdfTitle": "I morendo eterna vita abbiam.",
+      "normalized": "i morendo eterna vita abbiam",
+      "page": 20,
+      "region": "BR",
+      "confidence": "medium",
+      "status": "likely_new",
+      "titleSim": 0.3928571428571429
+    },
+    {
+      "pdfTitle": "I'unico Maestro sei per me.",
+      "normalized": "i'unico maestro sei per me",
+      "page": 35,
+      "region": "BR",
+      "confidence": "medium",
+      "status": "likely_new",
+      "titleSim": 0.5769230769230769
+    },
+    {
+      "pdfTitle": "Il canto dell'amicizia",
+      "normalized": "il canto dell'amicizia",
+      "page": 25,
+      "region": "TL",
+      "confidence": "medium",
+      "status": "likely_new",
+      "titleSim": 0.6818181818181819,
+      "note": "miglior candidato catalogo debole: IL CANTO DELL’AMORE"
+    },
+    {
+      "pdfTitle": "Il canto della creazione",
+      "normalized": "il canto della creazione",
+      "page": 24,
+      "region": "TR",
+      "confidence": "medium",
+      "status": "exact",
+      "catalogId": "loreto-il-canto-della-creazione-g-cento",
+      "catalogTitle": "IL CANTO DELLA CREAZIONE",
+      "titleSim": 1
+    },
+    {
+      "pdfTitle": "Il figlio prodigo",
+      "normalized": "il figlio prodigo",
+      "page": 25,
+      "region": "TR",
+      "confidence": "medium",
+      "status": "likely_new",
+      "titleSim": 0.4117647058823529
+    },
+    {
+      "pdfTitle": "IL PANE DEL CAMMINO",
+      "normalized": "il pane del cammino",
+      "page": 26,
+      "region": "TL",
+      "confidence": "high",
+      "status": "likely_new",
+      "titleSim": 0.6086956521739131,
+      "note": "miglior candidato catalogo debole: SANTA MARIA DEL CAMMINO"
+    },
+    {
+      "pdfTitle": "Il saggio il fiume il monte",
+      "normalized": "il saggio il fiume il monte",
+      "page": 25,
+      "region": "BL",
+      "confidence": "medium",
+      "status": "likely_new",
+      "titleSim": 0.40740740740740744
+    },
+    {
+      "pdfTitle": "IL SIGNORE E IL MIO PASTORI",
+      "normalized": "il signore e il mio pastori",
+      "page": 27,
+      "region": "TL",
+      "confidence": "high",
+      "status": "fuzzy",
+      "catalogId": "loreto-il-signore-e-il-mio-pastore-d-m-turoldo-b-de-mar",
+      "catalogTitle": "IL SIGNORE E’ IL MIO PASTORE",
+      "titleSim": 0.962962962962963
+    },
+    {
+      "pdfTitle": "Il tuo popolo in cammino",
+      "normalized": "il tuo popolo in cammino",
+      "page": 28,
+      "region": "TL",
+      "confidence": "medium",
+      "status": "likely_new",
+      "titleSim": 0.41666666666666663
+    },
+    {
+      "pdfTitle": "In mille modi diversi,",
+      "normalized": "in mille modi diversi",
+      "page": 52,
+      "region": "BR",
+      "confidence": "medium",
+      "status": "likely_new",
+      "titleSim": 0.4
+    },
+    {
+      "pdfTitle": "In un cc",
+      "normalized": "in un cc",
+      "page": 27,
+      "region": "BL",
+      "confidence": "medium",
+      "status": "likely_new",
+      "titleSim": 0.3076923076923077
+    },
+    {
+      "pdfTitle": "Ja io voglio stancarmi e scendo ancora giù.",
+      "normalized": "ja io voglio stancarmi e scendo ancora giu",
+      "page": 26,
+      "region": "BR",
+      "confidence": "medium",
+      "status": "likely_new",
+      "titleSim": 0.38095238095238093
+    },
+    {
+      "pdfTitle": "Jesus Cristo",
+      "normalized": "jesus cristo",
+      "page": 29,
+      "region": "TL",
+      "confidence": "medium",
+      "status": "likely_new",
+      "titleSim": 0.6666666666666667,
+      "note": "miglior candidato catalogo debole: Jésus le Christ"
+    },
+    {
+      "pdfTitle": "Jubilate Deo, omnis terra",
+      "normalized": "jubilate deo omnis terra",
+      "page": 29,
+      "region": "BL",
+      "confidence": "medium",
+      "status": "likely_new",
+      "titleSim": 0.625,
+      "note": "miglior candidato catalogo debole: Jubilate Deo"
+    },
+    {
+      "pdfTitle": "L ne",
+      "normalized": "l ne",
+      "page": 26,
+      "region": "TR",
+      "confidence": "medium",
+      "status": "likely_new",
+      "titleSim": 0.375
+    },
+    {
+      "pdfTitle": "L ner",
+      "normalized": "l ner",
+      "page": 51,
+      "region": "BR",
+      "confidence": "medium",
+      "status": "likely_new",
+      "titleSim": 0.375
+    },
+    {
+      "pdfTitle": "L'acqua la terra il cielo",
+      "normalized": "l'acqua la terra il cielo",
+      "page": 32,
+      "region": "TL",
+      "confidence": "medium",
+      "status": "likely_new",
+      "titleSim": 0.4444444444444444
+    },
+    {
+      "pdfTitle": "L'unico ma",
+      "normalized": "l'unico ma",
+      "page": 35,
+      "region": "TL",
+      "confidence": "medium",
+      "status": "likely_new",
+      "titleSim": 0.6,
+      "note": "miglior candidato catalogo debole: L’UNICO MAESTRO"
+    },
+    {
+      "pdfTitle": "L'uomo nuovo",
+      "normalized": "l'uomo nuovo",
+      "page": 36,
+      "region": "BR",
+      "confidence": "medium",
+      "status": "likely_new",
+      "titleSim": 0.4375
+    },
+    {
+      "pdfTitle": "Lag PIO",
+      "normalized": "lag pio",
+      "page": 13,
+      "region": "BR",
+      "confidence": "medium",
+      "status": "likely_new",
+      "titleSim": 0.5
+    },
+    {
+      "pdfTitle": "LAT RE",
+      "normalized": "lat re",
+      "page": 10,
+      "region": "BR",
+      "confidence": "medium",
+      "status": "likely_new",
+      "titleSim": 0.41666666666666663
+    },
+    {
+      "pdfTitle": "Laudato si mi signore per",
+      "normalized": "laudato si mi signore per",
+      "page": 33,
+      "region": "TL",
+      "confidence": "medium",
+      "status": "likely_new",
+      "titleSim": 0.43999999999999995
+    },
+    {
+      "pdfTitle": "Laudato Sii",
+      "normalized": "laudato sii",
+      "page": 33,
+      "region": "TR",
+      "confidence": "medium",
+      "status": "exact",
+      "catalogId": "seminario-laudato-sii",
+      "catalogTitle": "LAUDATO SII",
+      "titleSim": 1
+    },
+    {
+      "pdfTitle": "Le tue mani",
+      "normalized": "le tue mani",
+      "page": 34,
+      "region": "TL",
+      "confidence": "medium",
+      "status": "likely_new",
+      "titleSim": 0.5882352941176471
+    },
+    {
+      "pdfTitle": "Liberati dal cemento",
+      "normalized": "liberati dal cemento",
+      "page": 29,
+      "region": "BR",
+      "confidence": "medium",
+      "status": "likely_new",
+      "titleSim": 0.4285714285714286
+    },
+    {
+      "pdfTitle": "Lidi Do",
+      "normalized": "lidi do",
+      "page": 35,
+      "region": "BL",
+      "confidence": "medium",
+      "status": "likely_new",
+      "titleSim": 0.4285714285714286
+    },
+    {
+      "pdfTitle": "Lode e gloria a te",
+      "normalized": "lode e gloria a te",
+      "page": 34,
+      "region": "TR",
+      "confidence": "medium",
+      "status": "liturgical_family",
+      "catalogTitle": "GLORIA | GLORIA | GLORIA",
+      "titleSim": 0.7222222222222222,
+      "note": "5 versioni in catalogo (titolo generico)"
+    },
+    {
+      "pdfTitle": "Lode e gloria ate lo loderd con danze",
+      "normalized": "lode e gloria ate lo loderd con danze",
+      "page": 34,
+      "region": "BR",
+      "confidence": "medium",
+      "status": "liturgical_family",
+      "catalogTitle": "GLORIA | GLORIA | GLORIA",
+      "titleSim": 0.5135135135135135,
+      "note": "5 versioni in catalogo (titolo generico)"
+    },
+    {
+      "pdfTitle": "Lui che può innalzare le montagne,",
+      "normalized": "lui che puo innalzare le montagne",
+      "page": 36,
+      "region": "TL",
+      "confidence": "medium",
+      "status": "likely_new",
+      "titleSim": 0.4242424242424242
+    },
+    {
+      "pdfTitle": "Lui ci ha dato i cieli",
+      "normalized": "lui ci ha dato i cieli",
+      "page": 34,
+      "region": "BL",
+      "confidence": "medium",
+      "status": "likely_new",
+      "titleSim": 0.5185185185185186
+    },
+    {
+      "pdfTitle": "Ma è già un bel po' che giro",
+      "normalized": "ma e gia un bel po' che giro",
+      "page": 31,
+      "region": "BR",
+      "confidence": "medium",
+      "status": "likely_new",
+      "titleSim": 0.3793103448275862
+    },
+    {
+      "pdfTitle": "Madonna nera",
+      "normalized": "madonna nera",
+      "page": 37,
+      "region": "TL",
+      "confidence": "medium",
+      "status": "likely_new",
+      "titleSim": 0.41666666666666663
+    },
+    {
+      "pdfTitle": "Madre io vorrei",
+      "normalized": "madre io vorrei",
+      "page": 36,
+      "region": "TR",
+      "confidence": "medium",
+      "status": "likely_new",
+      "titleSim": 0.47619047619047616
+    },
+    {
+      "pdfTitle": "Mamma del cielo",
+      "normalized": "mamma del cielo",
+      "page": 36,
+      "region": "BL",
+      "confidence": "medium",
+      "status": "uncertain",
+      "catalogTitle": "PANE DEL CIELO",
+      "titleSim": 0.7333333333333334,
+      "note": "possibile parentela (73%)"
+    },
+    {
+      "pdfTitle": "Me FAO DO FA sot",
+      "normalized": "me fao do fa sot",
+      "page": 27,
+      "region": "TR",
+      "confidence": "medium",
+      "status": "likely_new",
+      "titleSim": 0.38095238095238093
+    },
+    {
+      "pdfTitle": "Me SOL St DO Mi",
+      "normalized": "me sol st do mi",
+      "page": 30,
+      "region": "BL",
+      "confidence": "medium",
+      "status": "likely_new",
+      "titleSim": 0.42105263157894735
+    },
+    {
+      "pdfTitle": "MIA FORZA E MIO CANTO",
+      "normalized": "mia forza e mio canto",
+      "page": 40,
+      "region": "TL",
+      "confidence": "high",
+      "status": "exact",
+      "catalogId": "longarone-mia-forza-e-mio-canto",
+      "catalogTitle": "MIA FORZA E MIO CANTO",
+      "titleSim": 1
+    },
+    {
+      "pdfTitle": "Mleluia La tua parola",
+      "normalized": "mleluia la tua parola",
+      "page": 3,
+      "region": "BR",
+      "confidence": "medium",
+      "status": "uncertain",
+      "catalogTitle": "Alleluia - Questa Tua parola",
+      "titleSim": 0.7307692307692308,
+      "note": "possibile parentela (73%)"
+    },
+    {
+      "pdfTitle": "MOL rae sour Dos",
+      "normalized": "mol rae sour dos",
+      "page": 7,
+      "region": "BR",
+      "confidence": "medium",
+      "status": "likely_new",
+      "titleSim": 0.4
+    },
+    {
+      "pdfTitle": "MT ur",
+      "normalized": "mt ur",
+      "page": 14,
+      "region": "BR",
+      "confidence": "medium",
+      "status": "likely_new",
+      "titleSim": 0.30000000000000004
+    },
+    {
+      "pdfTitle": "MUSICA DI FESTA",
+      "normalized": "musica di festa",
+      "page": 39,
+      "region": "TL",
+      "confidence": "high",
+      "status": "exact",
+      "catalogId": "loreto-musica-di-festa-gen-rosso",
+      "catalogTitle": "MUSICA DI FESTA",
+      "titleSim": 1
+    },
+    {
+      "pdfTitle": "Na pl vee poe we",
+      "normalized": "na pl vee poe we",
+      "page": 33,
+      "region": "BR",
+      "confidence": "medium",
+      "status": "likely_new",
+      "titleSim": 0.38888888888888884
+    },
+    {
+      "pdfTitle": "Nasce I'amor",
+      "normalized": "nasce i'amor",
+      "page": 40,
+      "region": "TR",
+      "confidence": "medium",
+      "status": "likely_new",
+      "titleSim": 0.4
+    },
+    {
+      "pdfTitle": "Nei filari,",
+      "normalized": "nei filari",
+      "page": 8,
+      "region": "BL",
+      "confidence": "medium",
+      "status": "likely_new",
+      "titleSim": 0.38888888888888884
+    },
+    {
+      "pdfTitle": "Nei suoi occhi c'è la vita,",
+      "normalized": "nei suoi occhi c'e la vita",
+      "page": 29,
+      "region": "TR",
+      "confidence": "medium",
+      "status": "likely_new",
+      "titleSim": 0.42307692307692313
+    },
+    {
+      "pdfTitle": "Nel Signore io ti do la pace",
+      "normalized": "nel signore io ti do la pace",
+      "page": 41,
+      "region": "TL",
+      "confidence": "medium",
+      "status": "likely_new",
+      "titleSim": 0.5483870967741935
+    },
+    {
+      "pdfTitle": "Nel vostro cammino annunciate",
+      "normalized": "nel vostro cammino annunciate",
+      "page": 5,
+      "region": "BL",
+      "confidence": "medium",
+      "status": "likely_new",
+      "titleSim": 0.3448275862068966
+    },
+    {
+      "pdfTitle": "Nella tua alba un canto eccheggera",
+      "normalized": "nella tua alba un canto eccheggera",
+      "page": 3,
+      "region": "BL",
+      "confidence": "medium",
+      "status": "likely_new",
+      "titleSim": 0.4117647058823529
+    },
+    {
+      "pdfTitle": "No la morte non può farci paura",
+      "normalized": "no la morte non puo farci paura",
+      "page": 45,
+      "region": "BR",
+      "confidence": "medium",
+      "status": "likely_new",
+      "titleSim": 0.3548387096774194
+    },
+    {
+      "pdfTitle": "NONO 1 Servi con parvo",
+      "normalized": "nono 1 servi con parvo",
+      "page": 60,
+      "region": "BR",
+      "confidence": "medium",
+      "status": "likely_new",
+      "titleSim": 0.4
+    },
+    {
+      "pdfTitle": "O Dio del Cielo",
+      "normalized": "o dio del cielo",
+      "page": 42,
+      "region": "BL",
+      "confidence": "medium",
+      "status": "likely_new",
+      "titleSim": 0.7142857142857143,
+      "note": "miglior candidato catalogo debole: SANTO"
+    },
+    {
+      "pdfTitle": "O Maestro dammi tu un cuore grande",
+      "normalized": "o maestro dammi tu un cuore grande",
+      "page": 49,
+      "region": "BL",
+      "confidence": "medium",
+      "status": "likely_new",
+      "titleSim": 0.38888888888888884
+    },
+    {
+      "pdfTitle": "O Vergine di luce",
+      "normalized": "o vergine di luce",
+      "page": 41,
+      "region": "BL",
+      "confidence": "medium",
+      "status": "likely_new",
+      "titleSim": 0.5294117647058824
+    },
+    {
+      "pdfTitle": "Oe Os",
+      "normalized": "oe os",
+      "page": 43,
+      "region": "BR",
+      "confidence": "medium",
+      "status": "likely_new",
+      "titleSim": 0.33333333333333337
+    },
+    {
+      "pdfTitle": "Ogni beatitudine",
+      "normalized": "ogni beatitudine",
+      "page": 30,
+      "region": "BR",
+      "confidence": "medium",
+      "status": "likely_new",
+      "titleSim": 0.4375
+    },
+    {
+      "pdfTitle": "Ogni giorno penso alla vita che farò",
+      "normalized": "ogni giorno penso alla vita che faro",
+      "page": 6,
+      "region": "BR",
+      "confidence": "medium",
+      "status": "likely_new",
+      "titleSim": 0.36111111111111116
+    },
+    {
+      "pdfTitle": "Ogni mia parola",
+      "normalized": "ogni mia parola",
+      "page": 42,
+      "region": "TL",
+      "confidence": "medium",
+      "status": "exact",
+      "catalogId": "longarone-ogni-mia-parola",
+      "catalogTitle": "OGNI MIA PAROLA",
+      "titleSim": 1
+    },
+    {
+      "pdfTitle": "Oltre le memorie",
+      "normalized": "oltre le memorie",
+      "page": 56,
+      "region": "TL",
+      "confidence": "medium",
+      "status": "fuzzy",
+      "catalogId": "loreto-oltre-la-memoria-symbolum-80",
+      "catalogTitle": "OLTRE LA MEMORIA",
+      "titleSim": 0.875,
+      "note": "match fuzzy — verificare titolo OCR"
+    },
+    {
+      "pdfTitle": "Ora il cuore tuo è in festa",
+      "normalized": "ora il cuore tuo e in festa",
+      "page": 52,
+      "region": "BL",
+      "confidence": "medium",
+      "status": "likely_new",
+      "titleSim": 0.4444444444444444
+    },
+    {
+      "pdfTitle": "Pace a te",
+      "normalized": "pace a te",
+      "page": 43,
+      "region": "TR",
+      "confidence": "medium",
+      "status": "likely_new",
+      "titleSim": 0.4545454545454546
+    },
+    {
+      "pdfTitle": "Padre mio, mi abbandono a Te,",
+      "normalized": "padre mio mi abbandono a te",
+      "page": 43,
+      "region": "BL",
+      "confidence": "medium",
+      "status": "likely_new",
+      "titleSim": 0.4444444444444444
+    },
+    {
+      "pdfTitle": "Padre Nostro",
+      "normalized": "padre nostro",
+      "page": 43,
+      "region": "TL",
+      "confidence": "medium",
+      "status": "exact",
+      "catalogId": "longarone-padre-nostro-di-s-andrea",
+      "catalogTitle": "PADRE NOSTRO",
+      "titleSim": 1
+    },
+    {
+      "pdfTitle": "Padre nostro ascoltaci",
+      "normalized": "padre nostro ascoltaci",
+      "page": 45,
+      "region": "BL",
+      "confidence": "medium",
+      "status": "likely_new",
+      "titleSim": 0.6363636363636364,
+      "note": "miglior candidato catalogo debole: PADRE NOSTRO"
+    },
+    {
+      "pdfTitle": "Padre nostro, santo sia il",
+      "normalized": "padre nostro santo sia il",
+      "page": 44,
+      "region": "BL",
+      "confidence": "medium",
+      "status": "liturgical_family",
+      "catalogTitle": "SANTO | SANTO | SANTO",
+      "titleSim": 0.64,
+      "note": "19 versioni in catalogo (titolo generico)"
+    },
+    {
+      "pdfTitle": "Pane del cielo",
+      "normalized": "pane del cielo",
+      "page": 45,
+      "region": "TR",
+      "confidence": "medium",
+      "status": "exact",
+      "catalogId": "longarone-pane-del-cielo",
+      "catalogTitle": "PANE DEL CIELO",
+      "titleSim": 1
+    },
+    {
+      "pdfTitle": "Per la morte che è di tutti,",
+      "normalized": "per la morte che e di tutti",
+      "page": 24,
+      "region": "BR",
+      "confidence": "medium",
+      "status": "likely_new",
+      "titleSim": 0.3666666666666667
+    },
+    {
+      "pdfTitle": "Perché ai Suoi angeli ha dato un comando",
+      "normalized": "perche ai suoi angeli ha dato un comando",
+      "page": 57,
+      "region": "BL",
+      "confidence": "medium",
+      "status": "likely_new",
+      "titleSim": 0.4
+    },
+    {
+      "pdfTitle": "Perfetta Letizia",
+      "normalized": "perfetta letizia",
+      "page": 44,
+      "region": "TL",
+      "confidence": "medium",
+      "status": "likely_new",
+      "titleSim": 0.375
+    },
+    {
+      "pdfTitle": "Petr rn co",
+      "normalized": "petr rn co",
+      "page": 13,
+      "region": "BL",
+      "confidence": "medium",
+      "status": "likely_new",
+      "titleSim": 0.3846153846153846
+    },
+    {
+      "pdfTitle": "Preghiera semplice",
+      "normalized": "preghiera semplice",
+      "page": 45,
+      "region": "TL",
+      "confidence": "medium",
+      "status": "exact",
+      "catalogId": "wish-preghiera-semplice",
+      "catalogTitle": "Preghiera semplice",
+      "titleSim": 1
+    },
+    {
+      "pdfTitle": "Quale gioia",
+      "normalized": "quale gioia",
+      "page": 46,
+      "region": "BR",
+      "confidence": "medium",
+      "status": "exact",
+      "catalogId": "longarone-quale-gioia",
+      "catalogTitle": "QUALE GIOIA",
+      "titleSim": 1
+    },
+    {
+      "pdfTitle": "Quando busserò",
+      "normalized": "quando bussero",
+      "page": 46,
+      "region": "TR",
+      "confidence": "medium",
+      "status": "exact",
+      "catalogId": "longarone-quando-bussero",
+      "catalogTitle": "QUANDO BUSSERÒ",
+      "titleSim": 1
+    },
+    {
+      "pdfTitle": "Quando I'amor _ volle in terra regnar",
+      "normalized": "quando i'amor _ volle in terra regnar",
+      "page": 38,
+      "region": "TL",
+      "confidence": "medium",
+      "status": "likely_new",
+      "titleSim": 0.3783783783783784
+    },
+    {
+      "pdfTitle": "Quando le parole",
+      "normalized": "quando le parole",
+      "page": 56,
+      "region": "BL",
+      "confidence": "medium",
+      "status": "likely_new",
+      "titleSim": 0.5625
+    },
+    {
+      "pdfTitle": "Quando lo spirito",
+      "normalized": "quando lo spirito",
+      "page": 46,
+      "region": "TL",
+      "confidence": "medium",
+      "status": "likely_new",
+      "titleSim": 0.5882352941176471
+    },
+    {
+      "pdfTitle": "Quell’amore che unisce te al Padre",
+      "normalized": "quell amore che unisce te al padre",
+      "page": 58,
+      "region": "BR",
+      "confidence": "medium",
+      "status": "likely_new",
+      "titleSim": 0.3529411764705882
+    },
+    {
+      "pdfTitle": "Questi occhi, con i tuoi",
+      "normalized": "questi occhi con i tuoi",
+      "page": 35,
+      "region": "TR",
+      "confidence": "medium",
+      "status": "likely_new",
+      "titleSim": 0.5217391304347826
+    },
+    {
+      "pdfTitle": "Questo mondo in subbuglio",
+      "normalized": "questo mondo in subbuglio",
+      "page": 37,
+      "region": "BL",
+      "confidence": "medium",
+      "status": "likely_new",
+      "titleSim": 0.36
+    },
+    {
+      "pdfTitle": "REA RE",
+      "normalized": "rea re",
+      "page": 42,
+      "region": "BR",
+      "confidence": "medium",
+      "status": "likely_new",
+      "titleSim": 0.36363636363636365
+    },
+    {
+      "pdfTitle": "RELA è generare ogni momento il Paradiso",
+      "normalized": "rela e generare ogni momento il paradiso",
+      "page": 62,
+      "region": "BR",
+      "confidence": "medium",
+      "status": "likely_new",
+      "titleSim": 0.375
+    },
+    {
+      "pdfTitle": "RESTA CON NOI, SIGNOR",
+      "normalized": "resta con noi signor",
+      "page": 49,
+      "region": "TL",
+      "confidence": "medium",
+      "status": "likely_new",
+      "titleSim": 0.5555555555555556
+    },
+    {
+      "pdfTitle": "Resta qui con noi",
+      "normalized": "resta qui con noi",
+      "page": 48,
+      "region": "TL",
+      "confidence": "medium",
+      "status": "exact",
+      "catalogId": "longarone-resta-qui-con-noi",
+      "catalogTitle": "RESTA QUI CON NOI",
+      "titleSim": 1
+    },
+    {
+      "pdfTitle": "Rit. Ti ringrazio mio Signore non ho",
+      "normalized": "rit ti ringrazio mio signore non ho",
+      "page": 59,
+      "region": "BR",
+      "confidence": "medium",
+      "status": "likely_new",
+      "titleSim": 0.4285714285714286
+    },
+    {
+      "pdfTitle": "Sai, non ho una barca pronta dentro il mar",
+      "normalized": "sai non ho una barca pronta dentro il mar",
+      "page": 6,
+      "region": "BL",
+      "confidence": "medium",
+      "status": "likely_new",
+      "titleSim": 0.36585365853658536
+    },
+    {
+      "pdfTitle": "SALVE REGINA",
+      "normalized": "salve regina",
+      "page": 49,
+      "region": "TR",
+      "confidence": "high",
+      "status": "exact",
+      "catalogId": "longarone-salve-regina",
+      "catalogTitle": "SALVE REGINA",
+      "titleSim": 1
+    },
+    {
+      "pdfTitle": "Salve Reginal Salvel",
+      "normalized": "salve reginal salvel",
+      "page": 49,
+      "region": "BR",
+      "confidence": "medium",
+      "status": "likely_new",
+      "titleSim": 0.6,
+      "note": "miglior candidato catalogo debole: SALVE REGINA"
+    },
+    {
+      "pdfTitle": "Santo oh santo",
+      "normalized": "santo oh santo",
+      "page": 50,
+      "region": "BR",
+      "confidence": "medium",
+      "status": "liturgical_family",
+      "catalogTitle": "SANTO | SANTO | SANTO",
+      "titleSim": 0.5,
+      "note": "19 versioni in catalogo (titolo generico)"
+    },
+    {
+      "pdfTitle": "Santo sia il tuo nome",
+      "normalized": "santo sia il tuo nome",
+      "page": 44,
+      "region": "BR",
+      "confidence": "medium",
+      "status": "liturgical_family",
+      "catalogTitle": "SANTO | SANTO | SANTO",
+      "titleSim": 0.47619047619047616,
+      "note": "19 versioni in catalogo (titolo generico)"
+    },
+    {
+      "pdfTitle": "Se il chicco di frumento,",
+      "normalized": "se il chicco di frumento",
+      "page": 52,
+      "region": "TR",
+      "confidence": "medium",
+      "status": "likely_new",
+      "titleSim": 0.3870967741935484
+    },
+    {
+      "pdfTitle": "Se il donarsi come Te richiede fede",
+      "normalized": "se il donarsi come te richiede fede",
+      "page": 28,
+      "region": "BL",
+      "confidence": "medium",
+      "status": "likely_new",
+      "titleSim": 0.34285714285714286
+    },
+    {
+      "pdfTitle": "Se non ritornerete",
+      "normalized": "se non ritornerete",
+      "page": 51,
+      "region": "TL",
+      "confidence": "medium",
+      "status": "likely_new",
+      "titleSim": 0.4444444444444444
+    },
+    {
+      "pdfTitle": "Se non ritornerete come bambini,",
+      "normalized": "se non ritornerete come bambini",
+      "page": 11,
+      "region": "BR",
+      "confidence": "medium",
+      "status": "likely_new",
+      "titleSim": 0.3870967741935484
+    },
+    {
+      "pdfTitle": "Se tu hai qualcosa nel cuore",
+      "normalized": "se tu hai qualcosa nel cuore",
+      "page": 32,
+      "region": "BR",
+      "confidence": "medium",
+      "status": "likely_new",
+      "titleSim": 0.3928571428571429
+    },
+    {
+      "pdfTitle": "Se tu vedrai",
+      "normalized": "se tu vedrai",
+      "page": 53,
+      "region": "BL",
+      "confidence": "medium",
+      "status": "likely_new",
+      "titleSim": 0.47058823529411764
+    },
+    {
+      "pdfTitle": "Segni nuovi nascono già",
+      "normalized": "segni nuovi nascono gia",
+      "page": 53,
+      "region": "TL",
+      "confidence": "medium",
+      "status": "likely_new",
+      "titleSim": 0.4782608695652174
+    },
+    {
+      "pdfTitle": "Sei Tu",
+      "normalized": "sei tu",
+      "page": 38,
+      "region": "BL",
+      "confidence": "medium",
+      "status": "likely_new",
+      "titleSim": 0.5454545454545454
+    },
+    {
+      "pdfTitle": "Servo per amore",
+      "normalized": "servo per amore",
+      "page": 52,
+      "region": "TL",
+      "confidence": "medium",
+      "status": "exact",
+      "catalogId": "longarone-servo-per-amore",
+      "catalogTitle": "SERVO PER AMORE",
+      "titleSim": 1
+    },
+    {
+      "pdfTitle": "Siamo carovana di Dio,",
+      "normalized": "siamo carovana di dio",
+      "page": 12,
+      "region": "TR",
+      "confidence": "medium",
+      "status": "likely_new",
+      "titleSim": 0.48
+    },
+    {
+      "pdfTitle": "Signore cosa ti dà?",
+      "normalized": "signore cosa ti da",
+      "page": 19,
+      "region": "TR",
+      "confidence": "medium",
+      "status": "likely_new",
+      "titleSim": 0.5555555555555556
+    },
+    {
+      "pdfTitle": "Signore delle cime",
+      "normalized": "signore delle cime",
+      "page": 53,
+      "region": "BR",
+      "confidence": "medium",
+      "status": "likely_new",
+      "titleSim": 0.5
+    },
+    {
+      "pdfTitle": "Signore è sera ormai",
+      "normalized": "signore e sera ormai",
+      "page": 48,
+      "region": "BL",
+      "confidence": "medium",
+      "status": "likely_new",
+      "titleSim": 0.5555555555555556
+    },
+    {
+      "pdfTitle": "Sono solo un uomo",
+      "normalized": "sono solo un uomo",
+      "page": 54,
+      "region": "TR",
+      "confidence": "medium",
+      "status": "fuzzy",
+      "catalogId": "seminario-io-lo-so-signore",
+      "catalogTitle": "E SONO SOLO UN UOMO",
+      "titleSim": 0.8947368421052632,
+      "note": "match fuzzy — verificare titolo OCR"
+    },
+    {
+      "pdfTitle": "Stasera sono a mani vuote 0 Dio",
+      "normalized": "stasera sono a mani vuote 0 dio",
+      "page": 32,
+      "region": "TR",
+      "confidence": "medium",
+      "status": "likely_new",
+      "titleSim": 0.5277777777777778
+    },
+    {
+      "pdfTitle": "Stelutis Alpinis",
+      "normalized": "stelutis alpinis",
+      "page": 55,
+      "region": "TL",
+      "confidence": "medium",
+      "status": "likely_new",
+      "titleSim": 0.375
+    },
+    {
+      "pdfTitle": "Su ali d’aquila",
+      "normalized": "su ali d aquila",
+      "page": 57,
+      "region": "TL",
+      "confidence": "medium",
+      "status": "exact",
+      "catalogId": "longarone-su-ali-d-aquila",
+      "catalogTitle": "SU ALI D’AQUILA",
+      "titleSim": 1
+    },
+    {
+      "pdfTitle": "Su questo altare",
+      "normalized": "su questo altare",
+      "page": 57,
+      "region": "TR",
+      "confidence": "medium",
+      "status": "exact",
+      "catalogId": "wish-su-questo-altare",
+      "catalogTitle": "Su questo altare",
+      "titleSim": 1
+    },
+    {
+      "pdfTitle": "Suona un canto d'amor",
+      "normalized": "suona un canto d'amor",
+      "page": 63,
+      "region": "BR",
+      "confidence": "medium",
+      "status": "likely_new",
+      "titleSim": 0.4444444444444444
+    },
+    {
+      "pdfTitle": "T: Gloria a te, Cristo Gesù,",
+      "normalized": "t gloria a te cristo gesu",
+      "page": 28,
+      "region": "TR",
+      "confidence": "medium",
+      "status": "liturgical_family",
+      "catalogTitle": "GLORIA | GLORIA | GLORIA",
+      "titleSim": 0.4516129032258065,
+      "note": "5 versioni in catalogo (titolo generico)"
+    },
+    {
+      "pdfTitle": "Ti offriamo",
+      "normalized": "ti offriamo",
+      "page": 57,
+      "region": "BR",
+      "confidence": "medium",
+      "status": "likely_new",
+      "titleSim": 0.5789473684210527
+    },
+    {
+      "pdfTitle": "Ti ringrazio",
+      "normalized": "ti ringrazio",
+      "page": 58,
+      "region": "TR",
+      "confidence": "medium",
+      "status": "exact",
+      "catalogId": "loreto-ti-ringrazio-amatevi-l-un-l-altro",
+      "catalogTitle": "TI RINGRAZIO",
+      "titleSim": 1
+    },
+    {
+      "pdfTitle": "Ti voglio offrire",
+      "normalized": "ti voglio offrire",
+      "page": 59,
+      "region": "BL",
+      "confidence": "medium",
+      "status": "likely_new",
+      "titleSim": 0.5
+    },
+    {
+      "pdfTitle": "Tra la scogliera e il mondo",
+      "normalized": "tra la scogliera e il mondo",
+      "page": 31,
+      "region": "TR",
+      "confidence": "medium",
+      "status": "likely_new",
+      "titleSim": 0.4444444444444444
+    },
+    {
+      "pdfTitle": "TU CON NOI",
+      "normalized": "tu con noi",
+      "page": 58,
+      "region": "TL",
+      "confidence": "high",
+      "status": "likely_new",
+      "titleSim": 0.5882352941176471
+    },
+    {
+      "pdfTitle": "Tu lo spazio che desidero da sempre,",
+      "normalized": "tu lo spazio che desidero da sempre",
+      "page": 37,
+      "region": "BR",
+      "confidence": "medium",
+      "status": "likely_new",
+      "titleSim": 0.37142857142857144
+    },
+    {
+      "pdfTitle": "Tu radice di Jesse",
+      "normalized": "tu radice di jesse",
+      "page": 31,
+      "region": "BL",
+      "confidence": "medium",
+      "status": "likely_new",
+      "titleSim": 0.5
+    },
+    {
+      "pdfTitle": "Tu scendi dalle stelle",
+      "normalized": "tu scendi dalle stelle",
+      "page": 59,
+      "region": "TR",
+      "confidence": "medium",
+      "status": "likely_new",
+      "titleSim": 0.40909090909090906
+    },
+    {
+      "pdfTitle": "Tu sei",
+      "normalized": "tu sei",
+      "page": 59,
+      "region": "TL",
+      "confidence": "medium",
+      "status": "exact",
+      "catalogId": "longarone-tu-sei",
+      "catalogTitle": "TU SEI",
+      "titleSim": 1
+    },
+    {
+      "pdfTitle": "Tu sei la mia vita,",
+      "normalized": "tu sei la mia vita",
+      "page": 55,
+      "region": "TR",
+      "confidence": "medium",
+      "status": "exact",
+      "catalogId": "longarone-symbolum-77",
+      "catalogTitle": "TU SEI LA MIA VITA",
+      "titleSim": 1
+    },
+    {
+      "pdfTitle": "Tu sel la mia forza",
+      "normalized": "tu sel la mia forza",
+      "page": 55,
+      "region": "BR",
+      "confidence": "medium",
+      "status": "uncertain",
+      "catalogTitle": "TU SEI LA MIA VITA",
+      "titleSim": 0.736842105263158,
+      "note": "possibile parentela (74%)"
+    },
+    {
+      "pdfTitle": "Tui era persino In mezzo ana luna.",
+      "normalized": "tui era persino in mezzo ana luna",
+      "page": 24,
+      "region": "BL",
+      "confidence": "medium",
+      "status": "likely_new",
+      "titleSim": 0.36363636363636365
+    },
+    {
+      "pdfTitle": "U re sor Re",
+      "normalized": "u re sor re",
+      "page": 46,
+      "region": "BL",
+      "confidence": "medium",
+      "status": "likely_new",
+      "titleSim": 0.4444444444444444
+    },
+    {
+      "pdfTitle": "U ru Dos s",
+      "normalized": "u ru dos s",
+      "page": 50,
+      "region": "TL",
+      "confidence": "medium",
+      "status": "likely_new",
+      "titleSim": 0.3529411764705882
+    },
+    {
+      "pdfTitle": "U UT RE",
+      "normalized": "u ut re",
+      "page": 17,
+      "region": "TR",
+      "confidence": "high",
+      "status": "likely_new",
+      "titleSim": 0.4375
+    },
+    {
+      "pdfTitle": "UM FA DO DOTE",
+      "normalized": "um fa do dote",
+      "page": 2,
+      "region": "BR",
+      "confidence": "high",
+      "status": "likely_new",
+      "titleSim": 0.42105263157894735
+    },
+    {
+      "pdfTitle": "Un cantico nuovo",
+      "normalized": "un cantico nuovo",
+      "page": 60,
+      "region": "TR",
+      "confidence": "medium",
+      "status": "exact",
+      "catalogId": "longarone-un-cantico-nuovo",
+      "catalogTitle": "UN CANTICO NUOVO",
+      "titleSim": 1
+    },
+    {
+      "pdfTitle": "Un chicco",
+      "normalized": "un chicco",
+      "page": 60,
+      "region": "BL",
+      "confidence": "medium",
+      "status": "likely_new",
+      "titleSim": 0.4375
+    },
+    {
+      "pdfTitle": "Un Mi u",
+      "normalized": "un mi u",
+      "page": 17,
+      "region": "BR",
+      "confidence": "medium",
+      "status": "likely_new",
+      "titleSim": 0.375
+    },
+    {
+      "pdfTitle": "Una foglia",
+      "normalized": "una foglia",
+      "page": 60,
+      "region": "TL",
+      "confidence": "medium",
+      "status": "likely_new",
+      "titleSim": 0.5384615384615384
+    },
+    {
+      "pdfTitle": "VENITE FEDELI",
+      "normalized": "venite fedeli",
+      "page": 61,
+      "region": "TL",
+      "confidence": "high",
+      "status": "likely_new",
+      "titleSim": 0.5333333333333333
+    },
+    {
+      "pdfTitle": "VIENI DAL LIBANO",
+      "normalized": "vieni dal libano",
+      "page": 61,
+      "region": "TR",
+      "confidence": "high",
+      "status": "likely_new",
+      "titleSim": 0.5555555555555556
+    },
+    {
+      "pdfTitle": "VII ne",
+      "normalized": "vii ne",
+      "page": 18,
+      "region": "BR",
+      "confidence": "medium",
+      "status": "likely_new",
+      "titleSim": 0.4444444444444444
+    },
+    {
+      "pdfTitle": "Vivere la vita",
+      "normalized": "vivere la vita",
+      "page": 62,
+      "region": "TR",
+      "confidence": "medium",
+      "status": "exact",
+      "catalogId": "longarone-vivere-la-vita",
+      "catalogTitle": "VIVERE LA VITA",
+      "titleSim": 1
+    },
+    {
+      "pdfTitle": "Vl heed sau",
+      "normalized": "vl heed sau",
+      "page": 63,
+      "region": "BL",
+      "confidence": "medium",
+      "status": "likely_new",
+      "titleSim": 0.375
+    },
+    {
+      "pdfTitle": "Voi gridate a tutti che",
+      "normalized": "voi gridate a tutti che",
+      "page": 48,
+      "region": "BR",
+      "confidence": "medium",
+      "status": "likely_new",
+      "titleSim": 0.4347826086956522
+    },
+    {
+      "pdfTitle": "Volare volare",
+      "normalized": "volare volare",
+      "page": 63,
+      "region": "TL",
+      "confidence": "medium",
+      "status": "likely_new",
+      "titleSim": 0.38888888888888884
+    },
+    {
+      "pdfTitle": "VOME è DENO, COME Ca gioia",
+      "normalized": "vome e deno come ca gioia",
+      "page": 12,
+      "region": "BR",
+      "confidence": "medium",
+      "status": "likely_new",
+      "titleSim": 0.52
+    }
+  ]
+}

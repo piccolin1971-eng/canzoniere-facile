@@ -1,0 +1,783 @@
+{
+  "sources": {
+    "longarone": {
+      "parsed": 49,
+      "added": 47,
+      "skippedDuplicate": 2,
+      "skippedQuality": 0
+    },
+    "seminario": {
+      "parsed": 62,
+      "added": 43,
+      "skippedDuplicate": 18,
+      "skippedQuality": 1
+    },
+    "atteso": {
+      "parsed": 1,
+      "added": 1,
+      "skippedDuplicate": 0,
+      "skippedQuality": 0
+    }
+  },
+  "added": [
+    {
+      "id": "longarone-io-ti-prendo-come-mia-sposa",
+      "code": "LG001",
+      "title": "IO TI PRENDO COME MIA SPOSA",
+      "source": "longarone",
+      "sectionId": "C"
+    },
+    {
+      "id": "longarone-note-di-luce",
+      "code": "LG002",
+      "title": "NOTE DI LUCE",
+      "source": "longarone",
+      "sectionId": "C"
+    },
+    {
+      "id": "longarone-oggi-prendo-te",
+      "code": "LG003",
+      "title": "OGGI PRENDO TE",
+      "source": "longarone",
+      "sectionId": "C"
+    },
+    {
+      "id": "longarone-ogni-mia-parola",
+      "code": "LG004",
+      "title": "OGNI MIA PAROLA",
+      "source": "longarone",
+      "sectionId": "C"
+    },
+    {
+      "id": "longarone-ora-e-tempo-di-gioia",
+      "code": "LG005",
+      "title": "ORA È TEMPO DI GIOIA",
+      "source": "longarone",
+      "sectionId": "C"
+    },
+    {
+      "id": "longarone-ora-so",
+      "code": "LG006",
+      "title": "ORA SO",
+      "source": "longarone",
+      "sectionId": "C"
+    },
+    {
+      "id": "longarone-padre-mio",
+      "code": "LG007",
+      "title": "PADRE MIO",
+      "source": "longarone",
+      "sectionId": "C"
+    },
+    {
+      "id": "longarone-padre-nostro-di-s-andrea",
+      "code": "LG008",
+      "title": "PADRE NOSTRO DI S. ANDREA",
+      "source": "longarone",
+      "sectionId": "C"
+    },
+    {
+      "id": "longarone-pane-del-cielo",
+      "code": "LG009",
+      "title": "PANE DEL CIELO",
+      "source": "longarone",
+      "sectionId": "E"
+    },
+    {
+      "id": "longarone-quale-gioia",
+      "code": "LG010",
+      "title": "QUALE GIOIA",
+      "source": "longarone",
+      "sectionId": "C"
+    },
+    {
+      "id": "longarone-quando-bussero",
+      "code": "LG011",
+      "title": "QUANDO BUSSERÒ",
+      "source": "longarone",
+      "sectionId": "C"
+    },
+    {
+      "id": "longarone-resta-qui-con-noi",
+      "code": "LG012",
+      "title": "RESTA QUI CON NOI",
+      "source": "longarone",
+      "sectionId": "C"
+    },
+    {
+      "id": "longarone-risuscito-alleluia",
+      "code": "LG013",
+      "title": "RISUSCITÒ ALLELUIA",
+      "source": "longarone",
+      "sectionId": "D"
+    },
+    {
+      "id": "longarone-san-francesco",
+      "code": "LG014",
+      "title": "SAN FRANCESCO",
+      "source": "longarone",
+      "sectionId": "C"
+    },
+    {
+      "id": "longarone-santo",
+      "code": "LG015",
+      "title": "SANTO",
+      "source": "longarone",
+      "sectionId": "G"
+    },
+    {
+      "id": "longarone-samuel",
+      "code": "LG016",
+      "title": "SAMUEL",
+      "source": "longarone",
+      "sectionId": "C"
+    },
+    {
+      "id": "longarone-se-mi-accogli",
+      "code": "LG017",
+      "title": "SE MI ACCOGLI",
+      "source": "longarone",
+      "sectionId": "C"
+    },
+    {
+      "id": "longarone-segni-nuovi",
+      "code": "LG018",
+      "title": "SEGNI NUOVI",
+      "source": "longarone",
+      "sectionId": "C"
+    },
+    {
+      "id": "longarone-sei-solo-tu",
+      "code": "LG019",
+      "title": "SEI SOLO TU",
+      "source": "longarone",
+      "sectionId": "C"
+    },
+    {
+      "id": "longarone-senza-frontiere",
+      "code": "LG020",
+      "title": "SENZA FRONTIERE",
+      "source": "longarone",
+      "sectionId": "C"
+    },
+    {
+      "id": "longarone-servo-per-amore",
+      "code": "LG021",
+      "title": "SERVO PER AMORE",
+      "source": "longarone",
+      "sectionId": "C"
+    },
+    {
+      "id": "longarone-sono-grazie",
+      "code": "LG022",
+      "title": "SONO GRAZIE",
+      "source": "longarone",
+      "sectionId": "C"
+    },
+    {
+      "id": "longarone-su-ali-d-aquila",
+      "code": "LG023",
+      "title": "SU ALI D'AQUILA",
+      "source": "longarone",
+      "sectionId": "C"
+    },
+    {
+      "id": "longarone-symbolum-77",
+      "code": "LG024",
+      "title": "SYMBOLUM '77",
+      "source": "longarone",
+      "sectionId": "C"
+    },
+    {
+      "id": "longarone-symbolum-80",
+      "code": "LG025",
+      "title": "SYMBOLUM '80",
+      "source": "longarone",
+      "sectionId": "C"
+    },
+    {
+      "id": "longarone-te-al-centro-del-mio-cuore",
+      "code": "LG026",
+      "title": "TE AL CENTRO DEL MIO CUORE",
+      "source": "longarone",
+      "sectionId": "C"
+    },
+    {
+      "id": "longarone-tu-sei",
+      "code": "LG027",
+      "title": "TU SEI",
+      "source": "longarone",
+      "sectionId": "C"
+    },
+    {
+      "id": "longarone-tu-il-mio-rifugio-dio",
+      "code": "LG028",
+      "title": "TU IL MIO RIFUGIO DIO",
+      "source": "longarone",
+      "sectionId": "C"
+    },
+    {
+      "id": "longarone-un-cantico-nuovo",
+      "code": "LG029",
+      "title": "UN CANTICO NUOVO",
+      "source": "longarone",
+      "sectionId": "C"
+    },
+    {
+      "id": "longarone-venite-alla-festa",
+      "code": "LG030",
+      "title": "VENITE ALLA FESTA",
+      "source": "longarone",
+      "sectionId": "C"
+    },
+    {
+      "id": "longarone-vieni-e-seguimi",
+      "code": "LG031",
+      "title": "VIENI E SEGUIMI",
+      "source": "longarone",
+      "sectionId": "C"
+    },
+    {
+      "id": "longarone-vieni-insieme-a-me",
+      "code": "LG032",
+      "title": "VIENI INSIEME A ME",
+      "source": "longarone",
+      "sectionId": "C"
+    },
+    {
+      "id": "longarone-insieme",
+      "code": "LG033",
+      "title": "INSIEME :",
+      "source": "longarone",
+      "sectionId": "C"
+    },
+    {
+      "id": "longarone-vivere-la-vita",
+      "code": "LG034",
+      "title": "VIVERE LA VITA",
+      "source": "longarone",
+      "sectionId": "C"
+    },
+    {
+      "id": "longarone-vocazione",
+      "code": "LG035",
+      "title": "VOCAZIONE",
+      "source": "longarone",
+      "sectionId": "C"
+    },
+    {
+      "id": "longarone-signore-pieta",
+      "code": "LG036",
+      "title": "SIGNORE PIETÀ",
+      "source": "longarone",
+      "sectionId": "A"
+    },
+    {
+      "id": "longarone-amen-u-s-a",
+      "code": "LG037",
+      "title": "AMEN",
+      "subtitle": "U.S.A.",
+      "source": "longarone",
+      "sectionId": "F"
+    },
+    {
+      "id": "longarone-santo-s-gregorio",
+      "code": "LG038",
+      "title": "SANTO",
+      "subtitle": "S. GREGORIO",
+      "source": "longarone",
+      "sectionId": "G"
+    },
+    {
+      "id": "longarone-ave-maria",
+      "code": "LG039",
+      "title": "AVE MARIA",
+      "source": "longarone",
+      "sectionId": "M"
+    },
+    {
+      "id": "longarone-non-fermarti-ora",
+      "code": "LG040",
+      "title": "NON FERMARTI ORA",
+      "source": "longarone",
+      "sectionId": "C"
+    },
+    {
+      "id": "longarone-tu-sia-benedetta",
+      "code": "LG041",
+      "title": "TU SIA BENEDETTA",
+      "source": "longarone",
+      "sectionId": "C"
+    },
+    {
+      "id": "longarone-salve-regina",
+      "code": "LG042",
+      "title": "SALVE REGINA",
+      "source": "longarone",
+      "sectionId": "C"
+    },
+    {
+      "id": "longarone-benedici",
+      "code": "LG043",
+      "title": "BENEDICI",
+      "source": "longarone",
+      "sectionId": "C"
+    },
+    {
+      "id": "longarone-mia-forza-e-mio-canto",
+      "code": "LG044",
+      "title": "MIA FORZA E MIO CANTO",
+      "source": "longarone",
+      "sectionId": "C"
+    },
+    {
+      "id": "longarone-astro-del-ciel",
+      "code": "LG045",
+      "title": "ASTRO DEL CIEL",
+      "source": "longarone",
+      "sectionId": "C"
+    },
+    {
+      "id": "longarone-tutto-il-mio-amore",
+      "code": "LG046",
+      "title": "TUTTO IL MIO AMORE",
+      "source": "longarone",
+      "sectionId": "C"
+    },
+    {
+      "id": "longarone-credo-in-te",
+      "code": "LG047",
+      "title": "CREDO IN TE",
+      "source": "longarone",
+      "sectionId": "C"
+    },
+    {
+      "id": "seminario-santo-gen-rosso",
+      "code": "SM001",
+      "title": "SANTO",
+      "subtitle": "Gen Rosso",
+      "source": "seminario",
+      "sectionId": "G"
+    },
+    {
+      "id": "seminario-santo-gen-verde",
+      "code": "SM002",
+      "title": "SANTO",
+      "subtitle": "Gen Verde",
+      "source": "seminario",
+      "sectionId": "G"
+    },
+    {
+      "id": "seminario-santo-bonfitto",
+      "code": "SM003",
+      "title": "SANTO",
+      "subtitle": "Bonfitto",
+      "source": "seminario",
+      "sectionId": "G"
+    },
+    {
+      "id": "seminario-santo-rock",
+      "code": "SM004",
+      "title": "SANTO",
+      "subtitle": "Rock",
+      "source": "seminario",
+      "sectionId": "G"
+    },
+    {
+      "id": "seminario-santo-macchetta",
+      "code": "SM005",
+      "title": "SANTO",
+      "subtitle": "Macchetta",
+      "source": "seminario",
+      "sectionId": "G"
+    },
+    {
+      "id": "seminario-alleluia-mirco-caldart",
+      "code": "SM006",
+      "title": "ALLELUIA",
+      "subtitle": "Mirco Caldart",
+      "source": "seminario",
+      "sectionId": "D"
+    },
+    {
+      "id": "seminario-alleluia-varnava-costa",
+      "code": "SM007",
+      "title": "ALLELUIA",
+      "subtitle": "Varnavà-Costa",
+      "source": "seminario",
+      "sectionId": "D"
+    },
+    {
+      "id": "seminario-alleluia-e-risorto",
+      "code": "SM008",
+      "title": "ALLELUIA",
+      "subtitle": "è risorto",
+      "source": "seminario",
+      "sectionId": "P"
+    },
+    {
+      "id": "seminario-alleluia-gesu-e-il-re",
+      "code": "SM009",
+      "title": "ALLELUIA",
+      "subtitle": "Gesù è il re",
+      "source": "seminario",
+      "sectionId": "D"
+    },
+    {
+      "id": "seminario-alleluia-la-tua-parola-signor",
+      "code": "SM010",
+      "title": "ALLELUIA",
+      "subtitle": "La tua Parola Signor",
+      "source": "seminario",
+      "sectionId": "D"
+    },
+    {
+      "id": "seminario-alleluia-la-nostra-festa",
+      "code": "SM011",
+      "title": "ALLELUIA",
+      "subtitle": "La nostra festa",
+      "source": "seminario",
+      "sectionId": "D"
+    },
+    {
+      "id": "seminario-alleluia-ed-oggi-ancora",
+      "code": "SM012",
+      "title": "ALLELUIA",
+      "subtitle": "ed oggi ancora",
+      "source": "seminario",
+      "sectionId": "D"
+    },
+    {
+      "id": "seminario-alzati-e-risplendi",
+      "code": "SM013",
+      "title": "ALZATI E RISPLENDI",
+      "source": "seminario",
+      "sectionId": "C"
+    },
+    {
+      "id": "seminario-andate-per-le-strade",
+      "code": "SM014",
+      "title": "ANDATE PER LE STRADE",
+      "source": "seminario",
+      "sectionId": "C"
+    },
+    {
+      "id": "seminario-benedetto-sei-tu",
+      "code": "SM015",
+      "title": "BENEDETTO SEI TU",
+      "source": "seminario",
+      "sectionId": "C"
+    },
+    {
+      "id": "seminario-colori",
+      "code": "SM016",
+      "title": "COLORI",
+      "source": "seminario",
+      "sectionId": "C"
+    },
+    {
+      "id": "seminario-come-e-grande",
+      "code": "SM017",
+      "title": "COME È GRANDE",
+      "source": "seminario",
+      "sectionId": "C"
+    },
+    {
+      "id": "seminario-come-il-fiume",
+      "code": "SM018",
+      "title": "COME IL FIUME",
+      "source": "seminario",
+      "sectionId": "C"
+    },
+    {
+      "id": "seminario-come-maria",
+      "code": "SM019",
+      "title": "COME MARIA",
+      "source": "seminario",
+      "sectionId": "M"
+    },
+    {
+      "id": "seminario-dolce-sentire",
+      "code": "SM020",
+      "title": "DOLCE SENTIRE",
+      "source": "seminario",
+      "sectionId": "C"
+    },
+    {
+      "id": "seminario-e-bello-andar",
+      "code": "SM021",
+      "title": "È BELLO ANDAR",
+      "source": "seminario",
+      "sectionId": "C"
+    },
+    {
+      "id": "seminario-gesu-per-le-strade",
+      "code": "SM022",
+      "title": "GESÙ PER LE STRADE",
+      "source": "seminario",
+      "sectionId": "C"
+    },
+    {
+      "id": "seminario-giovane-donna",
+      "code": "SM023",
+      "title": "GIOVANE DONNA",
+      "source": "seminario",
+      "sectionId": "C"
+    },
+    {
+      "id": "seminario-gloria",
+      "code": "SM024",
+      "title": "GLORIA",
+      "source": "seminario",
+      "sectionId": "B"
+    },
+    {
+      "id": "seminario-grandi-cose",
+      "code": "SM025",
+      "title": "GRANDI COSE",
+      "source": "seminario",
+      "sectionId": "C"
+    },
+    {
+      "id": "seminario-ho-abbandonato",
+      "code": "SM026",
+      "title": "HO ABBANDONATO",
+      "source": "seminario",
+      "sectionId": "C"
+    },
+    {
+      "id": "seminario-io-lo-so-signore",
+      "code": "SM027",
+      "title": "IO LO SO SIGNORE",
+      "source": "seminario",
+      "sectionId": "C"
+    },
+    {
+      "id": "seminario-io-ti-offro",
+      "code": "SM028",
+      "title": "IO TI OFFRO",
+      "source": "seminario",
+      "sectionId": "C"
+    },
+    {
+      "id": "seminario-lascia-che",
+      "code": "SM029",
+      "title": "LASCIA CHE",
+      "source": "seminario",
+      "sectionId": "C"
+    },
+    {
+      "id": "seminario-laudato-si",
+      "code": "SM030",
+      "title": "LAUDATO SI'",
+      "source": "seminario",
+      "sectionId": "C"
+    },
+    {
+      "id": "seminario-laudato-sii",
+      "code": "SM031",
+      "title": "LAUDATO SII",
+      "source": "seminario",
+      "sectionId": "C"
+    },
+    {
+      "id": "seminario-ma-il-vostro-posto",
+      "code": "SM032",
+      "title": "MA IL VOSTRO POSTO",
+      "source": "seminario",
+      "sectionId": "C"
+    },
+    {
+      "id": "seminario-mio-signor-che-mattino",
+      "code": "SM033",
+      "title": "MIO SIGNOR CHE MATTINO",
+      "source": "seminario",
+      "sectionId": "C"
+    },
+    {
+      "id": "seminario-osanna-eh",
+      "code": "SM034",
+      "title": "OSANNA EH",
+      "source": "seminario",
+      "sectionId": "C"
+    },
+    {
+      "id": "seminario-padre-nostro",
+      "code": "SM035",
+      "title": "PADRE NOSTRO",
+      "source": "seminario",
+      "sectionId": "C"
+    },
+    {
+      "id": "seminario-risurrezione",
+      "code": "SM036",
+      "title": "RISURREZIONE",
+      "source": "seminario",
+      "sectionId": "C"
+    },
+    {
+      "id": "seminario-san-damiano",
+      "code": "SM037",
+      "title": "SAN DAMIANO",
+      "source": "seminario",
+      "sectionId": "C"
+    },
+    {
+      "id": "seminario-siamo-arrivati",
+      "code": "SM038",
+      "title": "SIAMO ARRIVATI",
+      "source": "seminario",
+      "sectionId": "C"
+    },
+    {
+      "id": "seminario-signore-da-chi-andremo",
+      "code": "SM039",
+      "title": "SIGNORE DA CHI ANDREMO",
+      "source": "seminario",
+      "sectionId": "C"
+    },
+    {
+      "id": "seminario-tutte-le-promesse",
+      "code": "SM040",
+      "title": "TUTTE LE PROMESSE",
+      "source": "seminario",
+      "sectionId": "C"
+    },
+    {
+      "id": "seminario-adesso-tu-sei-qui",
+      "code": "SM041",
+      "title": "ADESSO TU SEI QUI",
+      "source": "seminario",
+      "sectionId": "C"
+    },
+    {
+      "id": "seminario-va-per-le-vie-del-mondo",
+      "code": "SM042",
+      "title": "VA' PER LE VIE DEL MONDO",
+      "source": "seminario",
+      "sectionId": "C"
+    },
+    {
+      "id": "seminario-riuniti-dalla-tua-parola",
+      "code": "SM043",
+      "title": "RIUNITI DALLA TUA PAROLA",
+      "source": "seminario",
+      "sectionId": "C"
+    },
+    {
+      "id": "atteso-l-atteso",
+      "code": "AT001",
+      "title": "L'Atteso",
+      "source": "atteso",
+      "sectionId": "C"
+    }
+  ],
+  "skipped": [
+    {
+      "title": "SANTO",
+      "reason": "duplicate",
+      "source": "longarone"
+    },
+    {
+      "title": "SANTO",
+      "reason": "duplicate",
+      "source": "longarone"
+    },
+    {
+      "title": "SANTO",
+      "subtitle": "Gen Verde",
+      "reason": "duplicate",
+      "source": "seminario"
+    },
+    {
+      "title": "BENEDICI",
+      "reason": "duplicate",
+      "source": "seminario"
+    },
+    {
+      "title": "NOTE DI LUCE",
+      "reason": "duplicate",
+      "source": "seminario"
+    },
+    {
+      "title": "OGNI MIA PAROLA",
+      "reason": "duplicate",
+      "source": "seminario"
+    },
+    {
+      "title": "PADRE MIO",
+      "reason": "duplicate",
+      "source": "seminario"
+    },
+    {
+      "title": "PADRE NOSTRO DI S. ANDREA",
+      "reason": "missing chords",
+      "source": "seminario"
+    },
+    {
+      "title": "PANE DEL CIELO",
+      "reason": "duplicate",
+      "source": "seminario"
+    },
+    {
+      "title": "QUALE GIOIA",
+      "reason": "duplicate",
+      "source": "seminario"
+    },
+    {
+      "title": "RESTA QUI CON NOI",
+      "reason": "duplicate",
+      "source": "seminario"
+    },
+    {
+      "title": "SYMBOLUM '77",
+      "reason": "duplicate",
+      "source": "seminario"
+    },
+    {
+      "title": "SE MI ACCOGLI",
+      "reason": "duplicate",
+      "source": "seminario"
+    },
+    {
+      "title": "SEGNI NUOVI",
+      "reason": "duplicate",
+      "source": "seminario"
+    },
+    {
+      "title": "SEI SOLO TU",
+      "reason": "duplicate",
+      "source": "seminario"
+    },
+    {
+      "title": "SERVO PER AMORE",
+      "reason": "duplicate",
+      "source": "seminario"
+    },
+    {
+      "title": "SU ALI D'AQUILA",
+      "reason": "duplicate",
+      "source": "seminario"
+    },
+    {
+      "title": "SYMBOLUM '80",
+      "reason": "duplicate",
+      "source": "seminario"
+    },
+    {
+      "title": "VOCAZIONE",
+      "reason": "duplicate",
+      "source": "seminario"
+    },
+    {
+      "title": "SALVE REGINA",
+      "reason": "duplicate",
+      "source": "seminario"
+    },
+    {
+      "title": "TE AL CENTRO DEL MIO CUORE",
+      "reason": "duplicate",
+      "source": "seminario"
+    }
+  ]
+}

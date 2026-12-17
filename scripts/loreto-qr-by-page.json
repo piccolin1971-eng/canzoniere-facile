@@ -1,0 +1,666 @@
+{
+  "pdfPath": "c:/Users/picco/Desktop/Canzonieri/ParrocchiaDuomoLoreto_LibroCanti.pdf",
+  "dpi": 200,
+  "pageCount": 105,
+  "pagesWithQr": 80,
+  "totalQrHits": 94,
+  "uniqueUrlCount": 94,
+  "byPage": {
+    "1": [
+      {
+        "url": "http://www.madonnadelpozzotrani.it/sparti/spartito/accogliinostridonispartito.pdf",
+        "region": "full",
+        "kind": "score"
+      }
+    ],
+    "2": [
+      {
+        "url": "https://www.youtube.com/watch?v=JK2AEbfX6x0",
+        "region": "top",
+        "kind": "audio"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=6GlSrXdZx90",
+        "region": "bottom",
+        "kind": "audio"
+      }
+    ],
+    "3": [
+      {
+        "url": "https://www.youtube.com/watch?v=JFX_mWrdGJY",
+        "region": "top",
+        "kind": "audio"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=Mt_9jaG512I",
+        "region": "bottom",
+        "kind": "audio"
+      }
+    ],
+    "4": [
+      {
+        "url": "http://www.circolare.net/wp/wp-content/uploads/2011/06/Passeranno-i-cieli-spartito-e-testo.pdf",
+        "region": "full",
+        "kind": "score"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=PPTVS9Bes5c",
+        "region": "tr",
+        "kind": "audio"
+      }
+    ],
+    "5": [
+      {
+        "url": "https://www.youtube.com/watch?v=UoaZq5eorpo",
+        "region": "top",
+        "kind": "audio"
+      }
+    ],
+    "6": [
+      {
+        "url": "http://robymusic.altervista.org/Spartitisito/Aspartiti/Alleluia%20(Questa%20tua%20parola).pdf",
+        "region": "full",
+        "kind": "score"
+      }
+    ],
+    "7": [],
+    "8": [
+      {
+        "url": "https://www.youtube.com/watch?v=cqw5UMWumjo",
+        "region": "full",
+        "kind": "audio"
+      }
+    ],
+    "9": [
+      {
+        "url": "https://www.youtube.com/watch?v=PHJIZ9hZo2I",
+        "region": "full",
+        "kind": "audio"
+      }
+    ],
+    "10": [
+      {
+        "url": "https://www.youtube.com/watch?v=l-cbVHbfLRc",
+        "region": "full",
+        "kind": "audio"
+      }
+    ],
+    "11": [],
+    "12": [
+      {
+        "url": "https://www.youtube.com/watch?v=dM2Wyjj4k3Y",
+        "region": "full",
+        "kind": "audio"
+      }
+    ],
+    "13": [],
+    "14": [
+      {
+        "url": "https://www.youtube.com/watch?v=JtGoa98XaeU",
+        "region": "full",
+        "kind": "audio"
+      }
+    ],
+    "15": [
+      {
+        "url": "https://www.youtube.com/watch?v=RN5HIkTbvzU",
+        "region": "top",
+        "kind": "audio"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=siPZhI3eSR4",
+        "region": "bottom",
+        "kind": "audio"
+      }
+    ],
+    "16": [],
+    "17": [
+      {
+        "url": "https://www.youtube.com/watch?v=oeqaP53tV6g",
+        "region": "top",
+        "kind": "audio"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=VK8gxGH1pDQ",
+        "region": "bottom",
+        "kind": "audio"
+      }
+    ],
+    "18": [],
+    "19": [
+      {
+        "url": "https://www.youtube.com/watch?v=DlVEfyQCZGc",
+        "region": "full",
+        "kind": "audio"
+      }
+    ],
+    "20": [],
+    "21": [
+      {
+        "url": "https://www.youtube.com/watch?v=8G_vVcYibg0",
+        "region": "full",
+        "kind": "audio"
+      }
+    ],
+    "22": [
+      {
+        "url": "https://www.youtube.com/watch?v=V3D9ZTdNmr8",
+        "region": "tr",
+        "kind": "audio"
+      }
+    ],
+    "23": [
+      {
+        "url": "https://www.youtube.com/watch?v=vlRiiHKVFpU",
+        "region": "full",
+        "kind": "audio"
+      }
+    ],
+    "24": [
+      {
+        "url": "https://www.youtube.com/watch?v=hF9namOkLoE",
+        "region": "full",
+        "kind": "audio"
+      }
+    ],
+    "25": [
+      {
+        "url": "https://www.youtube.com/watch?v=v325wim3Ibo",
+        "region": "full",
+        "kind": "audio"
+      }
+    ],
+    "26": [
+      {
+        "url": "https://www.youtube.com/watch?v=KewJv-uYGLk",
+        "region": "full",
+        "kind": "audio"
+      }
+    ],
+    "27": [
+      {
+        "url": "https://www.youtube.com/watch?v=9EMdVh1IMz0",
+        "region": "full",
+        "kind": "audio"
+      }
+    ],
+    "28": [],
+    "29": [
+      {
+        "url": "https://www.youtube.com/watch?v=Jvp2zJUouOQ",
+        "region": "full",
+        "kind": "audio"
+      }
+    ],
+    "30": [
+      {
+        "url": "https://www.youtube.com/watch?v=eIcLWbmp2v8",
+        "region": "full",
+        "kind": "audio"
+      }
+    ],
+    "31": [],
+    "32": [
+      {
+        "url": "https://www.youtube.com/watch?v=Vz2OZMG19V4",
+        "region": "full",
+        "kind": "audio"
+      }
+    ],
+    "33": [
+      {
+        "url": "https://www.youtube.com/watch?v=Kr3zdcmusuw",
+        "region": "full",
+        "kind": "audio"
+      }
+    ],
+    "34": [
+      {
+        "url": "https://www.youtube.com/watch?v=QwFHlSLBmMQ",
+        "region": "full",
+        "kind": "audio"
+      }
+    ],
+    "35": [
+      {
+        "url": "https://www.youtube.com/watch?v=wMeAeYGbSPE",
+        "region": "tr",
+        "kind": "audio"
+      }
+    ],
+    "36": [
+      {
+        "url": "https://www.youtube.com/watch?v=EnxSTJIvI6Q",
+        "region": "full",
+        "kind": "audio"
+      }
+    ],
+    "37": [
+      {
+        "url": "https://www.youtube.com/watch?v=wENjYpPv0g4",
+        "region": "full",
+        "kind": "audio"
+      },
+      {
+        "url": "http://www.musicaltranscriptions.com/La-Preghiera-di-Gesu-e-la-nostra",
+        "region": "top",
+        "kind": "score"
+      }
+    ],
+    "38": [
+      {
+        "url": "https://www.youtube.com/watch?v=fsxDjSW_l0I",
+        "region": "full",
+        "kind": "audio"
+      }
+    ],
+    "39": [
+      {
+        "url": "https://www.youtube.com/watch?v=l2vWlp37UD0",
+        "region": "tr",
+        "kind": "audio"
+      }
+    ],
+    "40": [],
+    "41": [
+      {
+        "url": "https://www.youtube.com/watch?v=UpYuZTJiE9s",
+        "region": "full",
+        "kind": "audio"
+      }
+    ],
+    "42": [],
+    "43": [],
+    "44": [],
+    "45": [
+      {
+        "url": "https://www.youtube.com/watch?v=rUf5LtKoS7M",
+        "region": "full",
+        "kind": "audio"
+      }
+    ],
+    "46": [
+      {
+        "url": "https://www.youtube.com/watch?v=mu6FkMIC8gA",
+        "region": "full",
+        "kind": "audio"
+      }
+    ],
+    "47": [
+      {
+        "url": "https://www.youtube.com/watch?v=XU3YvByWMwI",
+        "region": "full",
+        "kind": "audio"
+      }
+    ],
+    "48": [
+      {
+        "url": "https://www.youtube.com/watch?v=W6w_s9rYI0g",
+        "region": "full",
+        "kind": "audio"
+      }
+    ],
+    "49": [
+      {
+        "url": "https://www.youtube.com/watch?v=-jZ_gx22pp0",
+        "region": "full",
+        "kind": "audio"
+      }
+    ],
+    "50": [
+      {
+        "url": "https://www.youtube.com/watch?v=8vbGidk8BfU",
+        "region": "tr",
+        "kind": "audio"
+      }
+    ],
+    "51": [],
+    "52": [
+      {
+        "url": "https://www.youtube.com/watch?v=zvVSpXLy8jA",
+        "region": "full",
+        "kind": "audio"
+      }
+    ],
+    "53": [
+      {
+        "url": "https://www.youtube.com/watch?v=DPbx9rnkGyA",
+        "region": "full",
+        "kind": "audio"
+      }
+    ],
+    "54": [
+      {
+        "url": "https://www.youtube.com/watch?v=9jxXJ79BFSU",
+        "region": "top",
+        "kind": "audio"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=iy38uxAEeKg",
+        "region": "bottom",
+        "kind": "audio"
+      }
+    ],
+    "55": [
+      {
+        "url": "https://www.youtube.com/watch?v=zGTEkSlG2QI",
+        "region": "full",
+        "kind": "audio"
+      }
+    ],
+    "56": [
+      {
+        "url": "https://www.youtube.com/watch?v=oMlN3Yttg44",
+        "region": "full",
+        "kind": "audio"
+      }
+    ],
+    "57": [
+      {
+        "url": "https://www.youtube.com/watch?v=IYWBE9tRd2I",
+        "region": "full",
+        "kind": "audio"
+      }
+    ],
+    "58": [
+      {
+        "url": "https://www.youtube.com/watch?v=iT3vCYKI1QU",
+        "region": "full",
+        "kind": "audio"
+      }
+    ],
+    "59": [
+      {
+        "url": "https://www.youtube.com/watch?v=X2TjvjqWbYA",
+        "region": "full",
+        "kind": "audio"
+      }
+    ],
+    "60": [
+      {
+        "url": "https://www.youtube.com/watch?v=eK8Z2VMTSp4",
+        "region": "top",
+        "kind": "audio"
+      }
+    ],
+    "61": [
+      {
+        "url": "https://www.youtube.com/watch?v=YfkzQ-vnxLI",
+        "region": "top",
+        "kind": "audio"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=zQkZq5QSWnM",
+        "region": "bottom",
+        "kind": "audio"
+      }
+    ],
+    "62": [
+      {
+        "url": "https://www.youtube.com/watch?v=vkrKKRhQbeQ",
+        "region": "tr",
+        "kind": "audio"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=E7sfZZ6O71E",
+        "region": "br",
+        "kind": "audio"
+      }
+    ],
+    "63": [
+      {
+        "url": "https://www.youtube.com/watch?v=wdCNJnJsyvI",
+        "region": "full",
+        "kind": "audio"
+      }
+    ],
+    "64": [
+      {
+        "url": "https://www.youtube.com/watch?v=GirUmWyBoKc",
+        "region": "full",
+        "kind": "audio"
+      }
+    ],
+    "65": [
+      {
+        "url": "https://www.youtube.com/watch?v=pb4TVgsVWUE",
+        "region": "full",
+        "kind": "audio"
+      }
+    ],
+    "66": [
+      {
+        "url": "https://www.youtube.com/watch?v=vpIG_FagHIQ",
+        "region": "top",
+        "kind": "audio"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=Cr1AvSNGLjA",
+        "region": "bottom",
+        "kind": "audio"
+      }
+    ],
+    "67": [
+      {
+        "url": "https://www.youtube.com/watch?v=bJjxtx9wCIc",
+        "region": "top",
+        "kind": "audio"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=J0dZd0mndPk",
+        "region": "bottom",
+        "kind": "audio"
+      }
+    ],
+    "68": [],
+    "69": [
+      {
+        "url": "https://www.youtube.com/watch?v=6DYAaUYVYpI",
+        "region": "full",
+        "kind": "audio"
+      }
+    ],
+    "70": [
+      {
+        "url": "https://www.youtube.com/watch?v=U_xd0EgZKUg",
+        "region": "tr",
+        "kind": "audio"
+      }
+    ],
+    "71": [
+      {
+        "url": "https://www.youtube.com/watch?v=aaVX0MFqmbE",
+        "region": "full",
+        "kind": "audio"
+      }
+    ],
+    "72": [
+      {
+        "url": "https://www.youtube.com/watch?v=M24IfMH1PhU",
+        "region": "bottom",
+        "kind": "audio"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=fu6wA2EHRag",
+        "region": "tr",
+        "kind": "audio"
+      }
+    ],
+    "73": [],
+    "74": [
+      {
+        "url": "https://www.youtube.com/watch?v=IvkovN4Hkqo",
+        "region": "full",
+        "kind": "audio"
+      },
+      {
+        "url": "http://www.parrocchiamariaimmacolata.org/coro/spartiti/Tu%20sei%20(Spoladore).pdf",
+        "region": "bottom",
+        "kind": "score"
+      }
+    ],
+    "75": [
+      {
+        "url": "https://www.youtube.com/watch?v=QEOyKmMbb_0",
+        "region": "full",
+        "kind": "audio"
+      }
+    ],
+    "76": [
+      {
+        "url": "https://www.youtube.com/watch?v=yhWQHcp1yzM",
+        "region": "full",
+        "kind": "audio"
+      }
+    ],
+    "77": [
+      {
+        "url": "http://www.cantoeprego.it/public/uso/prg.vedo_canto.php?param_num=0276&par_sotto=11&param_tit=Ti%20ringrazio,%20mio%20Signore",
+        "region": "full",
+        "kind": "score"
+      }
+    ],
+    "78": [
+      {
+        "url": "http://www.cantoeprego.it/index.php?p_fu=vedo&p_cla=c&p_nu=0155&p_so=11&p_ti=Tu%20sei%20la%20mia%20vita",
+        "region": "tr",
+        "kind": "score"
+      }
+    ],
+    "79": [
+      {
+        "url": "https://www.youtube.com/watch?v=P9AWTvsOdSY",
+        "region": "full",
+        "kind": "audio"
+      }
+    ],
+    "80": [
+      {
+        "url": "https://www.youtube.com/watch?v=vtI1TwwaLwg",
+        "region": "full",
+        "kind": "audio"
+      }
+    ],
+    "81": [
+      {
+        "url": "https://www.youtube.com/watch?v=fXvakwxO5Do",
+        "region": "top",
+        "kind": "audio"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=N3iWAEOmLDc",
+        "region": "bottom",
+        "kind": "audio"
+      }
+    ],
+    "82": [
+      {
+        "url": "https://www.youtube.com/watch?v=c2A5MYMwiNc",
+        "region": "full",
+        "kind": "audio"
+      }
+    ],
+    "83": [
+      {
+        "url": "https://www.youtube.com/watch?v=JJDexXBoGfQ",
+        "region": "full",
+        "kind": "audio"
+      }
+    ],
+    "84": [
+      {
+        "url": "https://www.youtube.com/watch?v=fp7v6D_itwE",
+        "region": "full",
+        "kind": "audio"
+      }
+    ],
+    "85": [
+      {
+        "url": "https://www.youtube.com/watch?v=JHfNDEqr_hY",
+        "region": "full",
+        "kind": "audio"
+      }
+    ],
+    "86": [],
+    "87": [
+      {
+        "url": "https://www.youtube.com/watch?v=sdqAt9k2-oY",
+        "region": "full",
+        "kind": "audio"
+      }
+    ],
+    "88": [
+      {
+        "url": "https://www.youtube.com/watch?v=tBsxniQvL5M",
+        "region": "full",
+        "kind": "audio"
+      }
+    ],
+    "89": [
+      {
+        "url": "https://www.youtube.com/watch?v=FOx6ZZLHPac",
+        "region": "full",
+        "kind": "audio"
+      }
+    ],
+    "90": [],
+    "91": [],
+    "92": [
+      {
+        "url": "https://www.youtube.com/watch?v=MhVmqWMm8Uk",
+        "region": "full",
+        "kind": "audio"
+      }
+    ],
+    "93": [
+      {
+        "url": "https://www.youtube.com/watch?v=p4he2yrMMiY",
+        "region": "full",
+        "kind": "audio"
+      }
+    ],
+    "94": [
+      {
+        "url": "https://www.youtube.com/watch?v=BXStqu_MyJo",
+        "region": "full",
+        "kind": "audio"
+      }
+    ],
+    "95": [],
+    "96": [
+      {
+        "url": "https://www.youtube.com/watch?v=S4Z-K0GvCW0",
+        "region": "full",
+        "kind": "audio"
+      }
+    ],
+    "97": [
+      {
+        "url": "https://www.youtube.com/watch?v=fM4BsE5iKt4",
+        "region": "full",
+        "kind": "audio"
+      }
+    ],
+    "98": [],
+    "99": [],
+    "100": [],
+    "101": [
+      {
+        "url": "http://www.unanimae.it/d/Vieni-nasci-ancora.pdf",
+        "region": "full",
+        "kind": "score"
+      }
+    ],
+    "102": [],
+    "103": [
+      {
+        "url": "http://www.unanimae.it/d/Vivere%20La%20Vita.pdf",
+        "region": "full",
+        "kind": "score"
+      }
+    ],
+    "104": [],
+    "105": []
+  },
+  "generatedAt": "2026-06-02T08:58:51.190Z"
+}

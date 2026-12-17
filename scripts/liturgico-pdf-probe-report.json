@@ -1,0 +1,111 @@
+{
+  "file": "c:/Users/picco/Desktop/Canzonieri/canzoniere liturgico.pdf",
+  "probedAt": "2026-06-02T09:20:00.000Z",
+  "metadata": {
+    "title": "canzoniere liturgico",
+    "creator": "Adobe Illustrator CS4",
+    "producer": "Adobe PDF library 9.00",
+    "creationDate": "2010-01-01",
+    "pages": 63,
+    "pageSize": "A4 (595 x 842 pt)",
+    "fileSizeBytes": 4418701,
+    "encrypted": false,
+    "pdfVersion": "1.5"
+  },
+  "textExtraction": {
+    "method": "pdfjs + pdftotext",
+    "verdict": "no",
+    "detail": "Quasi tutto il testo è codificato in glifi PUA (Private Use Area). Solo ~52 righe su ~62k leggibili (~0,08%). Un canto intero estratto correttamente (Alleluja Canto per Cristo, pag. 2); il resto è illeggibile.",
+    "totalTextLines": 6569,
+    "readableTextItems": 52,
+    "puaHeavyTextItems": 62452,
+    "numberedSongs": 0,
+    "audioLabels": 0,
+    "spartitoLabels": 0,
+    "urlsInContent": 0,
+    "solfegeLinesHeuristic": 18
+  },
+  "visualInspection": {
+    "renderMethod": "pdftoppm 150dpi PNG",
+    "samplePages": [
+      "scripts/liturgico-pages/lit-page-01.png",
+      "scripts/liturgico-pages/lit-page-02.png",
+      "scripts/liturgico-pages/page-10.png",
+      "scripts/liturgico-pages/page-20.png",
+      "scripts/liturgico-pages/lit-page-63.png"
+    ],
+    "tipo": "PDF vettoriale Illustrator (non scansione)",
+    "jpegStreams": 0,
+    "imageObjects": 0,
+    "layout": "2 colonne, 3-4 canti per pagina tipicamente",
+    "ordine": "Alfabetico per titolo (inizia con A, ultima pagina V: Volare volare, Voci di pace)",
+    "indiceSeparato": false,
+    "accordi": "Solfege italiano (Do/Re/MI/LA/SOL…) sopra testo, layout ChordPro-like visivo",
+    "cantiSenzaAccordi": "Alcuni blocchi solo testo (es. A Te elevo la voce, Voci di pace)",
+    "qrCodes": false,
+    "audioSpartitoLinks": false,
+    "qualitaVisiva": "Alta — testo nitido, adatto a OCR"
+  },
+  "binaryScan": {
+    "fonts": "Subset Verdana + Franklin Gothic Book (+ 1 Times New Roman), prefissi random (es. IRYIAH+Verdana) tipici Illustrator",
+    "keywordsInBinary": {
+      "Gloria": true,
+      "Alleluia": true,
+      "Santo": true,
+      "liturgico": true,
+      "Illustrator": true,
+      "ChordPro": false,
+      "Kyrie": false,
+      "youtube": false,
+      "AUDIO": false,
+      "SPARTITO": false
+    },
+    "note": "Keyword hit solo in metadati XMP, non nel corpo canti estraibile"
+  },
+  "estimatedSongCount": {
+    "min": 150,
+    "max": 220,
+    "rationale": "63 pagine × ~3 canti/pagina; alcuni canti lunghi occupano mezza pagina; ordine A→V senza numerazione"
+  },
+  "comparisonLoreto": {
+    "loreto": {
+      "pages": 105,
+      "songsNumbered": 119,
+      "textExtractable": true,
+      "accordiExtractable": true,
+      "qrAudioSpartito": true,
+      "importEffort": "fatto (pipeline decode+parse+merge)"
+    },
+    "liturgico": {
+      "pages": 63,
+      "songsNumbered": 0,
+      "textExtractable": false,
+      "accordiExtractable": false,
+      "qrAudioSpartito": false,
+      "importEffort": "OCR o sorgente originale"
+    }
+  },
+  "verdictIt": {
+    "statoEstrazioneAutomatica": "no",
+    "statoEstrazioneParziale": "quasi zero (1 canto su ~180 stimati)",
+    "tipoPdf": "Export Illustrator 2010: testo disegnato/outlined o font subset con mappa PUA — visivamente perfetto, programmaticamente opaco",
+    "cosaSiPuoFare": [
+      "OCR su PNG ad alta risoluzione (testo ok, accordi sopra righe richiedono parsing posizionale + revisione)",
+      "Cercare sorgente .ai / .doc / ChordPro / progetto originale del canzoniere",
+      "Non duplicare canti già in catalogo Loreto: import selettivo per titoli mancanti dopo OCR campione",
+      "Ricostruzione manuale solo per pochi canti prioritari"
+    ],
+    "sforzoStimato": {
+      "pipelineAutomaticaStileLoreto": "non fattibile senza OCR",
+      "ocrCompleto63Pagine": "medio-alto (2-5 giorni con revisione accordi)",
+      "ocrCampione10Pagine": "basso-medio (prova fattibilità in mezza giornata)",
+      "conSorgenteDocChordpro": "basso (simile wishlist/Longarone)"
+    }
+  },
+  "artifacts": {
+    "report": "scripts/liturgico-pdf-probe-report.json",
+    "textSample": "scripts/liturgico-pdf-sample.txt",
+    "pngDir": "scripts/liturgico-pages/",
+    "probeScript": "scripts/probe-liturgico-pdf-full.mjs"
+  }
+}

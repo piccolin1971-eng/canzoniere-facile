@@ -1,0 +1,1003 @@
+{
+  "loretoCount": 119,
+  "catalogBefore": 135,
+  "autoMerged": [
+    {
+      "loretoNumber": 20,
+      "catalogId": "wish-cantiamo-te",
+      "catalogCode": "WL009",
+      "catalogTitle": "CANTIAMO TE",
+      "loretoTitle": "CANTIAMO TE",
+      "lyricsSimilarity": 1,
+      "titleSimilarity": 1,
+      "audioUrl": "https://www.youtube.com/watch?v=siPZhI3eSR4",
+      "sectionId": "C",
+      "action": "replaced_with_loreto"
+    },
+    {
+      "loretoNumber": 24,
+      "catalogId": "wish-dall-aurora-al-tramonto-in-si",
+      "catalogCode": "WL002",
+      "catalogTitle": "DALL’AURORA AL TRAMONTO",
+      "loretoTitle": "DALL’AURORA AL TRAMONTO",
+      "lyricsSimilarity": 1,
+      "titleSimilarity": 1,
+      "audioUrl": "https://www.youtube.com/watch?v=8G_vVcYibg0",
+      "sectionId": "C",
+      "action": "replaced_with_loreto"
+    },
+    {
+      "loretoNumber": 26,
+      "catalogId": "seminario-dolce-sentire",
+      "catalogCode": "SM020",
+      "catalogTitle": "DOLCE SENTIRE",
+      "loretoTitle": "DOLCE SENTIRE",
+      "lyricsSimilarity": 1,
+      "titleSimilarity": 1,
+      "sectionId": "C",
+      "action": "replaced_with_loreto"
+    },
+    {
+      "loretoNumber": 28,
+      "catalogId": "seminario-io-lo-so-signore",
+      "catalogCode": "SM027",
+      "catalogTitle": "E SONO SOLO UN UOMO",
+      "loretoTitle": "E SONO SOLO UN UOMO",
+      "lyricsSimilarity": 1,
+      "titleSimilarity": 1,
+      "audioUrl": "https://www.youtube.com/watch?v=vlRiiHKVFpU",
+      "sectionId": "C",
+      "action": "replaced_with_loreto"
+    },
+    {
+      "loretoNumber": 30,
+      "catalogId": "seminario-giovane-donna",
+      "catalogCode": "SM023",
+      "catalogTitle": "GIOVANE DONNA",
+      "loretoTitle": "GIOVANE DONNA",
+      "lyricsSimilarity": 1,
+      "titleSimilarity": 1,
+      "audioUrl": "https://www.youtube.com/watch?v=v325wim3Ibo",
+      "sectionId": "C",
+      "action": "replaced_with_loreto"
+    },
+    {
+      "loretoNumber": 34,
+      "catalogId": "seminario-grandi-cose",
+      "catalogCode": "SM025",
+      "catalogTitle": "GRANDI COSE",
+      "loretoTitle": "GRANDI COSE",
+      "lyricsSimilarity": 1,
+      "titleSimilarity": 1,
+      "audioUrl": "https://www.youtube.com/watch?v=Jvp2zJUouOQ",
+      "sectionId": "C",
+      "action": "replaced_with_loreto"
+    },
+    {
+      "loretoNumber": 43,
+      "catalogId": "atteso-l-atteso",
+      "catalogCode": "AT001",
+      "catalogTitle": "L’ATTESO",
+      "loretoTitle": "L’ATTESO",
+      "lyricsSimilarity": 1,
+      "titleSimilarity": 1,
+      "audioUrl": "https://www.youtube.com/watch?v=fsxDjSW_l0I",
+      "sectionId": "C",
+      "action": "replaced_with_loreto"
+    },
+    {
+      "loretoNumber": 45,
+      "catalogId": "longarone-note-di-luce",
+      "catalogCode": "LG002",
+      "catalogTitle": "NOTE DI LUCE",
+      "loretoTitle": "NOTE DI LUCE",
+      "lyricsSimilarity": 1,
+      "titleSimilarity": 1,
+      "audioUrl": "https://www.youtube.com/watch?v=UpYuZTJiE9s",
+      "sectionId": "C",
+      "action": "replaced_with_loreto"
+    },
+    {
+      "loretoNumber": 54,
+      "catalogId": "longarone-san-francesco",
+      "catalogCode": "LG014",
+      "catalogTitle": "PREGHIERA SEMPLICE - O MAESTRO",
+      "loretoTitle": "PREGHIERA SEMPLICE - O MAESTRO",
+      "lyricsSimilarity": 1,
+      "titleSimilarity": 1,
+      "audioUrl": "https://www.youtube.com/watch?v=8vbGidk8BfU",
+      "sectionId": "C",
+      "action": "replaced_with_loreto"
+    },
+    {
+      "loretoNumber": 61,
+      "catalogId": "seminario-san-damiano",
+      "catalogCode": "SM037",
+      "catalogTitle": "CANZONE DI SAN DAMIANO",
+      "loretoTitle": "CANZONE DI SAN DAMIANO",
+      "lyricsSimilarity": 1,
+      "titleSimilarity": 1,
+      "audioUrl": "https://www.youtube.com/watch?v=oMlN3Yttg44",
+      "sectionId": "C",
+      "action": "replaced_with_loreto"
+    },
+    {
+      "loretoNumber": 62,
+      "catalogId": "longarone-quale-gioia",
+      "catalogCode": "LG010",
+      "catalogTitle": "QUALE GIOIA",
+      "loretoTitle": "QUALE GIOIA",
+      "lyricsSimilarity": 1,
+      "titleSimilarity": 1,
+      "audioUrl": "https://www.youtube.com/watch?v=IYWBE9tRd2I",
+      "sectionId": "C",
+      "action": "replaced_with_loreto"
+    },
+    {
+      "loretoNumber": 65,
+      "catalogId": "longarone-resta-qui-con-noi",
+      "catalogCode": "LG012",
+      "catalogTitle": "RESTA QUI CON NOI",
+      "loretoTitle": "RESTA QUI CON NOI",
+      "lyricsSimilarity": 1,
+      "titleSimilarity": 1,
+      "audioUrl": "https://www.youtube.com/watch?v=eK8Z2VMTSp4",
+      "sectionId": "C",
+      "action": "replaced_with_loreto"
+    },
+    {
+      "loretoNumber": 66,
+      "catalogId": "seminario-risurrezione",
+      "catalogCode": "SM036",
+      "catalogTitle": "RESURREZIONE",
+      "loretoTitle": "RESURREZIONE",
+      "lyricsSimilarity": 1,
+      "titleSimilarity": 1,
+      "audioUrl": "https://www.youtube.com/watch?v=YfkzQ-vnxLI",
+      "sectionId": "C",
+      "action": "replaced_with_loreto"
+    },
+    {
+      "loretoNumber": 79,
+      "catalogId": "longarone-servo-per-amore",
+      "catalogCode": "LG021",
+      "catalogTitle": "SERVO PER AMORE",
+      "loretoTitle": "SERVO PER AMORE",
+      "lyricsSimilarity": 1,
+      "titleSimilarity": 1,
+      "audioUrl": "https://www.youtube.com/watch?v=6DYAaUYVYpI",
+      "sectionId": "C",
+      "action": "replaced_with_loreto"
+    },
+    {
+      "loretoNumber": 83,
+      "catalogId": "longarone-su-ali-d-aquila",
+      "catalogCode": "LG023",
+      "catalogTitle": "SU ALI D’AQUILA",
+      "loretoTitle": "SU ALI D’AQUILA",
+      "lyricsSimilarity": 1,
+      "titleSimilarity": 1,
+      "sectionId": "C",
+      "action": "replaced_with_loreto"
+    },
+    {
+      "loretoNumber": 85,
+      "catalogId": "longarone-tu-sei",
+      "catalogCode": "LG027",
+      "catalogTitle": "TU SEI",
+      "loretoTitle": "TU SEI",
+      "lyricsSimilarity": 1,
+      "titleSimilarity": 1,
+      "audioUrl": "https://www.youtube.com/watch?v=QEOyKmMbb_0",
+      "sectionId": "C",
+      "action": "replaced_with_loreto"
+    },
+    {
+      "loretoNumber": 86,
+      "catalogId": "longarone-te-al-centro-del-mio-cuore",
+      "catalogCode": "LG026",
+      "catalogTitle": "TE AL CENTRO DEL MIO CUORE",
+      "loretoTitle": "TE AL CENTRO DEL MIO CUORE",
+      "lyricsSimilarity": 1,
+      "titleSimilarity": 1,
+      "audioUrl": "https://www.youtube.com/watch?v=yhWQHcp1yzM",
+      "sectionId": "C",
+      "action": "replaced_with_loreto"
+    },
+    {
+      "loretoNumber": 89,
+      "catalogId": "longarone-symbolum-77",
+      "catalogCode": "LG024",
+      "catalogTitle": "TU SEI LA MIA VITA",
+      "loretoTitle": "TU SEI LA MIA VITA",
+      "lyricsSimilarity": 1,
+      "titleSimilarity": 1,
+      "audioUrl": "https://www.youtube.com/watch?v=P9AWTvsOdSY",
+      "sectionId": "C",
+      "action": "replaced_with_loreto"
+    },
+    {
+      "loretoNumber": 91,
+      "catalogId": "longarone-vieni-e-seguimi",
+      "catalogCode": "LG031",
+      "catalogTitle": "VIENI E SEGUIMI",
+      "loretoTitle": "VIENI E SEGUIMI",
+      "lyricsSimilarity": 1,
+      "titleSimilarity": 1,
+      "audioUrl": "https://www.youtube.com/watch?v=fXvakwxO5Do",
+      "sectionId": "C",
+      "action": "replaced_with_loreto"
+    },
+    {
+      "loretoNumber": 95,
+      "catalogId": "longarone-vocazione",
+      "catalogCode": "LG035",
+      "catalogTitle": "VOCAZIONE",
+      "loretoTitle": "VOCAZIONE",
+      "lyricsSimilarity": 1,
+      "titleSimilarity": 1,
+      "audioUrl": "https://www.youtube.com/watch?v=fp7v6D_itwE",
+      "sectionId": "C",
+      "action": "replaced_with_loreto"
+    },
+    {
+      "loretoNumber": 96,
+      "catalogId": "wish-fede-e",
+      "catalogCode": "WL013",
+      "catalogTitle": "FEDE È",
+      "loretoTitle": "FEDE È",
+      "lyricsSimilarity": 1,
+      "titleSimilarity": 1,
+      "audioUrl": "https://www.youtube.com/watch?v=JHfNDEqr_hY",
+      "sectionId": "C",
+      "action": "replaced_with_loreto"
+    },
+    {
+      "loretoNumber": 100,
+      "catalogId": "wish-vorrei-saperti-amare-come-ti-ama-dio",
+      "catalogCode": "WL024",
+      "catalogTitle": "COME TI AMA DIO",
+      "loretoTitle": "COME TI AMA DIO",
+      "lyricsSimilarity": 1,
+      "titleSimilarity": 1,
+      "audioUrl": "https://www.youtube.com/watch?v=tBsxniQvL5M",
+      "sectionId": "C",
+      "action": "replaced_with_loreto"
+    },
+    {
+      "loretoNumber": 109,
+      "catalogId": "longarone-ora-e-tempo-di-gioia",
+      "catalogCode": "LG005",
+      "catalogTitle": "ORA È TEMPO DI GIOIA",
+      "loretoTitle": "ORA È TEMPO DI GIOIA",
+      "lyricsSimilarity": 1,
+      "titleSimilarity": 1,
+      "audioUrl": "https://www.youtube.com/watch?v=fM4BsE5iKt4",
+      "sectionId": "C",
+      "action": "replaced_with_loreto"
+    },
+    {
+      "loretoNumber": 110,
+      "catalogId": "longarone-padre-nostro-di-s-andrea",
+      "catalogCode": "LG008",
+      "catalogTitle": "PADRE NOSTRO",
+      "loretoTitle": "PADRE NOSTRO",
+      "lyricsSimilarity": 1,
+      "titleSimilarity": 1,
+      "sectionId": "C",
+      "action": "replaced_with_loreto"
+    },
+    {
+      "loretoNumber": 111,
+      "catalogId": "longarone-sei-solo-tu",
+      "catalogCode": "LG019",
+      "catalogTitle": "SEI SOLO TU",
+      "loretoTitle": "SEI SOLO TU",
+      "lyricsSimilarity": 1,
+      "titleSimilarity": 1,
+      "sectionId": "C",
+      "action": "replaced_with_loreto"
+    },
+    {
+      "loretoNumber": 117,
+      "catalogId": "longarone-vivere-la-vita",
+      "catalogCode": "LG034",
+      "catalogTitle": "VIVERE LA VITA",
+      "loretoTitle": "VIVERE LA VITA",
+      "lyricsSimilarity": 1,
+      "titleSimilarity": 1,
+      "sectionId": "C",
+      "action": "replaced_with_loreto"
+    }
+  ],
+  "manualReview": [
+    {
+      "loretoNumber": 55,
+      "catalogId": "wish-pace-sia-pace-a-voi-gen-v-gen-r",
+      "catalogCode": "WL006",
+      "catalogTitle": "Pace sia, pace a voi",
+      "loretoTitle": "PACE SIA, PACE A VOI",
+      "lyricsSimilarity": 0.728,
+      "titleSimilarity": 1,
+      "sectionId": "H",
+      "action": "pending_review"
+    },
+    {
+      "loretoNumber": 57,
+      "catalogId": "longarone-pane-del-cielo",
+      "catalogCode": "LG009",
+      "catalogTitle": "PANE DEL CIELO",
+      "loretoTitle": "PANE DEL CIELO",
+      "lyricsSimilarity": 0.97,
+      "titleSimilarity": 1,
+      "audioUrl": "https://www.youtube.com/watch?v=DPbx9rnkGyA",
+      "sectionId": "E",
+      "action": "pending_review"
+    },
+    {
+      "loretoNumber": 67,
+      "catalogId": "longarone-santo",
+      "catalogCode": "LG015",
+      "catalogTitle": "SANTO",
+      "loretoTitle": "SANTO",
+      "lyricsSimilarity": 0.833,
+      "titleSimilarity": 1,
+      "audioUrl": "https://www.youtube.com/watch?v=zQkZq5QSWnM",
+      "sectionId": "G",
+      "action": "pending_review"
+    },
+    {
+      "loretoNumber": 68,
+      "catalogId": "seminario-santo-macchetta",
+      "catalogCode": "SM005",
+      "catalogTitle": "SANTO",
+      "loretoTitle": "SANTO",
+      "lyricsSimilarity": 0.782,
+      "titleSimilarity": 1,
+      "audioUrl": "https://www.youtube.com/watch?v=vkrKKRhQbeQ",
+      "sectionId": "G",
+      "action": "pending_review"
+    },
+    {
+      "loretoNumber": 69,
+      "catalogId": "seminario-santo-bonfitto",
+      "catalogCode": "SM003",
+      "catalogTitle": "SANTO",
+      "loretoTitle": "SANTO",
+      "lyricsSimilarity": 0.668,
+      "titleSimilarity": 1,
+      "audioUrl": "https://www.youtube.com/watch?v=E7sfZZ6O71E",
+      "sectionId": "G",
+      "action": "pending_review"
+    },
+    {
+      "loretoNumber": 71,
+      "catalogId": "longarone-santo",
+      "catalogCode": "LG015",
+      "catalogTitle": "SANTO",
+      "loretoTitle": "SANTO",
+      "lyricsSimilarity": 0.829,
+      "titleSimilarity": 1,
+      "audioUrl": "https://www.youtube.com/watch?v=GirUmWyBoKc",
+      "sectionId": "G",
+      "action": "pending_review"
+    },
+    {
+      "loretoNumber": 72,
+      "catalogId": "longarone-santo",
+      "catalogCode": "LG015",
+      "catalogTitle": "SANTO",
+      "loretoTitle": "SANTO",
+      "lyricsSimilarity": 0.711,
+      "titleSimilarity": 1,
+      "audioUrl": "https://www.youtube.com/watch?v=pb4TVgsVWUE",
+      "sectionId": "G",
+      "action": "pending_review"
+    },
+    {
+      "loretoNumber": 73,
+      "catalogId": "longarone-santo-s-gregorio",
+      "catalogCode": "LG038",
+      "catalogTitle": "SANTO",
+      "loretoTitle": "SANTO",
+      "lyricsSimilarity": 0.789,
+      "titleSimilarity": 1,
+      "sectionId": "G",
+      "action": "pending_review"
+    },
+    {
+      "loretoNumber": 74,
+      "catalogId": "seminario-santo-macchetta",
+      "catalogCode": "SM005",
+      "catalogTitle": "SANTO",
+      "loretoTitle": "SANTO",
+      "lyricsSimilarity": 0.774,
+      "titleSimilarity": 1,
+      "audioUrl": "https://www.youtube.com/watch?v=vpIG_FagHIQ",
+      "sectionId": "G",
+      "action": "pending_review"
+    },
+    {
+      "loretoNumber": 75,
+      "catalogId": "longarone-santo",
+      "catalogCode": "LG015",
+      "catalogTitle": "SANTO",
+      "loretoTitle": "SANTO",
+      "lyricsSimilarity": 0.877,
+      "titleSimilarity": 1,
+      "audioUrl": "https://www.youtube.com/watch?v=Cr1AvSNGLjA",
+      "sectionId": "G",
+      "action": "pending_review"
+    }
+  ],
+  "loretoOnlyAdded": [
+    {
+      "id": "loreto-accogli-i-nostri-doni-f-buttazzo",
+      "code": "LR001",
+      "loretoNumber": 1,
+      "title": "ACCOGLI I NOSTRI DONI",
+      "audioUrl": "https://www.youtube.com/watch?v=JK2AEbfX6x0",
+      "scoreUrl": "http://www.madonnadelpozzotrani.it/sparti/spartito/accogliinostridonispartito.pdf"
+    },
+    {
+      "id": "loreto-alleluia-canto-per-cristo-taize",
+      "code": "LR002",
+      "loretoNumber": 2,
+      "title": "Alleluia - Canto per Cristo",
+      "audioUrl": "https://www.youtube.com/watch?v=6GlSrXdZx90"
+    },
+    {
+      "id": "loreto-alleluia-chi-ascolta-f-buttazzo",
+      "code": "LR003",
+      "loretoNumber": 3,
+      "title": "Alleluia - Chi ascolta",
+      "audioUrl": "https://www.youtube.com/watch?v=JFX_mWrdGJY"
+    },
+    {
+      "id": "loreto-alleluia-oh-madagascar",
+      "code": "LR004",
+      "loretoNumber": 4,
+      "title": "Alleluia Oh",
+      "audioUrl": "https://www.youtube.com/watch?v=Mt_9jaG512I",
+      "scoreUrl": "http://www.circolare.net/wp/wp-content/uploads/2011/06/Passeranno-i-cieli-spartito-e-testo.pdf"
+    },
+    {
+      "id": "loreto-alleluia-con-la-voce-e-con-il-cuore",
+      "code": "LR005",
+      "loretoNumber": 5,
+      "title": "Alleluia - con la voce e con il cuore",
+      "audioUrl": "https://www.youtube.com/watch?v=PPTVS9Bes5c"
+    },
+    {
+      "id": "loreto-alleluia-passeranno-i-cieli-p-sequeri",
+      "code": "LR006",
+      "loretoNumber": 6,
+      "title": "Alleluia - Passeranno i cieli",
+      "audioUrl": "https://www.youtube.com/watch?v=UoaZq5eorpo"
+    },
+    {
+      "id": "loreto-alleluia-servire-e-canto-scout",
+      "code": "LR007",
+      "loretoNumber": 7,
+      "title": "Alleluia - Servire e’",
+      "audioUrl": "http://www.circolare.net/wp/wp-content/uploads/2011/06/Passeranno-i-cieli-spartito-e-testo.pdf"
+    },
+    {
+      "id": "loreto-alleluia-celtico-f-o-carroll",
+      "code": "LR008",
+      "loretoNumber": 8,
+      "title": "Alleluia - Celtico"
+    },
+    {
+      "id": "loreto-alleluia-lode-cosmica-s-puri",
+      "code": "LR009",
+      "loretoNumber": 9,
+      "title": "Alleluia - Lode cosmica",
+      "audioUrl": "http://robymusic.altervista.org/Spartitisito/Aspartiti/Alleluia%20(Questa%20tua%20parola).pdf",
+      "scoreUrl": "http://robymusic.altervista.org/Spartitisito/Aspartiti/Alleluia%20(Questa%20tua%20parola).pdf"
+    },
+    {
+      "id": "loreto-alleluia-questa-tua-parola",
+      "code": "LR010",
+      "loretoNumber": 10,
+      "title": "Alleluia - Questa Tua parola"
+    },
+    {
+      "id": "loreto-alleluia-vieni-signore-f-buttazzo",
+      "code": "LR011",
+      "loretoNumber": 11,
+      "title": "Alleluia - Vieni, Signore",
+      "audioUrl": "https://www.youtube.com/watch?v=cqw5UMWumjo"
+    },
+    {
+      "id": "loreto-alla-trinita-r-ottone",
+      "code": "LR012",
+      "loretoNumber": 12,
+      "title": "ALLA TRINITA'"
+    },
+    {
+      "id": "loreto-altissimo-p-spoladore",
+      "code": "LR013",
+      "loretoNumber": 13,
+      "title": "ALTISSIMO",
+      "audioUrl": "https://www.youtube.com/watch?v=PHJIZ9hZo2I"
+    },
+    {
+      "id": "loreto-amo-s-fioravanti",
+      "code": "LR014",
+      "loretoNumber": 14,
+      "title": "AMO",
+      "audioUrl": "https://www.youtube.com/watch?v=l-cbVHbfLRc"
+    },
+    {
+      "id": "loreto-ave-maria-verbum-panis",
+      "code": "LR015",
+      "loretoNumber": 15,
+      "title": "AVE MARIA"
+    },
+    {
+      "id": "loreto-antica-eterna-danza-gen-verde",
+      "code": "LR016",
+      "loretoNumber": 16,
+      "title": "ANTICA ETERNA DANZA",
+      "audioUrl": "https://www.youtube.com/watch?v=dM2Wyjj4k3Y"
+    },
+    {
+      "id": "loreto-benedici-o-signore-gen-rosso",
+      "code": "LR017",
+      "loretoNumber": 17,
+      "title": "BENEDICI, O SIGNORE"
+    },
+    {
+      "id": "loreto-beati-voi-insieme-nella-gioia-canto-salesiano",
+      "code": "LR018",
+      "loretoNumber": 18,
+      "title": "BEATI VOI - Insieme nella gioia",
+      "audioUrl": "https://www.youtube.com/watch?v=JtGoa98XaeU"
+    },
+    {
+      "id": "loreto-camminero-a-marani-gen-rosso",
+      "code": "LR019",
+      "loretoNumber": 19,
+      "title": "CAMMINERÒ",
+      "audioUrl": "https://www.youtube.com/watch?v=RN5HIkTbvzU"
+    },
+    {
+      "id": "loreto-canto-dei-tre-giovani-rns",
+      "code": "LR020",
+      "loretoNumber": 21,
+      "title": "CANTO DEI TRE GIOVANI"
+    },
+    {
+      "id": "loreto-credo-in-te-m-frisina",
+      "code": "LR021",
+      "loretoNumber": 22,
+      "title": "CREDO IN TE",
+      "audioUrl": "https://www.youtube.com/watch?v=oeqaP53tV6g"
+    },
+    {
+      "id": "loreto-danza-la-vita-canto-scout",
+      "code": "LR022",
+      "loretoNumber": 23,
+      "title": "DANZA LA VITA",
+      "audioUrl": "https://www.youtube.com/watch?v=VK8gxGH1pDQ"
+    },
+    {
+      "id": "loreto-fin-dove-r-ottone",
+      "code": "LR023",
+      "loretoNumber": 25,
+      "title": "FIN DOVE"
+    },
+    {
+      "id": "loreto-emmanuel-m-mammoli",
+      "code": "LR024",
+      "loretoNumber": 27,
+      "title": "EMMANUEL",
+      "audioUrl": "https://www.youtube.com/watch?v=V3D9ZTdNmr8"
+    },
+    {
+      "id": "loreto-frutto-della-nostra-terra-f-buttazzo",
+      "code": "LR025",
+      "loretoNumber": 29,
+      "title": "FRUTTO DELLA NOSTRA TERRA",
+      "audioUrl": "https://www.youtube.com/watch?v=hF9namOkLoE"
+    },
+    {
+      "id": "loreto-gloria-l-mariano",
+      "code": "LR026",
+      "loretoNumber": 31,
+      "title": "GLORIA",
+      "audioUrl": "https://www.youtube.com/watch?v=KewJv-uYGLk"
+    },
+    {
+      "id": "loreto-gloria-f-buttazzo",
+      "code": "LR027",
+      "loretoNumber": 32,
+      "title": "GLORIA"
+    },
+    {
+      "id": "loreto-gloria-alla-tua-festa-f-buttazzo",
+      "code": "LR028",
+      "loretoNumber": 33,
+      "title": "GLORIA - alla tua festa",
+      "audioUrl": "https://www.youtube.com/watch?v=9EMdVh1IMz0"
+    },
+    {
+      "id": "loreto-i-cieli-narrano-m-frisina",
+      "code": "LR029",
+      "loretoNumber": 35,
+      "title": "I CIELI NARRANO",
+      "audioUrl": "https://www.youtube.com/watch?v=eIcLWbmp2v8"
+    },
+    {
+      "id": "loreto-il-canto-della-creazione-g-cento",
+      "code": "LR030",
+      "loretoNumber": 36,
+      "title": "IL CANTO DELLA CREAZIONE"
+    },
+    {
+      "id": "loreto-il-canto-dell-amore-fra-federico-russo",
+      "code": "LR031",
+      "loretoNumber": 37,
+      "title": "IL CANTO DELL’AMORE"
+    },
+    {
+      "id": "loreto-il-disegno-a-marani",
+      "code": "LR032",
+      "loretoNumber": 38,
+      "title": "IL DISEGNO"
+    },
+    {
+      "id": "loreto-il-miracolo-del-pane-gen-verde",
+      "code": "LR033",
+      "loretoNumber": 39,
+      "title": "IL MIRACOLO DEL PANE",
+      "audioUrl": "https://www.youtube.com/watch?v=QwFHlSLBmMQ"
+    },
+    {
+      "id": "loreto-il-signore-e-il-mio-pastore-d-m-turoldo-b-de-mar",
+      "code": "LR034",
+      "loretoNumber": 40,
+      "title": "IL SIGNORE E’ IL MIO PASTORE",
+      "audioUrl": "https://www.youtube.com/watch?v=wMeAeYGbSPE"
+    },
+    {
+      "id": "loreto-la-mia-anima-canta-gen-verde",
+      "code": "LR035",
+      "loretoNumber": 41,
+      "title": "LA MIA ANIMA CANTA",
+      "audioUrl": "https://www.youtube.com/watch?v=EnxSTJIvI6Q",
+      "scoreUrl": "http://www.musicaltranscriptions.com/La-Preghiera-di-Gesu-e-la-nostra"
+    },
+    {
+      "id": "loreto-la-preghiera-di-gesu-e-la-nostra-g-castiglia",
+      "code": "LR036",
+      "loretoNumber": 42,
+      "title": "LA PREGHIERA DI GESU’ E’ LA NOSTRA",
+      "audioUrl": "https://www.youtube.com/watch?v=wENjYpPv0g4"
+    },
+    {
+      "id": "loreto-le-tue-meraviglie-m-balduzzi-c-casucci",
+      "code": "LR037",
+      "loretoNumber": 44,
+      "title": "LE TUE MERAVIGLIE",
+      "audioUrl": "https://www.youtube.com/watch?v=l2vWlp37UD0"
+    },
+    {
+      "id": "loreto-musica-di-festa-gen-rosso",
+      "code": "LR038",
+      "loretoNumber": 46,
+      "title": "MUSICA DI FESTA"
+    },
+    {
+      "id": "loreto-nel-tuo-silenzio-gen-verde",
+      "code": "LR039",
+      "loretoNumber": 47,
+      "title": "NEL TUO SILENZIO"
+    },
+    {
+      "id": "loreto-oltre-la-memoria-symbolum-80",
+      "code": "LR040",
+      "loretoNumber": 48,
+      "title": "OLTRE LA MEMORIA"
+    },
+    {
+      "id": "loreto-lode-e-gloria-p-spoladore",
+      "code": "LR041",
+      "loretoNumber": 49,
+      "title": "LODE E GLORIA",
+      "audioUrl": "https://www.youtube.com/watch?v=rUf5LtKoS7M"
+    },
+    {
+      "id": "loreto-offertorio-stasera-sono-a-mani-vuote",
+      "code": "LR042",
+      "loretoNumber": 50,
+      "title": "OFFERTORIO - Stasera sono a mani vuote",
+      "audioUrl": "https://www.youtube.com/watch?v=mu6FkMIC8gA"
+    },
+    {
+      "id": "loreto-noi-veniamo-a-te-f-buttazzo",
+      "code": "LR043",
+      "loretoNumber": 51,
+      "title": "NOI VENIAMO A TE",
+      "audioUrl": "https://www.youtube.com/watch?v=XU3YvByWMwI"
+    },
+    {
+      "id": "loreto-ogni-mia-parola",
+      "code": "LR044",
+      "loretoNumber": 52,
+      "title": "OGNI MIA PAROLA",
+      "audioUrl": "https://www.youtube.com/watch?v=W6w_s9rYI0g"
+    },
+    {
+      "id": "loreto-padre-nostro-b-tormen",
+      "code": "LR045",
+      "loretoNumber": 53,
+      "title": "PADRE NOSTRO",
+      "audioUrl": "https://www.youtube.com/watch?v=-jZ_gx22pp0"
+    },
+    {
+      "id": "loreto-rallegriamoci-auricchio-et-al",
+      "code": "LR046",
+      "loretoNumber": 56,
+      "title": "RALLEGRIAMOCI",
+      "audioUrl": "https://www.youtube.com/watch?v=zvVSpXLy8jA"
+    },
+    {
+      "id": "loreto-perche-tu-sei-con-me-gen-verde",
+      "code": "LR047",
+      "loretoNumber": 58,
+      "title": "PERCHE’ TU SEI CON ME",
+      "audioUrl": "https://www.youtube.com/watch?v=9jxXJ79BFSU"
+    },
+    {
+      "id": "loreto-popoli-tutti-rns",
+      "code": "LR048",
+      "loretoNumber": 59,
+      "title": "POPOLI TUTTI",
+      "audioUrl": "https://www.youtube.com/watch?v=iy38uxAEeKg"
+    },
+    {
+      "id": "loreto-ti-seguiro-m-frisina",
+      "code": "LR049",
+      "loretoNumber": 60,
+      "title": "TI SEGUIRO’",
+      "audioUrl": "https://www.youtube.com/watch?v=zGTEkSlG2QI"
+    },
+    {
+      "id": "loreto-quello-che-abbiamo-udito-f-buttazzo",
+      "code": "LR050",
+      "loretoNumber": 63,
+      "title": "QUELLO CHE ABBIAMO UDITO",
+      "audioUrl": "https://www.youtube.com/watch?v=iT3vCYKI1QU"
+    },
+    {
+      "id": "loreto-resta-accanto-a-me-gen-verde",
+      "code": "LR051",
+      "loretoNumber": 64,
+      "title": "RESTA ACCANTO A ME",
+      "audioUrl": "https://www.youtube.com/watch?v=X2TjvjqWbYA"
+    },
+    {
+      "id": "loreto-santo-dio-del-cielo",
+      "code": "LR052",
+      "loretoNumber": 70,
+      "title": "SANTO",
+      "audioUrl": "https://www.youtube.com/watch?v=wdCNJnJsyvI"
+    },
+    {
+      "id": "loreto-santo-osanna-eh",
+      "code": "LR053",
+      "loretoNumber": 76,
+      "title": "Santo"
+    },
+    {
+      "id": "loreto-santo-d-ricci",
+      "code": "LR054",
+      "loretoNumber": 77,
+      "title": "SANTO",
+      "audioUrl": "https://www.youtube.com/watch?v=bJjxtx9wCIc"
+    },
+    {
+      "id": "loreto-segni-del-tuo-amore",
+      "code": "LR055",
+      "loretoNumber": 78,
+      "title": "SEGNI DEL TUO AMORE"
+    },
+    {
+      "id": "loreto-servire-e-regnare-gen-verde",
+      "code": "LR056",
+      "loretoNumber": 80,
+      "title": "SERVIRE E’ REGNARE",
+      "audioUrl": "https://www.youtube.com/watch?v=U_xd0EgZKUg"
+    },
+    {
+      "id": "loreto-signore-tu-sei-nostro-amico",
+      "code": "LR057",
+      "loretoNumber": 81,
+      "title": "SIGNORE TU SEI NOSTRO AMICO",
+      "audioUrl": "https://www.youtube.com/watch?v=aaVX0MFqmbE"
+    },
+    {
+      "id": "loreto-sono-qui-a-lodarti-rns",
+      "code": "LR058",
+      "loretoNumber": 82,
+      "title": "SONO QUI A LODARTI",
+      "audioUrl": "https://www.youtube.com/watch?v=fu6wA2EHRag"
+    },
+    {
+      "id": "loreto-spirito-di-dio-rns",
+      "code": "LR059",
+      "loretoNumber": 84,
+      "title": "SPIRITO DI DIO",
+      "audioUrl": "https://www.youtube.com/watch?v=IvkovN4Hkqo",
+      "scoreUrl": "http://www.parrocchiamariaimmacolata.org/coro/spartiti/Tu%20sei%20(Spoladore).pdf"
+    },
+    {
+      "id": "loreto-ti-offriamo-signore-p-spoladore",
+      "code": "LR060",
+      "loretoNumber": 87,
+      "title": "TI OFFRIAMO SIGNORE",
+      "audioUrl": "http://www.cantoeprego.it/public/uso/prg.vedo_canto.php?param_num=0276&par_sotto=11&param_tit=Ti%20ringrazio,%20mio%20Signore",
+      "scoreUrl": "http://www.cantoeprego.it/public/uso/prg.vedo_canto.php?param_num=0276&par_sotto=11&param_tit=Ti%20ringrazio,%20mio%20Signore"
+    },
+    {
+      "id": "loreto-ti-ringrazio-amatevi-l-un-l-altro",
+      "code": "LR061",
+      "loretoNumber": 88,
+      "title": "TI RINGRAZIO",
+      "audioUrl": "http://www.cantoeprego.it/index.php?p_fu=vedo&p_cla=c&p_nu=0155&p_so=11&p_ti=Tu%20sei%20la%20mia%20vita",
+      "scoreUrl": "http://www.cantoeprego.it/index.php?p_fu=vedo&p_cla=c&p_nu=0155&p_so=11&p_ti=Tu%20sei%20la%20mia%20vita"
+    },
+    {
+      "id": "loreto-verbum-panis-m-balduzzi",
+      "code": "LR062",
+      "loretoNumber": 90,
+      "title": "VERBUM PANIS",
+      "audioUrl": "https://www.youtube.com/watch?v=vtI1TwwaLwg"
+    },
+    {
+      "id": "loreto-vieni-spirito-forza-dall-alto-rns",
+      "code": "LR063",
+      "loretoNumber": 92,
+      "title": "VIENI SPIRITO, FORZA DALL’ALTO",
+      "audioUrl": "https://www.youtube.com/watch?v=N3iWAEOmLDc"
+    },
+    {
+      "id": "loreto-voglio-cantare-al-signor",
+      "code": "LR064",
+      "loretoNumber": 93,
+      "title": "VOGLIO CANTARE AL SIGNOR",
+      "audioUrl": "https://www.youtube.com/watch?v=c2A5MYMwiNc"
+    },
+    {
+      "id": "loreto-voi-siete-di-dio-m-balduzzi",
+      "code": "LR065",
+      "loretoNumber": 94,
+      "title": "VOI SIETE DI DIO",
+      "audioUrl": "https://www.youtube.com/watch?v=JJDexXBoGfQ"
+    },
+    {
+      "id": "loreto-beato-il-cuore-che-perdona-inno-gmg-2016",
+      "code": "LR066",
+      "loretoNumber": 97,
+      "title": "BEATO IL CUORE CHE PERDONA"
+    },
+    {
+      "id": "loreto-camminando-verso-te-r-ottone",
+      "code": "LR067",
+      "loretoNumber": 98,
+      "title": "CAMMINANDO VERSO TE"
+    },
+    {
+      "id": "loreto-come-fuoco-vivo-gen-rosso-verde",
+      "code": "LR068",
+      "loretoNumber": 99,
+      "title": "COME FUOCO VIVO",
+      "audioUrl": "https://www.youtube.com/watch?v=sdqAt9k2-oY"
+    },
+    {
+      "id": "loreto-devo-dire-che",
+      "code": "LR069",
+      "loretoNumber": 101,
+      "title": "DEVO DIRE CHE",
+      "audioUrl": "https://www.youtube.com/watch?v=FOx6ZZLHPac"
+    },
+    {
+      "id": "loreto-il-segreto-del-giorno-t-zampieri-m-nicolini",
+      "code": "LR070",
+      "loretoNumber": 102,
+      "title": "IL SEGRETO DEL GIORNO"
+    },
+    {
+      "id": "loreto-la-gioia",
+      "code": "LR071",
+      "loretoNumber": 103,
+      "title": "LA GIOIA"
+    },
+    {
+      "id": "loreto-la-legge-della-vita",
+      "code": "LR072",
+      "loretoNumber": 104,
+      "title": "LA LEGGE DELLA VITA",
+      "audioUrl": "https://www.youtube.com/watch?v=MhVmqWMm8Uk"
+    },
+    {
+      "id": "loreto-lodi-di-dio-altissimo-s-n",
+      "code": "LR073",
+      "loretoNumber": 105,
+      "title": "LODI DI DIO ALTISSIMO",
+      "audioUrl": "https://www.youtube.com/watch?v=p4he2yrMMiY"
+    },
+    {
+      "id": "loreto-luce-che-sorgi-nella-notte-f-buttazzo",
+      "code": "LR074",
+      "loretoNumber": 106,
+      "title": "LUCE CHE SORGI NELLA NOTTE"
+    },
+    {
+      "id": "loreto-l-unico-maestro-m-civico",
+      "code": "LR075",
+      "loretoNumber": 107,
+      "title": "L’UNICO MAESTRO",
+      "audioUrl": "https://www.youtube.com/watch?v=BXStqu_MyJo"
+    },
+    {
+      "id": "loreto-mani-f-colombo",
+      "code": "LR076",
+      "loretoNumber": 108,
+      "title": "MANI",
+      "audioUrl": "https://www.youtube.com/watch?v=S4Z-K0GvCW0"
+    },
+    {
+      "id": "loreto-tui-amoris-ignem-taize",
+      "code": "LR077",
+      "loretoNumber": 112,
+      "title": "TUI AMORIS IGNEM"
+    },
+    {
+      "id": "loreto-tutto-cantera-c-ambrosini",
+      "code": "LR078",
+      "loretoNumber": 113,
+      "title": "TUTTO CANTERA’"
+    },
+    {
+      "id": "loreto-una-preghiera-t-zampieri",
+      "code": "LR079",
+      "loretoNumber": 114,
+      "title": "UNA PREGHIERA",
+      "audioUrl": "http://www.unanimae.it/d/Vieni-nasci-ancora.pdf",
+      "scoreUrl": "http://www.unanimae.it/d/Vieni-nasci-ancora.pdf"
+    },
+    {
+      "id": "loreto-vieni-nasci-ancora-d-ricci",
+      "code": "LR080",
+      "loretoNumber": 115,
+      "title": "VIENI, NASCI ANCORA"
+    },
+    {
+      "id": "loreto-vieni-s-spirito-p-sequeri",
+      "code": "LR081",
+      "loretoNumber": 116,
+      "title": "VIENI S. SPIRITO",
+      "audioUrl": "http://www.unanimae.it/d/Vivere%20La%20Vita.pdf",
+      "scoreUrl": "http://www.unanimae.it/d/Vivere%20La%20Vita.pdf"
+    }
+  ],
+  "skipped": [
+    {
+      "loretoNumber": 118,
+      "title": "IL DONO",
+      "subtitle": "A. Strappazzon",
+      "reason": "senza accordi (Strappazzon, escluso su richiesta)"
+    },
+    {
+      "loretoNumber": 119,
+      "title": "INCONTRO TE",
+      "subtitle": "A. Strappazzon",
+      "reason": "senza accordi (Strappazzon, escluso su richiesta)"
+    }
+  ],
+  "unmatchedLoreto": [],
+  "catalogAfter": 216
+}

@@ -1,0 +1,359 @@
+{
+  "listPath": "C:\\Users\\picco\\Desktop\\Canti da importare da altri libretti.txt",
+  "requested": 55,
+  "alreadyInSl": [
+    {
+      "title": "Tu sei",
+      "match": "LG027 TU SEI"
+    },
+    {
+      "title": "AVE MARIA",
+      "match": "LG039 AVE MARIA"
+    },
+    {
+      "title": "INSIEME E’ PIU’ BELLO",
+      "match": "LG033 INSIEME :"
+    },
+    {
+      "title": "ALLELUIA",
+      "match": "SM012 ALLELUIA"
+    },
+    {
+      "title": "AMO",
+      "match": "LG021 SERVO PER AMORE"
+    },
+    {
+      "title": "AVE MARIA DI LOURDES",
+      "match": "LG039 AVE MARIA"
+    },
+    {
+      "title": "BENEDICI, O SIGNORE",
+      "match": "LG043 BENEDICI"
+    },
+    {
+      "title": "INSIEME E’ PIÙ BELLO",
+      "match": "LG033 INSIEME :"
+    },
+    {
+      "title": "ORA E’ TEMPO DI GIOIA",
+      "match": "LG005 ORA È TEMPO DI GIOIA"
+    },
+    {
+      "title": "ESTA QUI CON NOI",
+      "match": "LG012 RESTA QUI CON NOI"
+    },
+    {
+      "title": "SAN DAMIANO",
+      "match": "SM037 SAN DAMIANO"
+    },
+    {
+      "title": "SAN FRANCESCO",
+      "match": "LG014 SAN FRANCESCO"
+    },
+    {
+      "title": "SANTO",
+      "match": "SM002 SANTO"
+    },
+    {
+      "title": "SE M’ACCOGLI",
+      "match": "LG017 SE MI ACCOGLI"
+    },
+    {
+      "title": "SERVO PER AMORE",
+      "match": "LG021 SERVO PER AMORE"
+    },
+    {
+      "title": "SU ALI D’AQUILA",
+      "match": "LG023 SU ALI D'AQUILA"
+    },
+    {
+      "title": "SYMBOLUM 80",
+      "match": "LG024 SYMBOLUM '77"
+    },
+    {
+      "title": "VIENI E SEGUIMI",
+      "match": "LG031 VIENI E SEGUIMI"
+    },
+    {
+      "title": "VIENI SPIRITO D’AMORE",
+      "match": "SM043 RIUNITI DALLA TUA PAROLA"
+    },
+    {
+      "title": "RISURREZIONE",
+      "match": "SM036 RISURREZIONE"
+    }
+  ],
+  "imported": [
+    {
+      "title": "Popoli tutti acclamate",
+      "id": "wish-popoli-tutti-acclamate-in-la-sl-98-d-zschech-rns-eterna-e-la-sua-miseri",
+      "code": "WL001",
+      "source": "popoli-tutti-acclamate-in-la-sl-98-d-zschech-rns"
+    },
+    {
+      "title": "Dall'aurora al tramonto",
+      "id": "wish-dall-aurora-al-tramonto-in-si",
+      "code": "WL002",
+      "source": "dall-aurora-al-tramonto-in-si"
+    },
+    {
+      "title": "Verbum panis",
+      "id": "wish-verbum-panis-m-balduzzi-c-casucci",
+      "code": "WL003",
+      "source": "verbum-panis-m-balduzzi-c-casucci"
+    },
+    {
+      "title": "CHI CI SEPARERA’",
+      "id": "wish-chi-ci-separera-rm-8-31-39-m-frisina-chi-ci-separera-dall-amore-",
+      "code": "WL004",
+      "source": "chi-ci-separera-rm-8-31-39-m-frisina-chi-ci-sepa"
+    },
+    {
+      "title": "Tezè",
+      "id": "wish-sotto-la-tua-protezione-m-zambuto",
+      "code": "WL005",
+      "source": "sotto-la-tua-protezione-m-zambuto"
+    },
+    {
+      "title": "PACE SIA, PACE A VOI",
+      "id": "wish-pace-sia-pace-a-voi-gen-v-gen-r",
+      "code": "WL006",
+      "source": "pace-sia-pace-a-voi-gen-v-gen-r"
+    },
+    {
+      "title": "EMMANUEL",
+      "id": "wish-emmanuel",
+      "code": "WL007",
+      "source": "emmanuel"
+    },
+    {
+      "title": "AVE MARIA",
+      "id": "wish-ave-maria-m-balduzzi-c-casucci-verbum-panis",
+      "code": "WL008",
+      "source": "ave-maria-m-balduzzi-c-casucci-verbum-panis"
+    },
+    {
+      "title": "CANTIAMO TE",
+      "id": "wish-cantiamo-te",
+      "code": "WL009",
+      "source": "cantiamo-te"
+    },
+    {
+      "title": "CERCO LA TUA VOCE",
+      "id": "wish-cerco-la-tua-voce-gen-rosso",
+      "code": "WL010",
+      "source": "cerco-la-tua-voce-gen-rosso"
+    },
+    {
+      "title": "E’ BELLO LODARTI",
+      "id": "wish-e-bello-lodarti-gen-verde",
+      "code": "WL011",
+      "source": "e-bello-lodarti-gen-verde"
+    },
+    {
+      "title": "ECCO QUEL CHE ABBIAMO",
+      "id": "wish-ecco-quel-che-abbiamo-gen-v-in-do",
+      "code": "WL012",
+      "source": "ecco-quel-che-abbiamo-gen-v-in-do"
+    },
+    {
+      "title": "FEDE È",
+      "id": "wish-fede-e",
+      "code": "WL013",
+      "source": "fede-e"
+    },
+    {
+      "title": "FORZA VENITE GENTE",
+      "id": "wish-forza-venite-gente",
+      "code": "WL014",
+      "source": "forza-venite-gente"
+    },
+    {
+      "title": "FRATELLO SOLE SORELLA LUNA",
+      "id": "wish-fratello-sole-sorella-luna",
+      "code": "WL015",
+      "source": "fratello-sole-sorella-luna"
+    },
+    {
+      "title": "GRAZIE SIGNORE",
+      "id": "wish-grazie-signore",
+      "code": "WL016",
+      "source": "grazie-signore"
+    },
+    {
+      "title": "HOPE OF PEACE",
+      "id": "wish-hope-of-peace",
+      "code": "WL017",
+      "source": "hope-of-peace"
+    },
+    {
+      "title": "MADRE IO VORREI",
+      "id": "wish-madre-io-vorrei-pierangelo-sequeri-sequeri",
+      "code": "WL018",
+      "source": "madre-io-vorrei-pierangelo-sequeri"
+    },
+    {
+      "title": "MANI",
+      "id": "wish-mani",
+      "code": "WL019",
+      "source": "mani"
+    },
+    {
+      "title": "PREGHIERA SEMPLICE",
+      "id": "wish-preghiera-semplice",
+      "code": "WL020",
+      "source": "preghiera-semplice"
+    },
+    {
+      "title": "SANTA MARIA DEL CAMMINO",
+      "id": "wish-santa-maria-del-cammino",
+      "code": "WL021",
+      "source": "santa-maria-del-cammino"
+    },
+    {
+      "title": "SANTO",
+      "id": "wish-santo-osanna-nelle-altezze",
+      "code": "WL022",
+      "source": "santo-osanna-nelle-altezze"
+    },
+    {
+      "title": "UN’ALTRA UMANITÀ",
+      "id": "wish-un-altra-umanita",
+      "code": "WL023",
+      "source": "un-altra-umanita"
+    },
+    {
+      "title": "VORREI SAPERTI AMARE",
+      "id": "wish-vorrei-saperti-amare-come-ti-ama-dio",
+      "code": "WL024",
+      "source": "vorrei-saperti-amare-come-ti-ama-dio"
+    },
+    {
+      "title": "Ubi caritas",
+      "id": "taize-canon-1",
+      "code": "TZ01",
+      "source": "taize-canon-1"
+    },
+    {
+      "title": "Magnificat (Taizè)",
+      "id": "taize-canon-2",
+      "code": "TZ02",
+      "source": "taize-canon-2"
+    },
+    {
+      "title": "Laudate omnes gentes (Taizè)",
+      "id": "taize-canon-3",
+      "code": "TZ03",
+      "source": "taize-canon-3"
+    },
+    {
+      "title": "Adoramus te Domine",
+      "id": "taize-canon-4",
+      "code": "TZ04",
+      "source": "taize-canon-4"
+    },
+    {
+      "title": "Jubilate Deo",
+      "id": "taize-canon-5",
+      "code": "TZ05",
+      "source": "taize-canon-5"
+    },
+    {
+      "title": "Dona la pace (Taizè)",
+      "id": "taize-canon-6",
+      "code": "TZ06",
+      "source": "taize-canon-6"
+    },
+    {
+      "title": "Jésus le Christ",
+      "id": "taize-canon-7",
+      "code": "TZ07",
+      "source": "taize-canon-7"
+    },
+    {
+      "title": "Bless the Lord",
+      "id": "taize-canon-8",
+      "code": "TZ08",
+      "source": "taize-canon-8"
+    },
+    {
+      "title": "Misericordias Domini (Taizè)",
+      "id": "taize-canon-9",
+      "code": "TZ09",
+      "source": "taize-canon-9"
+    },
+    {
+      "title": "Il Signore è la mia forza (Taizè)",
+      "id": "taize-canon-10",
+      "code": "TZ10",
+      "source": "taize-canon-10"
+    },
+    {
+      "title": "Per crucem et passionem",
+      "id": "taize-canon-11",
+      "code": "TZ11",
+      "source": "taize-canon-11"
+    },
+    {
+      "title": "De noche iremos",
+      "id": "taize-canon-12",
+      "code": "TZ12",
+      "source": "taize-canon-12"
+    },
+    {
+      "title": "Nada te turbe (Taizè)",
+      "id": "taize-canon-13",
+      "code": "TZ13",
+      "source": "taize-canon-13"
+    },
+    {
+      "title": "Surrexit Christus",
+      "id": "taize-canon-14",
+      "code": "TZ14",
+      "source": "taize-canon-14"
+    }
+  ],
+  "notFound": [
+    {
+      "title": "Fede è: è cercare Colui che non conosci"
+    },
+    {
+      "title": "Senti il cuore della tua città"
+    },
+    {
+      "title": "L’anima mia magnifica il Signore"
+    },
+    {
+      "title": "Vorrei che le parole mutassero in preghiera"
+    },
+    {
+      "title": "L’eco torna d’antiche val - li,"
+    },
+    {
+      "title": "Tu che abiti al riparo del Signore"
+    },
+    {
+      "title": "Oltre le memorie del tempo che ho vissuto"
+    },
+    {
+      "title": "TI OFFRIAMO",
+      "firstLine": "Su questo altare"
+    }
+  ],
+  "skippedDuplicate": [
+    {
+      "title": "Ecco quel che abbiamo",
+      "reason": "già in catalogo-sl"
+    },
+    {
+      "title": "PACE SIA, PACE A VOI",
+      "reason": "già in catalogo-sl"
+    },
+    {
+      "title": "POPOLI TUTTI ACCLAMATE",
+      "reason": "già in catalogo-sl"
+    }
+  ],
+  "addedCount": 38,
+  "finalCount": 129
+}

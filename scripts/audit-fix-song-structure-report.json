@@ -1,0 +1,2753 @@
+{
+  "summary": {
+    "rebuilt": 64,
+    "cleaned": 3,
+    "protected": 3,
+    "issuesBefore": 59,
+    "issuesAfter": 0
+  },
+  "rebuildReport": [
+    {
+      "id": "longarone-io-ti-prendo-come-mia-sposa",
+      "source": "longarone",
+      "pairs": 9,
+      "lyrics": 9,
+      "action": "ricostruito"
+    },
+    {
+      "id": "longarone-note-di-luce",
+      "source": "protetto",
+      "pairs": 0,
+      "lyrics": 0,
+      "action": "protetto"
+    },
+    {
+      "id": "longarone-oggi-prendo-te",
+      "source": "—",
+      "pairs": 0,
+      "lyrics": 0,
+      "action": "invariato"
+    },
+    {
+      "id": "longarone-ogni-mia-parola",
+      "source": "longarone",
+      "pairs": 8,
+      "lyrics": 16,
+      "action": "ricostruito"
+    },
+    {
+      "id": "longarone-ora-e-tempo-di-gioia",
+      "source": "genrosso",
+      "pairs": 3,
+      "lyrics": 8,
+      "action": "ricostruito"
+    },
+    {
+      "id": "longarone-ora-so",
+      "source": "—",
+      "pairs": 0,
+      "lyrics": 0,
+      "action": "invariato"
+    },
+    {
+      "id": "longarone-padre-mio",
+      "source": "longarone",
+      "pairs": 4,
+      "lyrics": 4,
+      "action": "ricostruito"
+    },
+    {
+      "id": "longarone-pane-del-cielo",
+      "source": "seminario",
+      "pairs": 15,
+      "lyrics": 21,
+      "action": "ricostruito"
+    },
+    {
+      "id": "longarone-quale-gioia",
+      "source": "—",
+      "pairs": 0,
+      "lyrics": 0,
+      "action": "invariato"
+    },
+    {
+      "id": "longarone-quando-bussero",
+      "source": "longarone",
+      "pairs": 9,
+      "lyrics": 27,
+      "action": "ricostruito"
+    },
+    {
+      "id": "longarone-resta-qui-con-noi",
+      "source": "seminario",
+      "pairs": 20,
+      "lyrics": 28,
+      "action": "ricostruito"
+    },
+    {
+      "id": "longarone-risuscito-alleluia",
+      "source": "—",
+      "pairs": 0,
+      "lyrics": 0,
+      "action": "invariato"
+    },
+    {
+      "id": "longarone-san-francesco",
+      "source": "—",
+      "pairs": 0,
+      "lyrics": 0,
+      "action": "invariato"
+    },
+    {
+      "id": "longarone-santo",
+      "source": "—",
+      "pairs": 0,
+      "lyrics": 0,
+      "action": "invariato"
+    },
+    {
+      "id": "longarone-samuel",
+      "source": "longarone",
+      "pairs": 5,
+      "lyrics": 5,
+      "action": "ricostruito"
+    },
+    {
+      "id": "longarone-se-mi-accogli",
+      "source": "—",
+      "pairs": 0,
+      "lyrics": 0,
+      "action": "clean-only:doppione accordo rimosso,doppione accordo rimosso,doppione accordo rimosso,doppione accordo rimosso"
+    },
+    {
+      "id": "longarone-segni-nuovi",
+      "source": "longarone",
+      "pairs": 9,
+      "lyrics": 10,
+      "action": "ricostruito"
+    },
+    {
+      "id": "longarone-sei-solo-tu",
+      "source": "—",
+      "pairs": 0,
+      "lyrics": 0,
+      "action": "invariato"
+    },
+    {
+      "id": "longarone-senza-frontiere",
+      "source": "—",
+      "pairs": 0,
+      "lyrics": 0,
+      "action": "invariato"
+    },
+    {
+      "id": "longarone-servo-per-amore",
+      "source": "seminario",
+      "pairs": 4,
+      "lyrics": 4,
+      "action": "ricostruito"
+    },
+    {
+      "id": "longarone-sono-grazie",
+      "source": "—",
+      "pairs": 0,
+      "lyrics": 0,
+      "action": "invariato"
+    },
+    {
+      "id": "longarone-su-ali-d-aquila",
+      "source": "seminario",
+      "pairs": 5,
+      "lyrics": 13,
+      "action": "ricostruito"
+    },
+    {
+      "id": "longarone-symbolum-77",
+      "source": "—",
+      "pairs": 0,
+      "lyrics": 0,
+      "action": "invariato"
+    },
+    {
+      "id": "longarone-symbolum-80",
+      "source": "seminario",
+      "pairs": 8,
+      "lyrics": 8,
+      "action": "ricostruito"
+    },
+    {
+      "id": "longarone-te-al-centro-del-mio-cuore",
+      "source": "seminario",
+      "pairs": 19,
+      "lyrics": 19,
+      "action": "ricostruito"
+    },
+    {
+      "id": "longarone-tu-sei",
+      "source": "longarone",
+      "pairs": 5,
+      "lyrics": 5,
+      "action": "ricostruito"
+    },
+    {
+      "id": "longarone-tu-il-mio-rifugio-dio",
+      "source": "—",
+      "pairs": 0,
+      "lyrics": 0,
+      "action": "invariato"
+    },
+    {
+      "id": "longarone-un-cantico-nuovo",
+      "source": "longarone",
+      "pairs": 10,
+      "lyrics": 12,
+      "action": "ricostruito"
+    },
+    {
+      "id": "longarone-venite-alla-festa",
+      "source": "—",
+      "pairs": 0,
+      "lyrics": 0,
+      "action": "invariato"
+    },
+    {
+      "id": "longarone-vieni-e-seguimi",
+      "source": "—",
+      "pairs": 0,
+      "lyrics": 0,
+      "action": "invariato"
+    },
+    {
+      "id": "longarone-vieni-insieme-a-me",
+      "source": "—",
+      "pairs": 0,
+      "lyrics": 0,
+      "action": "invariato"
+    },
+    {
+      "id": "longarone-insieme",
+      "source": "—",
+      "pairs": 0,
+      "lyrics": 0,
+      "action": "invariato"
+    },
+    {
+      "id": "longarone-vivere-la-vita",
+      "source": "seminario",
+      "pairs": 11,
+      "lyrics": 11,
+      "action": "ricostruito"
+    },
+    {
+      "id": "longarone-vocazione",
+      "source": "longarone",
+      "pairs": 9,
+      "lyrics": 15,
+      "action": "ricostruito"
+    },
+    {
+      "id": "longarone-signore-pieta",
+      "source": "—",
+      "pairs": 0,
+      "lyrics": 0,
+      "action": "invariato"
+    },
+    {
+      "id": "longarone-amen-u-s-a",
+      "source": "—",
+      "pairs": 0,
+      "lyrics": 0,
+      "action": "invariato"
+    },
+    {
+      "id": "longarone-santo-s-gregorio",
+      "source": "—",
+      "pairs": 0,
+      "lyrics": 0,
+      "action": "clean-only:doppione accordo rimosso,doppione accordo rimosso,doppione accordo rimosso,doppione accordo rimosso,doppione accordo rimosso,doppione accordo rimosso,doppione accordo rimosso,doppione accordo rimosso"
+    },
+    {
+      "id": "longarone-non-fermarti-ora",
+      "source": "—",
+      "pairs": 0,
+      "lyrics": 0,
+      "action": "invariato"
+    },
+    {
+      "id": "longarone-tu-sia-benedetta",
+      "source": "—",
+      "pairs": 0,
+      "lyrics": 0,
+      "action": "invariato"
+    },
+    {
+      "id": "longarone-salve-regina",
+      "source": "seminario",
+      "pairs": 10,
+      "lyrics": 13,
+      "action": "ricostruito"
+    },
+    {
+      "id": "longarone-benedici",
+      "source": "—",
+      "pairs": 0,
+      "lyrics": 0,
+      "action": "invariato"
+    },
+    {
+      "id": "longarone-mia-forza-e-mio-canto",
+      "source": "longarone",
+      "pairs": 4,
+      "lyrics": 4,
+      "action": "ricostruito"
+    },
+    {
+      "id": "longarone-astro-del-ciel",
+      "source": "—",
+      "pairs": 0,
+      "lyrics": 0,
+      "action": "invariato"
+    },
+    {
+      "id": "longarone-tutto-il-mio-amore",
+      "source": "—",
+      "pairs": 0,
+      "lyrics": 0,
+      "action": "invariato"
+    },
+    {
+      "id": "longarone-credo-in-te",
+      "source": "—",
+      "pairs": 0,
+      "lyrics": 0,
+      "action": "invariato"
+    },
+    {
+      "id": "seminario-santo-gen-rosso",
+      "source": "—",
+      "pairs": 0,
+      "lyrics": 0,
+      "action": "invariato"
+    },
+    {
+      "id": "seminario-santo-gen-verde",
+      "source": "—",
+      "pairs": 0,
+      "lyrics": 0,
+      "action": "invariato"
+    },
+    {
+      "id": "seminario-santo-bonfitto",
+      "source": "—",
+      "pairs": 0,
+      "lyrics": 0,
+      "action": "invariato"
+    },
+    {
+      "id": "seminario-santo-rock",
+      "source": "—",
+      "pairs": 0,
+      "lyrics": 0,
+      "action": "invariato"
+    },
+    {
+      "id": "seminario-santo-macchetta",
+      "source": "—",
+      "pairs": 0,
+      "lyrics": 0,
+      "action": "invariato"
+    },
+    {
+      "id": "seminario-alleluia-mirco-caldart",
+      "source": "—",
+      "pairs": 0,
+      "lyrics": 0,
+      "action": "invariato"
+    },
+    {
+      "id": "seminario-alleluia-varnava-costa",
+      "source": "seminario",
+      "pairs": 5,
+      "lyrics": 5,
+      "action": "ricostruito"
+    },
+    {
+      "id": "seminario-alleluia-e-risorto",
+      "source": "seminario",
+      "pairs": 7,
+      "lyrics": 11,
+      "action": "ricostruito"
+    },
+    {
+      "id": "seminario-alleluia-gesu-e-il-re",
+      "source": "seminario",
+      "pairs": 6,
+      "lyrics": 12,
+      "action": "ricostruito"
+    },
+    {
+      "id": "seminario-alleluia-la-tua-parola-signor",
+      "source": "seminario",
+      "pairs": 3,
+      "lyrics": 9,
+      "action": "ricostruito"
+    },
+    {
+      "id": "seminario-alleluia-la-nostra-festa",
+      "source": "seminario",
+      "pairs": 6,
+      "lyrics": 6,
+      "action": "ricostruito"
+    },
+    {
+      "id": "seminario-alleluia-ed-oggi-ancora",
+      "source": "—",
+      "pairs": 0,
+      "lyrics": 0,
+      "action": "invariato"
+    },
+    {
+      "id": "seminario-alzati-e-risplendi",
+      "source": "seminario",
+      "pairs": 8,
+      "lyrics": 8,
+      "action": "ricostruito"
+    },
+    {
+      "id": "seminario-andate-per-le-strade",
+      "source": "seminario",
+      "pairs": 7,
+      "lyrics": 9,
+      "action": "ricostruito"
+    },
+    {
+      "id": "seminario-benedetto-sei-tu",
+      "source": "seminario",
+      "pairs": 6,
+      "lyrics": 6,
+      "action": "ricostruito"
+    },
+    {
+      "id": "seminario-colori",
+      "source": "seminario",
+      "pairs": 4,
+      "lyrics": 19,
+      "action": "ricostruito"
+    },
+    {
+      "id": "seminario-come-e-grande",
+      "source": "seminario",
+      "pairs": 4,
+      "lyrics": 16,
+      "action": "ricostruito"
+    },
+    {
+      "id": "seminario-come-il-fiume",
+      "source": "seminario",
+      "pairs": 4,
+      "lyrics": 8,
+      "action": "ricostruito"
+    },
+    {
+      "id": "seminario-come-maria",
+      "source": "seminario",
+      "pairs": 10,
+      "lyrics": 13,
+      "action": "ricostruito"
+    },
+    {
+      "id": "seminario-dolce-sentire",
+      "source": "—",
+      "pairs": 0,
+      "lyrics": 0,
+      "action": "invariato"
+    },
+    {
+      "id": "seminario-e-bello-andar",
+      "source": "seminario",
+      "pairs": 7,
+      "lyrics": 7,
+      "action": "ricostruito"
+    },
+    {
+      "id": "seminario-gesu-per-le-strade",
+      "source": "seminario",
+      "pairs": 4,
+      "lyrics": 16,
+      "action": "ricostruito"
+    },
+    {
+      "id": "seminario-giovane-donna",
+      "source": "seminario",
+      "pairs": 5,
+      "lyrics": 13,
+      "action": "ricostruito"
+    },
+    {
+      "id": "seminario-gloria",
+      "source": "seminario",
+      "pairs": 16,
+      "lyrics": 16,
+      "action": "ricostruito"
+    },
+    {
+      "id": "seminario-grandi-cose",
+      "source": "seminario",
+      "pairs": 4,
+      "lyrics": 4,
+      "action": "ricostruito"
+    },
+    {
+      "id": "seminario-ho-abbandonato",
+      "source": "—",
+      "pairs": 0,
+      "lyrics": 0,
+      "action": "invariato"
+    },
+    {
+      "id": "seminario-io-lo-so-signore",
+      "source": "—",
+      "pairs": 0,
+      "lyrics": 0,
+      "action": "invariato"
+    },
+    {
+      "id": "seminario-io-ti-offro",
+      "source": "seminario",
+      "pairs": 8,
+      "lyrics": 8,
+      "action": "ricostruito"
+    },
+    {
+      "id": "seminario-lascia-che",
+      "source": "seminario",
+      "pairs": 10,
+      "lyrics": 14,
+      "action": "ricostruito"
+    },
+    {
+      "id": "seminario-laudato-si",
+      "source": "seminario",
+      "pairs": 4,
+      "lyrics": 20,
+      "action": "ricostruito"
+    },
+    {
+      "id": "seminario-laudato-sii",
+      "source": "seminario",
+      "pairs": 4,
+      "lyrics": 20,
+      "action": "ricostruito"
+    },
+    {
+      "id": "seminario-ma-il-vostro-posto",
+      "source": "—",
+      "pairs": 0,
+      "lyrics": 0,
+      "action": "invariato"
+    },
+    {
+      "id": "seminario-mio-signor-che-mattino",
+      "source": "seminario",
+      "pairs": 5,
+      "lyrics": 13,
+      "action": "ricostruito"
+    },
+    {
+      "id": "seminario-osanna-eh",
+      "source": "—",
+      "pairs": 0,
+      "lyrics": 0,
+      "action": "invariato"
+    },
+    {
+      "id": "seminario-risurrezione",
+      "source": "—",
+      "pairs": 0,
+      "lyrics": 0,
+      "action": "invariato"
+    },
+    {
+      "id": "seminario-san-damiano",
+      "source": "—",
+      "pairs": 0,
+      "lyrics": 0,
+      "action": "invariato"
+    },
+    {
+      "id": "seminario-siamo-arrivati",
+      "source": "seminario",
+      "pairs": 8,
+      "lyrics": 16,
+      "action": "ricostruito"
+    },
+    {
+      "id": "seminario-signore-da-chi-andremo",
+      "source": "seminario",
+      "pairs": 7,
+      "lyrics": 15,
+      "action": "ricostruito"
+    },
+    {
+      "id": "seminario-tutte-le-promesse",
+      "source": "—",
+      "pairs": 0,
+      "lyrics": 0,
+      "action": "invariato"
+    },
+    {
+      "id": "seminario-adesso-tu-sei-qui",
+      "source": "—",
+      "pairs": 0,
+      "lyrics": 0,
+      "action": "invariato"
+    },
+    {
+      "id": "seminario-va-per-le-vie-del-mondo",
+      "source": "seminario",
+      "pairs": 5,
+      "lyrics": 11,
+      "action": "ricostruito"
+    },
+    {
+      "id": "seminario-riuniti-dalla-tua-parola",
+      "source": "—",
+      "pairs": 0,
+      "lyrics": 0,
+      "action": "invariato"
+    },
+    {
+      "id": "atteso-l-atteso",
+      "source": "protetto",
+      "pairs": 0,
+      "lyrics": 0,
+      "action": "protetto"
+    },
+    {
+      "id": "wish-popoli-tutti-acclamate-in-la-sl-98-d-zschech-rns-eterna-e-la-sua-miseri",
+      "source": "—",
+      "pairs": 0,
+      "lyrics": 0,
+      "action": "invariato"
+    },
+    {
+      "id": "wish-dall-aurora-al-tramonto-in-si",
+      "source": "—",
+      "pairs": 0,
+      "lyrics": 0,
+      "action": "invariato"
+    },
+    {
+      "id": "wish-verbum-panis-m-balduzzi-c-casucci",
+      "source": "—",
+      "pairs": 0,
+      "lyrics": 0,
+      "action": "invariato"
+    },
+    {
+      "id": "wish-chi-ci-separera-rm-8-31-39-m-frisina-chi-ci-separera-dall-amore-",
+      "source": "indice2007",
+      "pairs": 4,
+      "lyrics": 4,
+      "action": "ricostruito"
+    },
+    {
+      "id": "wish-pace-sia-pace-a-voi-gen-v-gen-r",
+      "source": "indice2007",
+      "pairs": 12,
+      "lyrics": 16,
+      "action": "ricostruito"
+    },
+    {
+      "id": "wish-emmanuel",
+      "source": "indice2007",
+      "pairs": 7,
+      "lyrics": 15,
+      "action": "ricostruito"
+    },
+    {
+      "id": "wish-ave-maria-m-balduzzi-c-casucci-verbum-panis",
+      "source": "—",
+      "pairs": 0,
+      "lyrics": 0,
+      "action": "invariato"
+    },
+    {
+      "id": "wish-cantiamo-te",
+      "source": "—",
+      "pairs": 0,
+      "lyrics": 0,
+      "action": "invariato"
+    },
+    {
+      "id": "wish-cerco-la-tua-voce-gen-rosso",
+      "source": "—",
+      "pairs": 0,
+      "lyrics": 0,
+      "action": "invariato"
+    },
+    {
+      "id": "wish-e-bello-lodarti-gen-verde",
+      "source": "—",
+      "pairs": 0,
+      "lyrics": 0,
+      "action": "invariato"
+    },
+    {
+      "id": "wish-ecco-quel-che-abbiamo-gen-v-in-do",
+      "source": "—",
+      "pairs": 0,
+      "lyrics": 0,
+      "action": "invariato"
+    },
+    {
+      "id": "wish-fede-e",
+      "source": "—",
+      "pairs": 0,
+      "lyrics": 0,
+      "action": "invariato"
+    },
+    {
+      "id": "wish-forza-venite-gente",
+      "source": "—",
+      "pairs": 0,
+      "lyrics": 0,
+      "action": "invariato"
+    },
+    {
+      "id": "wish-fratello-sole-sorella-luna",
+      "source": "—",
+      "pairs": 0,
+      "lyrics": 0,
+      "action": "invariato"
+    },
+    {
+      "id": "wish-grazie-signore",
+      "source": "—",
+      "pairs": 0,
+      "lyrics": 0,
+      "action": "invariato"
+    },
+    {
+      "id": "wish-hope-of-peace",
+      "source": "—",
+      "pairs": 0,
+      "lyrics": 0,
+      "action": "invariato"
+    },
+    {
+      "id": "wish-madre-io-vorrei-pierangelo-sequeri-sequeri",
+      "source": "—",
+      "pairs": 0,
+      "lyrics": 0,
+      "action": "invariato"
+    },
+    {
+      "id": "wish-preghiera-semplice",
+      "source": "—",
+      "pairs": 0,
+      "lyrics": 0,
+      "action": "invariato"
+    },
+    {
+      "id": "wish-santa-maria-del-cammino",
+      "source": "—",
+      "pairs": 0,
+      "lyrics": 0,
+      "action": "invariato"
+    },
+    {
+      "id": "wish-santo-osanna-nelle-altezze",
+      "source": "—",
+      "pairs": 0,
+      "lyrics": 0,
+      "action": "invariato"
+    },
+    {
+      "id": "wish-un-altra-umanita",
+      "source": "—",
+      "pairs": 0,
+      "lyrics": 0,
+      "action": "invariato"
+    },
+    {
+      "id": "wish-vorrei-saperti-amare-come-ti-ama-dio",
+      "source": "—",
+      "pairs": 0,
+      "lyrics": 0,
+      "action": "invariato"
+    },
+    {
+      "id": "taize-canon-1",
+      "source": "—",
+      "pairs": 0,
+      "lyrics": 0,
+      "action": "invariato"
+    },
+    {
+      "id": "taize-canon-2",
+      "source": "—",
+      "pairs": 0,
+      "lyrics": 0,
+      "action": "invariato"
+    },
+    {
+      "id": "taize-canon-3",
+      "source": "—",
+      "pairs": 0,
+      "lyrics": 0,
+      "action": "invariato"
+    },
+    {
+      "id": "taize-canon-4",
+      "source": "—",
+      "pairs": 0,
+      "lyrics": 0,
+      "action": "invariato"
+    },
+    {
+      "id": "taize-canon-5",
+      "source": "—",
+      "pairs": 0,
+      "lyrics": 0,
+      "action": "invariato"
+    },
+    {
+      "id": "taize-canon-6",
+      "source": "—",
+      "pairs": 0,
+      "lyrics": 0,
+      "action": "invariato"
+    },
+    {
+      "id": "taize-canon-7",
+      "source": "—",
+      "pairs": 0,
+      "lyrics": 0,
+      "action": "invariato"
+    },
+    {
+      "id": "taize-canon-8",
+      "source": "—",
+      "pairs": 0,
+      "lyrics": 0,
+      "action": "invariato"
+    },
+    {
+      "id": "taize-canon-9",
+      "source": "—",
+      "pairs": 0,
+      "lyrics": 0,
+      "action": "invariato"
+    },
+    {
+      "id": "taize-canon-10",
+      "source": "—",
+      "pairs": 0,
+      "lyrics": 0,
+      "action": "invariato"
+    },
+    {
+      "id": "taize-canon-11",
+      "source": "—",
+      "pairs": 0,
+      "lyrics": 0,
+      "action": "invariato"
+    },
+    {
+      "id": "taize-canon-12",
+      "source": "—",
+      "pairs": 0,
+      "lyrics": 0,
+      "action": "invariato"
+    },
+    {
+      "id": "taize-canon-13",
+      "source": "—",
+      "pairs": 0,
+      "lyrics": 0,
+      "action": "invariato"
+    },
+    {
+      "id": "taize-canon-14",
+      "source": "—",
+      "pairs": 0,
+      "lyrics": 0,
+      "action": "invariato"
+    },
+    {
+      "id": "wish-amo-il-signore-perche-ascolta-in-mi",
+      "source": "—",
+      "pairs": 0,
+      "lyrics": 0,
+      "action": "invariato"
+    },
+    {
+      "id": "wish-vieni-vieni-spirito-d-amore",
+      "source": "—",
+      "pairs": 0,
+      "lyrics": 0,
+      "action": "invariato"
+    },
+    {
+      "id": "wish-su-questo-altare",
+      "source": "—",
+      "pairs": 0,
+      "lyrics": 0,
+      "action": "invariato"
+    },
+    {
+      "id": "wish-bonum-est-taize",
+      "source": "—",
+      "pairs": 0,
+      "lyrics": 0,
+      "action": "invariato"
+    },
+    {
+      "id": "wish-insieme-e-piu-bello",
+      "source": "—",
+      "pairs": 0,
+      "lyrics": 0,
+      "action": "invariato"
+    },
+    {
+      "id": "wish-ave-maria-di-lourdes",
+      "source": "—",
+      "pairs": 0,
+      "lyrics": 0,
+      "action": "invariato"
+    },
+    {
+      "id": "wish-benedici-o-signore",
+      "source": "—",
+      "pairs": 0,
+      "lyrics": 0,
+      "action": "invariato"
+    },
+    {
+      "id": "loreto-accogli-i-nostri-doni-f-buttazzo",
+      "source": "—",
+      "pairs": 0,
+      "lyrics": 0,
+      "action": "invariato"
+    },
+    {
+      "id": "loreto-alleluia-canto-per-cristo-taize",
+      "source": "seminario",
+      "pairs": 6,
+      "lyrics": 14,
+      "action": "ricostruito"
+    },
+    {
+      "id": "loreto-alleluia-chi-ascolta-f-buttazzo",
+      "source": "—",
+      "pairs": 0,
+      "lyrics": 0,
+      "action": "invariato"
+    },
+    {
+      "id": "loreto-alleluia-oh-madagascar",
+      "source": "—",
+      "pairs": 0,
+      "lyrics": 0,
+      "action": "invariato"
+    },
+    {
+      "id": "loreto-alleluia-con-la-voce-e-con-il-cuore",
+      "source": "—",
+      "pairs": 0,
+      "lyrics": 0,
+      "action": "invariato"
+    },
+    {
+      "id": "loreto-alleluia-passeranno-i-cieli-p-sequeri",
+      "source": "—",
+      "pairs": 0,
+      "lyrics": 0,
+      "action": "invariato"
+    },
+    {
+      "id": "loreto-alleluia-servire-e-canto-scout",
+      "source": "—",
+      "pairs": 0,
+      "lyrics": 0,
+      "action": "invariato"
+    },
+    {
+      "id": "loreto-alleluia-celtico-f-o-carroll",
+      "source": "—",
+      "pairs": 0,
+      "lyrics": 0,
+      "action": "invariato"
+    },
+    {
+      "id": "loreto-alleluia-lode-cosmica-s-puri",
+      "source": "—",
+      "pairs": 0,
+      "lyrics": 0,
+      "action": "invariato"
+    },
+    {
+      "id": "loreto-alleluia-questa-tua-parola",
+      "source": "—",
+      "pairs": 0,
+      "lyrics": 0,
+      "action": "invariato"
+    },
+    {
+      "id": "loreto-alleluia-vieni-signore-f-buttazzo",
+      "source": "—",
+      "pairs": 0,
+      "lyrics": 0,
+      "action": "invariato"
+    },
+    {
+      "id": "loreto-alla-trinita-r-ottone",
+      "source": "—",
+      "pairs": 0,
+      "lyrics": 0,
+      "action": "invariato"
+    },
+    {
+      "id": "loreto-altissimo-p-spoladore",
+      "source": "—",
+      "pairs": 0,
+      "lyrics": 0,
+      "action": "invariato"
+    },
+    {
+      "id": "loreto-amo-s-fioravanti",
+      "source": "—",
+      "pairs": 0,
+      "lyrics": 0,
+      "action": "invariato"
+    },
+    {
+      "id": "loreto-antica-eterna-danza-gen-verde",
+      "source": "—",
+      "pairs": 0,
+      "lyrics": 0,
+      "action": "invariato"
+    },
+    {
+      "id": "loreto-beati-voi-insieme-nella-gioia-canto-salesiano",
+      "source": "—",
+      "pairs": 0,
+      "lyrics": 0,
+      "action": "invariato"
+    },
+    {
+      "id": "loreto-camminero-a-marani-gen-rosso",
+      "source": "—",
+      "pairs": 0,
+      "lyrics": 0,
+      "action": "invariato"
+    },
+    {
+      "id": "loreto-canto-dei-tre-giovani-rns",
+      "source": "—",
+      "pairs": 0,
+      "lyrics": 0,
+      "action": "invariato"
+    },
+    {
+      "id": "loreto-credo-in-te-m-frisina",
+      "source": "—",
+      "pairs": 0,
+      "lyrics": 0,
+      "action": "clean-only:doppione accordo rimosso,doppione accordo rimosso,doppione accordo rimosso,doppione accordo rimosso,doppione accordo rimosso,doppione accordo rimosso,doppione accordo rimosso,doppione accordo rimosso,doppione accordo rimosso,doppione accordo rimosso,doppione accordo rimosso"
+    },
+    {
+      "id": "loreto-danza-la-vita-canto-scout",
+      "source": "indice2007",
+      "pairs": 5,
+      "lyrics": 5,
+      "action": "ricostruito"
+    },
+    {
+      "id": "loreto-fin-dove-r-ottone",
+      "source": "—",
+      "pairs": 0,
+      "lyrics": 0,
+      "action": "invariato"
+    },
+    {
+      "id": "loreto-frutto-della-nostra-terra-f-buttazzo",
+      "source": "—",
+      "pairs": 0,
+      "lyrics": 0,
+      "action": "invariato"
+    },
+    {
+      "id": "loreto-gloria-l-mariano",
+      "source": "seminario",
+      "pairs": 16,
+      "lyrics": 16,
+      "action": "ricostruito"
+    },
+    {
+      "id": "loreto-gloria-f-buttazzo",
+      "source": "seminario",
+      "pairs": 16,
+      "lyrics": 16,
+      "action": "ricostruito"
+    },
+    {
+      "id": "loreto-gloria-alla-tua-festa-f-buttazzo",
+      "source": "—",
+      "pairs": 0,
+      "lyrics": 0,
+      "action": "invariato"
+    },
+    {
+      "id": "loreto-i-cieli-narrano-m-frisina",
+      "source": "—",
+      "pairs": 0,
+      "lyrics": 0,
+      "action": "invariato"
+    },
+    {
+      "id": "loreto-il-canto-della-creazione-g-cento",
+      "source": "—",
+      "pairs": 0,
+      "lyrics": 0,
+      "action": "invariato"
+    },
+    {
+      "id": "loreto-il-canto-dell-amore-fra-federico-russo",
+      "source": "—",
+      "pairs": 0,
+      "lyrics": 0,
+      "action": "invariato"
+    },
+    {
+      "id": "loreto-il-disegno-a-marani",
+      "source": "seminario",
+      "pairs": 6,
+      "lyrics": 18,
+      "action": "ricostruito"
+    },
+    {
+      "id": "loreto-il-miracolo-del-pane-gen-verde",
+      "source": "—",
+      "pairs": 0,
+      "lyrics": 0,
+      "action": "invariato"
+    },
+    {
+      "id": "loreto-il-signore-e-il-mio-pastore-d-m-turoldo-b-de-mar",
+      "source": "—",
+      "pairs": 0,
+      "lyrics": 0,
+      "action": "invariato"
+    },
+    {
+      "id": "loreto-la-mia-anima-canta-gen-verde",
+      "source": "—",
+      "pairs": 0,
+      "lyrics": 0,
+      "action": "invariato"
+    },
+    {
+      "id": "loreto-la-preghiera-di-gesu-e-la-nostra-g-castiglia",
+      "source": "—",
+      "pairs": 0,
+      "lyrics": 0,
+      "action": "invariato"
+    },
+    {
+      "id": "loreto-le-tue-meraviglie-m-balduzzi-c-casucci",
+      "source": "indice2007",
+      "pairs": 13,
+      "lyrics": 18,
+      "action": "ricostruito"
+    },
+    {
+      "id": "loreto-musica-di-festa-gen-rosso",
+      "source": "—",
+      "pairs": 0,
+      "lyrics": 0,
+      "action": "invariato"
+    },
+    {
+      "id": "loreto-nel-tuo-silenzio-gen-verde",
+      "source": "—",
+      "pairs": 0,
+      "lyrics": 0,
+      "action": "invariato"
+    },
+    {
+      "id": "loreto-oltre-la-memoria-symbolum-80",
+      "source": "longarone",
+      "pairs": 11,
+      "lyrics": 12,
+      "action": "ricostruito"
+    },
+    {
+      "id": "loreto-lode-e-gloria-p-spoladore",
+      "source": "—",
+      "pairs": 0,
+      "lyrics": 0,
+      "action": "invariato"
+    },
+    {
+      "id": "loreto-offertorio-stasera-sono-a-mani-vuote",
+      "source": "—",
+      "pairs": 0,
+      "lyrics": 0,
+      "action": "invariato"
+    },
+    {
+      "id": "loreto-noi-veniamo-a-te-f-buttazzo",
+      "source": "—",
+      "pairs": 0,
+      "lyrics": 0,
+      "action": "invariato"
+    },
+    {
+      "id": "loreto-padre-nostro-b-tormen",
+      "source": "longarone",
+      "pairs": 5,
+      "lyrics": 12,
+      "action": "ricostruito"
+    },
+    {
+      "id": "loreto-rallegriamoci-auricchio-et-al",
+      "source": "indice2007",
+      "pairs": 12,
+      "lyrics": 12,
+      "action": "ricostruito"
+    },
+    {
+      "id": "loreto-perche-tu-sei-con-me-gen-verde",
+      "source": "indice2007",
+      "pairs": 5,
+      "lyrics": 11,
+      "action": "ricostruito"
+    },
+    {
+      "id": "loreto-popoli-tutti-rns",
+      "source": "—",
+      "pairs": 0,
+      "lyrics": 0,
+      "action": "invariato"
+    },
+    {
+      "id": "loreto-ti-seguiro-m-frisina",
+      "source": "—",
+      "pairs": 0,
+      "lyrics": 0,
+      "action": "invariato"
+    },
+    {
+      "id": "loreto-quello-che-abbiamo-udito-f-buttazzo",
+      "source": "—",
+      "pairs": 0,
+      "lyrics": 0,
+      "action": "invariato"
+    },
+    {
+      "id": "loreto-resta-accanto-a-me-gen-verde",
+      "source": "—",
+      "pairs": 0,
+      "lyrics": 0,
+      "action": "invariato"
+    },
+    {
+      "id": "loreto-santo-dio-del-cielo",
+      "source": "—",
+      "pairs": 0,
+      "lyrics": 0,
+      "action": "invariato"
+    },
+    {
+      "id": "loreto-santo-osanna-eh",
+      "source": "—",
+      "pairs": 0,
+      "lyrics": 0,
+      "action": "invariato"
+    },
+    {
+      "id": "loreto-santo-d-ricci",
+      "source": "—",
+      "pairs": 0,
+      "lyrics": 0,
+      "action": "invariato"
+    },
+    {
+      "id": "loreto-segni-del-tuo-amore",
+      "source": "indice2007",
+      "pairs": 9,
+      "lyrics": 13,
+      "action": "ricostruito"
+    },
+    {
+      "id": "loreto-servire-e-regnare-gen-verde",
+      "source": "—",
+      "pairs": 0,
+      "lyrics": 0,
+      "action": "invariato"
+    },
+    {
+      "id": "loreto-signore-tu-sei-nostro-amico",
+      "source": "—",
+      "pairs": 0,
+      "lyrics": 0,
+      "action": "invariato"
+    },
+    {
+      "id": "loreto-sono-qui-a-lodarti-rns",
+      "source": "—",
+      "pairs": 0,
+      "lyrics": 0,
+      "action": "invariato"
+    },
+    {
+      "id": "loreto-spirito-di-dio-rns",
+      "source": "—",
+      "pairs": 0,
+      "lyrics": 0,
+      "action": "invariato"
+    },
+    {
+      "id": "loreto-ti-offriamo-signore-p-spoladore",
+      "source": "—",
+      "pairs": 0,
+      "lyrics": 0,
+      "action": "invariato"
+    },
+    {
+      "id": "loreto-ti-ringrazio-amatevi-l-un-l-altro",
+      "source": "seminario",
+      "pairs": 7,
+      "lyrics": 7,
+      "action": "ricostruito"
+    },
+    {
+      "id": "loreto-vieni-spirito-forza-dall-alto-rns",
+      "source": "—",
+      "pairs": 0,
+      "lyrics": 0,
+      "action": "invariato"
+    },
+    {
+      "id": "loreto-voglio-cantare-al-signor",
+      "source": "indice2007",
+      "pairs": 6,
+      "lyrics": 9,
+      "action": "ricostruito"
+    },
+    {
+      "id": "loreto-voi-siete-di-dio-m-balduzzi",
+      "source": "indice2007",
+      "pairs": 17,
+      "lyrics": 21,
+      "action": "ricostruito"
+    },
+    {
+      "id": "loreto-beato-il-cuore-che-perdona-inno-gmg-2016",
+      "source": "—",
+      "pairs": 0,
+      "lyrics": 0,
+      "action": "invariato"
+    },
+    {
+      "id": "loreto-camminando-verso-te-r-ottone",
+      "source": "—",
+      "pairs": 0,
+      "lyrics": 0,
+      "action": "invariato"
+    },
+    {
+      "id": "loreto-come-fuoco-vivo-gen-rosso-verde",
+      "source": "indice2007",
+      "pairs": 4,
+      "lyrics": 4,
+      "action": "ricostruito"
+    },
+    {
+      "id": "loreto-devo-dire-che",
+      "source": "—",
+      "pairs": 0,
+      "lyrics": 0,
+      "action": "invariato"
+    },
+    {
+      "id": "loreto-il-segreto-del-giorno-t-zampieri-m-nicolini",
+      "source": "—",
+      "pairs": 0,
+      "lyrics": 0,
+      "action": "invariato"
+    },
+    {
+      "id": "loreto-la-gioia",
+      "source": "—",
+      "pairs": 0,
+      "lyrics": 0,
+      "action": "invariato"
+    },
+    {
+      "id": "loreto-la-legge-della-vita",
+      "source": "—",
+      "pairs": 0,
+      "lyrics": 0,
+      "action": "invariato"
+    },
+    {
+      "id": "loreto-lodi-di-dio-altissimo-s-n",
+      "source": "indice2007",
+      "pairs": 4,
+      "lyrics": 4,
+      "action": "ricostruito"
+    },
+    {
+      "id": "loreto-luce-che-sorgi-nella-notte-f-buttazzo",
+      "source": "indice2007",
+      "pairs": 7,
+      "lyrics": 9,
+      "action": "ricostruito"
+    },
+    {
+      "id": "loreto-l-unico-maestro-m-civico",
+      "source": "—",
+      "pairs": 0,
+      "lyrics": 0,
+      "action": "invariato"
+    },
+    {
+      "id": "loreto-mani-f-colombo",
+      "source": "—",
+      "pairs": 0,
+      "lyrics": 0,
+      "action": "invariato"
+    },
+    {
+      "id": "loreto-tui-amoris-ignem-taize",
+      "source": "—",
+      "pairs": 0,
+      "lyrics": 0,
+      "action": "invariato"
+    },
+    {
+      "id": "loreto-tutto-cantera-c-ambrosini",
+      "source": "—",
+      "pairs": 0,
+      "lyrics": 0,
+      "action": "invariato"
+    },
+    {
+      "id": "loreto-una-preghiera-t-zampieri",
+      "source": "—",
+      "pairs": 0,
+      "lyrics": 0,
+      "action": "invariato"
+    },
+    {
+      "id": "loreto-vieni-nasci-ancora-d-ricci",
+      "source": "—",
+      "pairs": 0,
+      "lyrics": 0,
+      "action": "invariato"
+    },
+    {
+      "id": "loreto-vieni-s-spirito-p-sequeri",
+      "source": "—",
+      "pairs": 0,
+      "lyrics": 0,
+      "action": "invariato"
+    },
+    {
+      "id": "loreto-santo-bonfitto",
+      "source": "—",
+      "pairs": 0,
+      "lyrics": 0,
+      "action": "invariato"
+    },
+    {
+      "id": "loreto-santo-f-buttazzo",
+      "source": "—",
+      "pairs": 0,
+      "lyrics": 0,
+      "action": "invariato"
+    },
+    {
+      "id": "loreto-santo-alla-tua-festa",
+      "source": "—",
+      "pairs": 0,
+      "lyrics": 0,
+      "action": "invariato"
+    },
+    {
+      "id": "loreto-santo-gen-rosso",
+      "source": "—",
+      "pairs": 0,
+      "lyrics": 0,
+      "action": "invariato"
+    },
+    {
+      "id": "loreto-santo-canone",
+      "source": "—",
+      "pairs": 0,
+      "lyrics": 0,
+      "action": "invariato"
+    },
+    {
+      "id": "loreto-santo-gen-verde",
+      "source": "—",
+      "pairs": 0,
+      "lyrics": 0,
+      "action": "invariato"
+    },
+    {
+      "id": "loreto-santo-gen-rosso-gen-verde",
+      "source": "—",
+      "pairs": 0,
+      "lyrics": 0,
+      "action": "invariato"
+    },
+    {
+      "id": "loreto-santo-dall-amore-di-dio",
+      "source": "—",
+      "pairs": 0,
+      "lyrics": 0,
+      "action": "invariato"
+    },
+    {
+      "id": "camminiamo-sulla-strada",
+      "source": "protetto",
+      "pairs": 0,
+      "lyrics": 0,
+      "action": "protetto"
+    },
+    {
+      "id": "evenu-shalom-alejem",
+      "source": "—",
+      "pairs": 0,
+      "lyrics": 0,
+      "action": "invariato"
+    },
+    {
+      "id": "shalom-beny-conte-g-ferrante",
+      "source": "—",
+      "pairs": 0,
+      "lyrics": 0,
+      "action": "invariato"
+    },
+    {
+      "id": "madonna-nera",
+      "source": "—",
+      "pairs": 0,
+      "lyrics": 0,
+      "action": "invariato"
+    },
+    {
+      "id": "le-mani-alzate",
+      "source": "—",
+      "pairs": 0,
+      "lyrics": 0,
+      "action": "invariato"
+    }
+  ],
+  "auditBefore": [
+    {
+      "id": "longarone-io-ti-prendo-come-mia-sposa",
+      "title": "IO TI PRENDO COME MIA SPOSA",
+      "issues": [
+        "accordi duplicati @20",
+        "accordi duplicati @25",
+        "accordi duplicati @28",
+        "accordi duplicati @31",
+        "accordi duplicati @35",
+        "accordi duplicati @38",
+        "accordi duplicati @59",
+        "accordi duplicati @62",
+        "accordi duplicati @65",
+        "accordi duplicati @68",
+        "accordi duplicati @71",
+        "accordi duplicati @74",
+        "accordi duplicati @77",
+        "accordi duplicati @80",
+        "accordi duplicati @83",
+        "accordi duplicati @89",
+        "accordi duplicati @92",
+        "accordi duplicati @95",
+        "accordi duplicati @98",
+        "accordi duplicati @101",
+        "accordi duplicati @104",
+        "accordi duplicati @107",
+        "accordi duplicati @110",
+        "accordi duplicati @113",
+        "accordi duplicati @116",
+        "accordi duplicati @119",
+        "accordi duplicati @122",
+        "accordi duplicati @127",
+        "accordi duplicati @130",
+        "accordi duplicati @133",
+        "accordi duplicati @136",
+        "accordi duplicati @139",
+        "accordi duplicati @142",
+        "accordi duplicati @145",
+        "accordi duplicati @148",
+        "accordi duplicati @153",
+        "accordi duplicati @156",
+        "accordi duplicati @159",
+        "accordi duplicati @162",
+        "accordi duplicati @165",
+        "accordi duplicati @168",
+        "accordi duplicati @171",
+        "accordi duplicati @174",
+        "accordi duplicati @179",
+        "accordi duplicati @182",
+        "accordi duplicati @185",
+        "accordi duplicati @188"
+      ]
+    },
+    {
+      "id": "longarone-ogni-mia-parola",
+      "title": "OGNI MIA PAROLA",
+      "issues": [
+        "accordi duplicati @41",
+        "accordi duplicati @54",
+        "accordi duplicati @57",
+        "accordi duplicati @60",
+        "accordi duplicati @63",
+        "accordi duplicati @66",
+        "accordi duplicati @69",
+        "accordi duplicati @72",
+        "accordi duplicati @78",
+        "accordi duplicati @81",
+        "accordi duplicati @84",
+        "accordi duplicati @87",
+        "accordi duplicati @90",
+        "accordi duplicati @93",
+        "accordi duplicati @96",
+        "accordi duplicati @99",
+        "accordi duplicati @102",
+        "accordi duplicati @105"
+      ]
+    },
+    {
+      "id": "longarone-padre-mio",
+      "title": "PADRE MIO",
+      "issues": [
+        "accordi duplicati @10",
+        "accordi duplicati @13",
+        "accordi duplicati @16",
+        "accordi duplicati @19",
+        "accordi duplicati @22",
+        "accordi duplicati @25",
+        "accordi duplicati @28",
+        "accordi duplicati @31",
+        "accordi duplicati @34",
+        "accordi duplicati @37",
+        "accordi duplicati @40",
+        "accordi duplicati @43",
+        "accordi duplicati @46",
+        "accordi duplicati @49",
+        "accordi duplicati @52"
+      ]
+    },
+    {
+      "id": "longarone-pane-del-cielo",
+      "title": "PANE DEL CIELO",
+      "issues": [
+        "accordi duplicati @32",
+        "accordi duplicati @39",
+        "accordi duplicati @44",
+        "accordi duplicati @49",
+        "accordi duplicati @52",
+        "accordi duplicati @55",
+        "accordi duplicati @58",
+        "accordi duplicati @63"
+      ]
+    },
+    {
+      "id": "longarone-quando-bussero",
+      "title": "QUANDO BUSSERÒ",
+      "issues": [
+        "accordi duplicati @20",
+        "accordi duplicati @23",
+        "accordi duplicati @26",
+        "accordi duplicati @29",
+        "accordi duplicati @32",
+        "accordi duplicati @41",
+        "accordi duplicati @44",
+        "accordi duplicati @47",
+        "accordi duplicati @50",
+        "accordi duplicati @53",
+        "accordi duplicati @56"
+      ]
+    },
+    {
+      "id": "longarone-resta-qui-con-noi",
+      "title": "RESTA QUI CON NOI",
+      "issues": [
+        "accordi duplicati @41",
+        "accordi duplicati @60",
+        "accordi duplicati @65",
+        "accordi duplicati @74",
+        "accordi duplicati @77",
+        "accordi duplicati @80",
+        "accordi duplicati @83",
+        "accordi duplicati @86",
+        "accordi duplicati @89",
+        "accordi duplicati @92",
+        "accordi duplicati @95",
+        "accordi duplicati @98",
+        "accordi duplicati @101",
+        "accordi duplicati @104",
+        "accordi duplicati @107",
+        "accordi duplicati @110",
+        "accordi duplicati @113",
+        "accordi duplicati @116",
+        "accordi duplicati @119",
+        "accordi duplicati @122",
+        "accordi duplicati @125",
+        "accordi duplicati @128",
+        "accordi duplicati @131",
+        "accordi duplicati @134",
+        "accordi duplicati @137",
+        "accordi duplicati @140",
+        "accordi duplicati @143"
+      ]
+    },
+    {
+      "id": "longarone-samuel",
+      "title": "SAMUEL",
+      "issues": [
+        "accordi duplicati @12",
+        "accordi duplicati @15",
+        "accordi duplicati @18",
+        "accordi duplicati @23",
+        "accordi duplicati @26",
+        "accordi duplicati @29",
+        "accordi duplicati @32",
+        "accordi duplicati @37",
+        "accordi duplicati @40",
+        "accordi duplicati @43",
+        "accordi duplicati @46",
+        "accordi duplicati @51",
+        "accordi duplicati @54",
+        "accordi duplicati @57",
+        "accordi duplicati @60"
+      ]
+    },
+    {
+      "id": "longarone-se-mi-accogli",
+      "title": "SE MI ACCOGLI",
+      "issues": [
+        "accordi duplicati @25",
+        "accordi duplicati @28",
+        "accordi duplicati @31",
+        "accordi duplicati @34"
+      ]
+    },
+    {
+      "id": "longarone-segni-nuovi",
+      "title": "SEGNI NUOVI",
+      "issues": [
+        "accordi duplicati @20",
+        "accordi duplicati @23",
+        "accordi duplicati @26"
+      ]
+    },
+    {
+      "id": "longarone-servo-per-amore",
+      "title": "SERVO PER AMORE",
+      "issues": [
+        "accordi duplicati @16",
+        "accordi duplicati @19",
+        "accordi duplicati @22",
+        "accordi duplicati @25",
+        "accordi duplicati @28",
+        "accordi duplicati @31",
+        "accordi duplicati @34",
+        "accordi duplicati @37",
+        "accordi duplicati @40",
+        "accordi duplicati @43",
+        "accordi duplicati @46",
+        "accordi duplicati @49",
+        "accordi duplicati @52",
+        "accordi duplicati @55",
+        "accordi duplicati @58",
+        "accordi duplicati @61",
+        "accordi duplicati @64",
+        "accordi duplicati @67"
+      ]
+    },
+    {
+      "id": "longarone-su-ali-d-aquila",
+      "title": "SU ALI D’AQUILA",
+      "issues": [
+        "accordi duplicati @11",
+        "accordi duplicati @14",
+        "accordi duplicati @19",
+        "accordi duplicati @26",
+        "accordi duplicati @29",
+        "accordi duplicati @32",
+        "accordi duplicati @35",
+        "accordi duplicati @38",
+        "accordi duplicati @41",
+        "accordi duplicati @44",
+        "accordi duplicati @47",
+        "accordi duplicati @50",
+        "accordi duplicati @53",
+        "accordi duplicati @56",
+        "accordi duplicati @59",
+        "accordi duplicati @62",
+        "accordi duplicati @65",
+        "accordi duplicati @68",
+        "accordi duplicati @75",
+        "accordi duplicati @78"
+      ]
+    },
+    {
+      "id": "longarone-symbolum-80",
+      "title": "SYMBOLUM '80",
+      "issues": [
+        "accordi duplicati @18",
+        "accordi duplicati @23",
+        "accordi duplicati @28",
+        "accordi duplicati @33",
+        "accordi duplicati @42",
+        "accordi duplicati @47",
+        "accordi duplicati @50",
+        "accordi duplicati @53",
+        "accordi duplicati @56",
+        "accordi duplicati @59",
+        "accordi duplicati @62",
+        "accordi duplicati @65",
+        "accordi duplicati @68",
+        "accordi duplicati @71",
+        "accordi duplicati @74",
+        "accordi duplicati @77",
+        "accordi duplicati @80",
+        "accordi duplicati @83",
+        "accordi duplicati @86",
+        "accordi duplicati @89",
+        "accordi duplicati @92",
+        "accordi duplicati @95",
+        "accordi duplicati @98",
+        "accordi duplicati @101",
+        "accordi duplicati @104",
+        "accordi duplicati @107",
+        "accordi duplicati @110",
+        "accordi duplicati @113",
+        "accordi duplicati @116",
+        "accordi duplicati @119",
+        "accordi duplicati @122",
+        "accordi duplicati @125",
+        "accordi duplicati @128",
+        "accordi duplicati @131",
+        "accordi duplicati @134",
+        "accordi duplicati @137",
+        "accordi duplicati @140",
+        "accordi duplicati @143"
+      ]
+    },
+    {
+      "id": "longarone-te-al-centro-del-mio-cuore",
+      "title": "TE AL CENTRO DEL MIO CUORE",
+      "issues": [
+        "accordi duplicati @48",
+        "accordi duplicati @53",
+        "accordi duplicati @62"
+      ]
+    },
+    {
+      "id": "longarone-tu-sei",
+      "title": "TU SEI",
+      "issues": [
+        "accordi duplicati @12",
+        "accordi duplicati @15",
+        "accordi duplicati @18",
+        "accordi duplicati @21",
+        "accordi duplicati @24",
+        "accordi duplicati @27",
+        "accordi duplicati @30",
+        "accordi duplicati @34",
+        "accordi duplicati @37",
+        "accordi duplicati @40",
+        "accordi duplicati @43",
+        "accordi duplicati @46",
+        "accordi duplicati @50",
+        "accordi duplicati @53",
+        "accordi duplicati @56",
+        "accordi duplicati @59",
+        "accordi duplicati @62",
+        "accordi duplicati @65",
+        "accordi duplicati @68",
+        "accordi duplicati @71"
+      ]
+    },
+    {
+      "id": "longarone-un-cantico-nuovo",
+      "title": "UN CANTICO NUOVO",
+      "issues": [
+        "accordi duplicati @40",
+        "accordi duplicati @43"
+      ]
+    },
+    {
+      "id": "longarone-vivere-la-vita",
+      "title": "VIVERE LA VITA",
+      "issues": [
+        "accordi duplicati @24",
+        "accordi duplicati @29",
+        "accordi duplicati @32",
+        "accordi duplicati @37",
+        "accordi duplicati @40",
+        "accordi duplicati @43",
+        "accordi duplicati @50",
+        "accordi duplicati @55"
+      ]
+    },
+    {
+      "id": "longarone-vocazione",
+      "title": "VOCAZIONE",
+      "issues": [
+        "accordi duplicati @26",
+        "accordi duplicati @29",
+        "accordi duplicati @32",
+        "accordi duplicati @35",
+        "accordi duplicati @38",
+        "accordi duplicati @41",
+        "accordi duplicati @44",
+        "accordi duplicati @47",
+        "accordi duplicati @50",
+        "accordi duplicati @53",
+        "accordi duplicati @56",
+        "accordi duplicati @59",
+        "accordi duplicati @62",
+        "accordi duplicati @65",
+        "accordi duplicati @68"
+      ]
+    },
+    {
+      "id": "longarone-santo-s-gregorio",
+      "title": "SANTO",
+      "issues": [
+        "accordi duplicati @11",
+        "accordi duplicati @14",
+        "accordi duplicati @17",
+        "accordi duplicati @22",
+        "accordi duplicati @25",
+        "accordi duplicati @28",
+        "accordi duplicati @31",
+        "accordi duplicati @34"
+      ]
+    },
+    {
+      "id": "longarone-mia-forza-e-mio-canto",
+      "title": "MIA FORZA E MIO CANTO",
+      "issues": [
+        "accordi duplicati @10",
+        "accordi duplicati @15",
+        "accordi duplicati @18",
+        "accordi duplicati @23",
+        "accordi duplicati @26",
+        "accordi duplicati @31",
+        "accordi duplicati @34",
+        "accordi duplicati @39",
+        "accordi duplicati @42",
+        "accordi duplicati @47",
+        "accordi duplicati @53",
+        "accordi duplicati @56"
+      ]
+    },
+    {
+      "id": "seminario-alleluia-varnava-costa",
+      "title": "ALLELUIA",
+      "issues": [
+        "nota con testo ritornello: \"Rit. Alleluia, alleluia, alleluia…\"",
+        "accordi duplicati @16",
+        "accordi duplicati @19",
+        "accordi duplicati @25",
+        "accordi duplicati @28",
+        "accordi duplicati @34",
+        "accordi duplicati @37"
+      ]
+    },
+    {
+      "id": "seminario-alleluia-e-risorto",
+      "title": "ALLELUIA",
+      "issues": [
+        "nota con testo ritornello: \"Rit. Alleluia, alleluia, alleluia, allel…\"",
+        "accordi duplicati @18"
+      ]
+    },
+    {
+      "id": "seminario-alleluia-gesu-e-il-re",
+      "title": "ALLELUIA",
+      "issues": [
+        "nota con testo ritornello: \"Rit. Alleluia, alleluia,…\"",
+        "accordi duplicati @12",
+        "accordi duplicati @16",
+        "accordi duplicati @20"
+      ]
+    },
+    {
+      "id": "seminario-alleluia-la-nostra-festa",
+      "title": "ALLELUIA",
+      "issues": [
+        "nota con testo ritornello: \"Rit. \tAlleluia, alleluia!…\"",
+        "accordi duplicati @13",
+        "accordi duplicati @16",
+        "accordi duplicati @19"
+      ]
+    },
+    {
+      "id": "seminario-alzati-e-risplendi",
+      "title": "ALZATI E RISPLENDI",
+      "issues": [
+        "nota con testo ritornello: \"Rit. Gerusalem, Gerusalem spogliati…\"",
+        "accordi duplicati @17",
+        "accordi duplicati @21",
+        "accordi duplicati @24",
+        "accordi duplicati @27",
+        "accordi duplicati @30",
+        "accordi duplicati @33",
+        "accordi duplicati @39",
+        "accordi duplicati @42",
+        "accordi duplicati @45",
+        "accordi duplicati @48",
+        "accordi duplicati @51"
+      ]
+    },
+    {
+      "id": "seminario-andate-per-le-strade",
+      "title": "ANDATE PER LE STRADE",
+      "issues": [
+        "accordi duplicati @14",
+        "accordi duplicati @17",
+        "accordi duplicati @20",
+        "accordi duplicati @24",
+        "accordi duplicati @27",
+        "accordi duplicati @30"
+      ]
+    },
+    {
+      "id": "seminario-benedetto-sei-tu",
+      "title": "BENEDETTO SEI TU",
+      "issues": [
+        "accordi duplicati @16",
+        "accordi duplicati @21",
+        "accordi duplicati @24"
+      ]
+    },
+    {
+      "id": "seminario-come-e-grande",
+      "title": "COME È GRANDE",
+      "issues": [
+        "accordi duplicati @9",
+        "accordi duplicati @12",
+        "accordi duplicati @15",
+        "accordi duplicati @19",
+        "accordi duplicati @22",
+        "accordi duplicati @25",
+        "accordi duplicati @29",
+        "accordi duplicati @32",
+        "accordi duplicati @35"
+      ]
+    },
+    {
+      "id": "seminario-come-maria",
+      "title": "COME MARIA",
+      "issues": [
+        "nota con testo ritornello: \"Rit. Vogliamo vivere come Maria,…\"",
+        "accordi duplicati @21",
+        "accordi duplicati @24",
+        "accordi duplicati @41",
+        "accordi duplicati @44",
+        "accordi duplicati @47",
+        "accordi duplicati @51",
+        "accordi duplicati @54",
+        "accordi duplicati @57",
+        "accordi duplicati @62",
+        "accordi duplicati @66",
+        "accordi duplicati @69",
+        "accordi duplicati @72",
+        "accordi duplicati @77",
+        "accordi duplicati @81",
+        "accordi duplicati @84",
+        "accordi duplicati @87",
+        "accordi duplicati @93",
+        "accordi duplicati @96",
+        "accordi duplicati @102",
+        "accordi duplicati @105",
+        "accordi duplicati @108",
+        "accordi duplicati @111",
+        "accordi duplicati @114",
+        "accordi duplicati @117",
+        "accordi duplicati @120",
+        "accordi duplicati @123",
+        "accordi duplicati @126",
+        "accordi duplicati @129",
+        "accordi duplicati @132",
+        "accordi duplicati @135",
+        "accordi duplicati @138",
+        "accordi duplicati @141",
+        "accordi duplicati @144"
+      ]
+    },
+    {
+      "id": "seminario-e-bello-andar",
+      "title": "È BELLO ANDAR",
+      "issues": [
+        "accordi duplicati @29",
+        "accordi duplicati @32",
+        "accordi duplicati @35",
+        "accordi duplicati @38",
+        "accordi duplicati @41",
+        "accordi duplicati @44",
+        "accordi duplicati @49",
+        "accordi duplicati @52",
+        "accordi duplicati @55",
+        "accordi duplicati @58",
+        "accordi duplicati @61",
+        "accordi duplicati @66",
+        "accordi duplicati @69",
+        "accordi duplicati @72",
+        "accordi duplicati @76",
+        "accordi duplicati @79",
+        "accordi duplicati @82",
+        "accordi duplicati @85",
+        "accordi duplicati @88",
+        "accordi duplicati @92",
+        "accordi duplicati @95",
+        "accordi duplicati @98",
+        "accordi duplicati @101",
+        "accordi duplicati @104",
+        "accordi duplicati @108",
+        "accordi duplicati @111",
+        "accordi duplicati @114",
+        "accordi duplicati @117",
+        "accordi duplicati @120",
+        "accordi duplicati @125",
+        "accordi duplicati @128",
+        "accordi duplicati @131",
+        "accordi duplicati @136",
+        "accordi duplicati @140",
+        "accordi duplicati @143",
+        "accordi duplicati @146",
+        "accordi duplicati @149",
+        "accordi duplicati @152",
+        "accordi duplicati @156",
+        "accordi duplicati @159",
+        "accordi duplicati @162",
+        "accordi duplicati @167",
+        "accordi duplicati @171",
+        "accordi duplicati @174",
+        "accordi duplicati @177",
+        "accordi duplicati @180"
+      ]
+    },
+    {
+      "id": "seminario-gesu-per-le-strade",
+      "title": "GESÙ PER LE STRADE",
+      "issues": [
+        "accordi duplicati @9",
+        "accordi duplicati @12",
+        "accordi duplicati @18",
+        "accordi duplicati @21",
+        "accordi duplicati @27",
+        "accordi duplicati @30"
+      ]
+    },
+    {
+      "id": "seminario-giovane-donna",
+      "title": "GIOVANE DONNA",
+      "issues": [
+        "accordi duplicati @21",
+        "accordi duplicati @24",
+        "accordi duplicati @27",
+        "accordi duplicati @30",
+        "accordi duplicati @37",
+        "accordi duplicati @40",
+        "accordi duplicati @43",
+        "accordi duplicati @46"
+      ]
+    },
+    {
+      "id": "seminario-grandi-cose",
+      "title": "GRANDI COSE",
+      "issues": [
+        "accordi duplicati @10",
+        "accordi duplicati @13",
+        "accordi duplicati @16",
+        "accordi duplicati @19",
+        "accordi duplicati @22"
+      ]
+    },
+    {
+      "id": "seminario-lascia-che",
+      "title": "LASCIA CHE",
+      "issues": [
+        "accordi duplicati @28"
+      ]
+    },
+    {
+      "id": "seminario-laudato-sii",
+      "title": "LAUDATO SII",
+      "issues": [
+        "accordi duplicati @18",
+        "accordi duplicati @21",
+        "accordi duplicati @24",
+        "accordi duplicati @27",
+        "accordi duplicati @30",
+        "accordi duplicati @33",
+        "accordi duplicati @36",
+        "accordi duplicati @39",
+        "accordi duplicati @42",
+        "accordi duplicati @45",
+        "accordi duplicati @48",
+        "accordi duplicati @51",
+        "accordi duplicati @54",
+        "accordi duplicati @57",
+        "accordi duplicati @60",
+        "accordi duplicati @63",
+        "accordi duplicati @66",
+        "accordi duplicati @69",
+        "accordi duplicati @72"
+      ]
+    },
+    {
+      "id": "seminario-mio-signor-che-mattino",
+      "title": "MIO SIGNOR CHE MATTINO",
+      "issues": [
+        "accordi duplicati @12",
+        "accordi duplicati @25",
+        "accordi duplicati @28",
+        "accordi duplicati @31",
+        "accordi duplicati @35",
+        "accordi duplicati @38",
+        "accordi duplicati @41"
+      ]
+    },
+    {
+      "id": "seminario-siamo-arrivati",
+      "title": "SIAMO ARRIVATI",
+      "issues": [
+        "accordi duplicati @17",
+        "accordi duplicati @20",
+        "accordi duplicati @23",
+        "accordi duplicati @28"
+      ]
+    },
+    {
+      "id": "seminario-signore-da-chi-andremo",
+      "title": "SIGNORE DA CHI ANDREMO",
+      "issues": [
+        "accordi duplicati @16",
+        "accordi duplicati @19",
+        "accordi duplicati @22",
+        "accordi duplicati @25",
+        "accordi duplicati @28",
+        "accordi duplicati @31",
+        "accordi duplicati @34"
+      ]
+    },
+    {
+      "id": "seminario-va-per-le-vie-del-mondo",
+      "title": "VA' PER LE VIE DEL MONDO",
+      "issues": [
+        "accordi duplicati @11",
+        "accordi duplicati @14",
+        "accordi duplicati @17",
+        "accordi duplicati @20",
+        "accordi duplicati @23"
+      ]
+    },
+    {
+      "id": "wish-chi-ci-separera-rm-8-31-39-m-frisina-chi-ci-separera-dall-amore-",
+      "title": "Chi ci separerà",
+      "issues": [
+        "accordi duplicati @12",
+        "accordi duplicati @15",
+        "accordi duplicati @18",
+        "accordi duplicati @21",
+        "accordi duplicati @24",
+        "accordi duplicati @27",
+        "accordi duplicati @30",
+        "accordi duplicati @35",
+        "accordi duplicati @40",
+        "accordi duplicati @45",
+        "accordi duplicati @48",
+        "accordi duplicati @51",
+        "accordi duplicati @54",
+        "accordi duplicati @57",
+        "accordi duplicati @60",
+        "accordi duplicati @63",
+        "accordi duplicati @66",
+        "accordi duplicati @69",
+        "accordi duplicati @72",
+        "accordi duplicati @75",
+        "accordi duplicati @78",
+        "accordi duplicati @83",
+        "accordi duplicati @86",
+        "accordi duplicati @89",
+        "accordi duplicati @92",
+        "accordi duplicati @95",
+        "accordi duplicati @98",
+        "accordi duplicati @101",
+        "accordi duplicati @104",
+        "accordi duplicati @107",
+        "accordi duplicati @110",
+        "accordi duplicati @113",
+        "accordi duplicati @118",
+        "accordi duplicati @121",
+        "accordi duplicati @124",
+        "accordi duplicati @127",
+        "accordi duplicati @132",
+        "accordi duplicati @135",
+        "accordi duplicati @138",
+        "accordi duplicati @141",
+        "accordi duplicati @144",
+        "accordi duplicati @147",
+        "accordi duplicati @150",
+        "accordi duplicati @153",
+        "accordi duplicati @156",
+        "accordi duplicati @159",
+        "accordi duplicati @162",
+        "accordi duplicati @165",
+        "accordi duplicati @168",
+        "accordi duplicati @171",
+        "accordi duplicati @174",
+        "accordi duplicati @177",
+        "accordi duplicati @180",
+        "accordi duplicati @183",
+        "accordi duplicati @186",
+        "accordi duplicati @189",
+        "accordi duplicati @193",
+        "accordi duplicati @196",
+        "accordi duplicati @199",
+        "accordi duplicati @202",
+        "accordi duplicati @205",
+        "accordi duplicati @208",
+        "accordi duplicati @213",
+        "accordi duplicati @216",
+        "accordi duplicati @219",
+        "accordi duplicati @222",
+        "accordi duplicati @225",
+        "accordi duplicati @228",
+        "accordi duplicati @233",
+        "accordi duplicati @236",
+        "accordi duplicati @239",
+        "accordi duplicati @242"
+      ]
+    },
+    {
+      "id": "wish-pace-sia-pace-a-voi-gen-v-gen-r",
+      "title": "PACE SIA, PACE A VOI",
+      "issues": [
+        "accordi duplicati @34",
+        "accordi duplicati @37",
+        "accordi duplicati @40",
+        "accordi duplicati @43"
+      ]
+    },
+    {
+      "id": "wish-emmanuel",
+      "title": "Emmanuel",
+      "issues": [
+        "accordi duplicati @16",
+        "accordi duplicati @19",
+        "accordi duplicati @22",
+        "accordi duplicati @25",
+        "accordi duplicati @28",
+        "accordi duplicati @31",
+        "accordi duplicati @34",
+        "accordi duplicati @37",
+        "accordi duplicati @40",
+        "accordi duplicati @43",
+        "accordi duplicati @46",
+        "accordi duplicati @49",
+        "accordi duplicati @52",
+        "accordi duplicati @55",
+        "accordi duplicati @60",
+        "accordi duplicati @63",
+        "accordi duplicati @66",
+        "accordi duplicati @69",
+        "accordi duplicati @72",
+        "accordi duplicati @75",
+        "accordi duplicati @78",
+        "accordi duplicati @81",
+        "accordi duplicati @84",
+        "accordi duplicati @87",
+        "accordi duplicati @90",
+        "accordi duplicati @93",
+        "accordi duplicati @98",
+        "accordi duplicati @101",
+        "accordi duplicati @104",
+        "accordi duplicati @107",
+        "accordi duplicati @110",
+        "accordi duplicati @113",
+        "accordi duplicati @116",
+        "accordi duplicati @119",
+        "accordi duplicati @122",
+        "accordi duplicati @125",
+        "accordi duplicati @128",
+        "accordi duplicati @135",
+        "accordi duplicati @138",
+        "accordi duplicati @141",
+        "accordi duplicati @144",
+        "accordi duplicati @147",
+        "accordi duplicati @150",
+        "accordi duplicati @153",
+        "accordi duplicati @156",
+        "accordi duplicati @159",
+        "accordi duplicati @162",
+        "accordi duplicati @165",
+        "accordi duplicati @168",
+        "accordi duplicati @173",
+        "accordi duplicati @176",
+        "accordi duplicati @179",
+        "accordi duplicati @182",
+        "accordi duplicati @187",
+        "accordi duplicati @190",
+        "accordi duplicati @193",
+        "accordi duplicati @196",
+        "accordi duplicati @199",
+        "accordi duplicati @202",
+        "accordi duplicati @205",
+        "accordi duplicati @208",
+        "accordi duplicati @215",
+        "accordi duplicati @218",
+        "accordi duplicati @221",
+        "accordi duplicati @224",
+        "accordi duplicati @229",
+        "accordi duplicati @232",
+        "accordi duplicati @235",
+        "accordi duplicati @238",
+        "accordi duplicati @241",
+        "accordi duplicati @244",
+        "accordi duplicati @247",
+        "accordi duplicati @250",
+        "accordi duplicati @253",
+        "accordi duplicati @258",
+        "accordi duplicati @261",
+        "accordi duplicati @264",
+        "accordi duplicati @267",
+        "accordi duplicati @272",
+        "accordi duplicati @275",
+        "accordi duplicati @278",
+        "accordi duplicati @283"
+      ]
+    },
+    {
+      "id": "loreto-alleluia-canto-per-cristo-taize",
+      "title": "Alleluia - Canto per Cristo",
+      "issues": [
+        "nota con testo ritornello: \"Rit. Alleluia, alleluia, alleluia,…\""
+      ]
+    },
+    {
+      "id": "loreto-credo-in-te-m-frisina",
+      "title": "CREDO IN TE",
+      "issues": [
+        "accordi duplicati @31",
+        "accordi duplicati @34",
+        "accordi duplicati @37",
+        "accordi duplicati @40",
+        "accordi duplicati @43",
+        "accordi duplicati @46",
+        "accordi duplicati @49",
+        "accordi duplicati @52",
+        "accordi duplicati @55",
+        "accordi duplicati @58",
+        "accordi duplicati @61"
+      ]
+    },
+    {
+      "id": "loreto-danza-la-vita-canto-scout",
+      "title": "DANZA LA VITA",
+      "issues": [
+        "accordi duplicati @21",
+        "accordi duplicati @24",
+        "accordi duplicati @27",
+        "accordi duplicati @30",
+        "accordi duplicati @33",
+        "accordi duplicati @36",
+        "accordi duplicati @39",
+        "accordi duplicati @42",
+        "accordi duplicati @45",
+        "accordi duplicati @48",
+        "accordi duplicati @51",
+        "accordi duplicati @54",
+        "accordi duplicati @57",
+        "accordi duplicati @60",
+        "accordi duplicati @63",
+        "accordi duplicati @66",
+        "accordi duplicati @69",
+        "accordi duplicati @72",
+        "accordi duplicati @75"
+      ]
+    },
+    {
+      "id": "loreto-gloria-l-mariano",
+      "title": "GLORIA",
+      "issues": [
+        "accordi duplicati @34",
+        "accordi duplicati @37",
+        "accordi duplicati @40",
+        "accordi duplicati @43",
+        "accordi duplicati @46",
+        "accordi duplicati @49",
+        "accordi duplicati @52",
+        "accordi duplicati @55",
+        "accordi duplicati @58",
+        "accordi duplicati @61",
+        "accordi duplicati @64",
+        "accordi duplicati @67",
+        "accordi duplicati @70",
+        "accordi duplicati @75",
+        "accordi duplicati @78",
+        "accordi duplicati @81",
+        "accordi duplicati @84",
+        "accordi duplicati @87"
+      ]
+    },
+    {
+      "id": "loreto-gloria-f-buttazzo",
+      "title": "GLORIA",
+      "issues": [
+        "accordi duplicati @36",
+        "accordi duplicati @41",
+        "accordi duplicati @44",
+        "accordi duplicati @47",
+        "accordi duplicati @50",
+        "accordi duplicati @53",
+        "accordi duplicati @56",
+        "accordi duplicati @59",
+        "accordi duplicati @62",
+        "accordi duplicati @67",
+        "accordi duplicati @70",
+        "accordi duplicati @73",
+        "accordi duplicati @76",
+        "accordi duplicati @79",
+        "accordi duplicati @83"
+      ]
+    },
+    {
+      "id": "loreto-il-disegno-a-marani",
+      "title": "IL DISEGNO",
+      "issues": [
+        "accordi duplicati @13",
+        "accordi duplicati @18",
+        "accordi duplicati @23",
+        "accordi duplicati @30",
+        "accordi duplicati @33",
+        "accordi duplicati @38",
+        "accordi duplicati @41",
+        "accordi duplicati @46",
+        "accordi duplicati @49",
+        "accordi duplicati @52",
+        "accordi duplicati @55",
+        "accordi duplicati @58",
+        "accordi duplicati @61",
+        "accordi duplicati @64",
+        "accordi duplicati @67"
+      ]
+    },
+    {
+      "id": "loreto-le-tue-meraviglie-m-balduzzi-c-casucci",
+      "title": "LE TUE MERAVIGLIE",
+      "issues": [
+        "accordi duplicati @29",
+        "accordi duplicati @48",
+        "accordi duplicati @51",
+        "accordi duplicati @54",
+        "accordi duplicati @58",
+        "accordi duplicati @61",
+        "accordi duplicati @64"
+      ]
+    },
+    {
+      "id": "loreto-oltre-la-memoria-symbolum-80",
+      "title": "OLTRE LA MEMORIA",
+      "issues": [
+        "accordi duplicati @28",
+        "accordi duplicati @31",
+        "accordi duplicati @36",
+        "accordi duplicati @43",
+        "accordi duplicati @46",
+        "accordi duplicati @49",
+        "accordi duplicati @52",
+        "accordi duplicati @55",
+        "accordi duplicati @58",
+        "accordi duplicati @61",
+        "accordi duplicati @64",
+        "accordi duplicati @67",
+        "accordi duplicati @70",
+        "accordi duplicati @73",
+        "accordi duplicati @76",
+        "accordi duplicati @79",
+        "accordi duplicati @82",
+        "accordi duplicati @85",
+        "accordi duplicati @88",
+        "accordi duplicati @91",
+        "accordi duplicati @94",
+        "accordi duplicati @97",
+        "accordi duplicati @100",
+        "accordi duplicati @103",
+        "accordi duplicati @106",
+        "accordi duplicati @109",
+        "accordi duplicati @112",
+        "accordi duplicati @115",
+        "accordi duplicati @118",
+        "accordi duplicati @121"
+      ]
+    },
+    {
+      "id": "loreto-padre-nostro-b-tormen",
+      "title": "PADRE NOSTRO",
+      "issues": [
+        "accordi duplicati @12",
+        "accordi duplicati @15",
+        "accordi duplicati @18",
+        "accordi duplicati @21",
+        "accordi duplicati @24",
+        "accordi duplicati @27",
+        "accordi duplicati @30",
+        "accordi duplicati @33"
+      ]
+    },
+    {
+      "id": "loreto-rallegriamoci-auricchio-et-al",
+      "title": "RALLEGRIAMOCI",
+      "issues": [
+        "accordi duplicati @26",
+        "accordi duplicati @29",
+        "accordi duplicati @50",
+        "accordi duplicati @53",
+        "accordi duplicati @56",
+        "accordi duplicati @59",
+        "accordi duplicati @62",
+        "accordi duplicati @65"
+      ]
+    },
+    {
+      "id": "loreto-perche-tu-sei-con-me-gen-verde",
+      "title": "PERCHE’ TU SEI CON ME",
+      "issues": [
+        "accordi duplicati @14",
+        "accordi duplicati @17",
+        "accordi duplicati @20",
+        "accordi duplicati @23",
+        "accordi duplicati @26",
+        "accordi duplicati @29",
+        "accordi duplicati @32",
+        "accordi duplicati @35",
+        "accordi duplicati @38",
+        "accordi duplicati @41"
+      ]
+    },
+    {
+      "id": "loreto-segni-del-tuo-amore",
+      "title": "SEGNI DEL TUO AMORE",
+      "issues": [
+        "accordi duplicati @20",
+        "accordi duplicati @25",
+        "accordi duplicati @30",
+        "accordi duplicati @35",
+        "accordi duplicati @40",
+        "accordi duplicati @45",
+        "accordi duplicati @48",
+        "accordi duplicati @51",
+        "accordi duplicati @56",
+        "accordi duplicati @61",
+        "accordi duplicati @64",
+        "accordi duplicati @67",
+        "accordi duplicati @70",
+        "accordi duplicati @77"
+      ]
+    },
+    {
+      "id": "loreto-ti-ringrazio-amatevi-l-un-l-altro",
+      "title": "TI RINGRAZIO",
+      "issues": [
+        "accordi duplicati @26",
+        "accordi duplicati @29",
+        "accordi duplicati @32",
+        "accordi duplicati @35",
+        "accordi duplicati @38",
+        "accordi duplicati @41",
+        "accordi duplicati @46",
+        "accordi duplicati @51",
+        "accordi duplicati @54",
+        "accordi duplicati @61",
+        "accordi duplicati @66",
+        "accordi duplicati @69",
+        "accordi duplicati @72",
+        "accordi duplicati @75"
+      ]
+    },
+    {
+      "id": "loreto-voglio-cantare-al-signor",
+      "title": "VOGLIO CANTARE AL SIGNOR",
+      "issues": [
+        "accordi duplicati @14",
+        "accordi duplicati @17",
+        "accordi duplicati @20",
+        "accordi duplicati @23",
+        "accordi duplicati @26",
+        "accordi duplicati @29",
+        "accordi duplicati @32"
+      ]
+    },
+    {
+      "id": "loreto-voi-siete-di-dio-m-balduzzi",
+      "title": "VOI SIETE DI DIO",
+      "issues": [
+        "accordi duplicati @44"
+      ]
+    },
+    {
+      "id": "loreto-come-fuoco-vivo-gen-rosso-verde",
+      "title": "COME FUOCO VIVO",
+      "issues": [
+        "accordi duplicati @10",
+        "accordi duplicati @13",
+        "accordi duplicati @16",
+        "accordi duplicati @19",
+        "accordi duplicati @22",
+        "accordi duplicati @25",
+        "accordi duplicati @28",
+        "accordi duplicati @33",
+        "accordi duplicati @36",
+        "accordi duplicati @39",
+        "accordi duplicati @42"
+      ]
+    },
+    {
+      "id": "loreto-lodi-di-dio-altissimo-s-n",
+      "title": "LODI DI DIO ALTISSIMO",
+      "issues": [
+        "accordi duplicati @10",
+        "accordi duplicati @13",
+        "accordi duplicati @16",
+        "accordi duplicati @19",
+        "accordi duplicati @22",
+        "accordi duplicati @25",
+        "accordi duplicati @28",
+        "accordi duplicati @31",
+        "accordi duplicati @34",
+        "accordi duplicati @37"
+      ]
+    },
+    {
+      "id": "loreto-luce-che-sorgi-nella-notte-f-buttazzo",
+      "title": "LUCE CHE SORGI NELLA NOTTE",
+      "issues": [
+        "accordi duplicati @16",
+        "accordi duplicati @25",
+        "accordi duplicati @32",
+        "accordi duplicati @35",
+        "accordi duplicati @38",
+        "accordi duplicati @41",
+        "accordi duplicati @46"
+      ]
+    }
+  ],
+  "auditAfter": []
+}

@@ -1,0 +1,75 @@
+{
+  "replaced": [
+    {
+      "catalogId": "wish-pace-sia-pace-a-voi-gen-v-gen-r",
+      "loretoNumber": 55,
+      "title": "PACE SIA, PACE A VOI"
+    },
+    {
+      "catalogId": "longarone-pane-del-cielo",
+      "loretoNumber": 57,
+      "title": "PANE DEL CIELO",
+      "audioUrl": "https://www.youtube.com/watch?v=DPbx9rnkGyA"
+    }
+  ],
+  "santoAdded": [
+    {
+      "id": "loreto-santo-bonfitto",
+      "loretoNumber": 67,
+      "title": "SANTO",
+      "subtitle": "Bonfitto",
+      "audioUrl": "https://www.youtube.com/watch?v=zQkZq5QSWnM"
+    },
+    {
+      "id": "loreto-santo-f-buttazzo",
+      "loretoNumber": 68,
+      "title": "SANTO",
+      "subtitle": "F. Buttazzo",
+      "audioUrl": "https://www.youtube.com/watch?v=vkrKKRhQbeQ"
+    },
+    {
+      "id": "loreto-santo-alla-tua-festa",
+      "loretoNumber": 69,
+      "title": "SANTO",
+      "subtitle": "Alla tua festa",
+      "audioUrl": "https://www.youtube.com/watch?v=E7sfZZ6O71E"
+    },
+    {
+      "id": "loreto-santo-gen-rosso",
+      "loretoNumber": 71,
+      "title": "SANTO",
+      "subtitle": "Gen Rosso",
+      "audioUrl": "https://www.youtube.com/watch?v=GirUmWyBoKc"
+    },
+    {
+      "id": "loreto-santo-canone",
+      "loretoNumber": 72,
+      "title": "SANTO",
+      "subtitle": "canone",
+      "audioUrl": "https://www.youtube.com/watch?v=pb4TVgsVWUE"
+    },
+    {
+      "id": "loreto-santo-gen-verde",
+      "loretoNumber": 73,
+      "title": "SANTO",
+      "subtitle": "Gen verde"
+    },
+    {
+      "id": "loreto-santo-gen-rosso-gen-verde",
+      "loretoNumber": 74,
+      "title": "SANTO",
+      "subtitle": "Gen rosso, Gen verde",
+      "audioUrl": "https://www.youtube.com/watch?v=vpIG_FagHIQ"
+    },
+    {
+      "id": "loreto-santo-dall-amore-di-dio",
+      "loretoNumber": 75,
+      "title": "SANTO",
+      "subtitle": "dall’amore di dio",
+      "audioUrl": "https://www.youtube.com/watch?v=Cr1AvSNGLjA"
+    }
+  ],
+  "santoSkipped": [],
+  "catalogBefore": 216,
+  "catalogAfter": 224
+}
